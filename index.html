@@ -3,54 +3,449 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Andtho_ · Twitch stats</title>
+<title>Andtho_ | Twitch stats</title>
 <meta name="description" content="Andtho_'s Twitch channel history: records, most played games, top chatters and more. Updated every day.">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Andtho_ · Twitch stats">
+<meta property="og:title" content="Andtho_ | Twitch stats">
 <meta property="og:description" content="Andtho_'s Twitch channel history: records, most played games, top chatters and more. Updated every day.">
 <meta name="twitter:card" content="summary">
-<meta name="theme-color" content="#060A15">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%231F69FF'/%3E%3Cpath d='M9 23V15M16 23V9M23 23v-5' stroke='white' stroke-width='3.2' stroke-linecap='round'/%3E%3C/svg%3E">
+<meta name="theme-color" content="#0A0A0F">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%23BF94FF'/%3E%3Cstop offset='1' stop-color='%239146FF'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='32' height='32' rx='9' fill='url(%23g)'/%3E%3Cpath d='M9 23V15M16 23V9M23 23v-5' stroke='white' stroke-width='3.2' stroke-linecap='round'/%3E%3C/svg%3E">
 <style>
+@font-face{font-family:"AH Poppins";src:url(data:font/woff2;base64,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) format("woff2");font-weight:700;font-style:normal;font-display:swap}
+/* ============================================================ Andtho_ Twitch stats - dark Twitch theme, bento layout */
 :root{
   color-scheme:dark;
-  --font-anthropic-sans:ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
-  --page-bg:#070B16;
-  --color-fg:#E8EEF8;--color-fg-muted:#93A4BE;--color-panel:#0E1729;--color-border-line:rgba(148,178,220,.14);--color-bad:#F43F5E;
-  --cds-border:rgba(148,178,220,.14);--cds-chart-axis:#5D6E88;--cds-chart-grid:rgba(148,178,220,.10);--cds-chart-reference:#8EA0BA;
-  --cds-surface-popover:#16233B;--cds-shadow-popover:0 8px 24px #00000052,0 2px 6px #0003;--cds-text-secondary:#A9B8CF;
-  --cds-dur-slow:.45s;--cds-ease-out:cubic-bezier(.165,.84,.44,1);--cds-font-weight-medium:500;
-  --cds-font-size-caption:.75rem;--cds-font-size-body:.875rem;--cds-font-size-heading:.9375rem;--cds-font-size-title:1.375rem;
-  --cds-gap-xs:.5rem;--cds-gap-sm:.75rem;--cds-gap-md:1rem;--cds-gap-lg:1.75rem;--cds-gap-xl:2.5rem;
-  --cds-pad-xs:.375rem;--cds-pad-sm:.5rem;--cds-pad-md:.75rem;--cds-pad-lg:1rem;--cds-pad-xl:1.5rem;
-  --cds-radius:.5rem;
-  --sk-a:rgba(148,178,220,.07);--sk-b:rgba(148,178,220,.16);
-}
-@media (prefers-color-scheme:light){
-  :root{
-    color-scheme:light;
-    --page-bg:#F3F6FB;
-    --color-fg:#0F172A;--color-fg-muted:#5B6B82;--color-panel:#FFFFFF;--color-border-line:rgba(15,23,42,.10);
-    --cds-border:rgba(15,23,42,.10);--cds-chart-axis:#94A3B8;--cds-chart-grid:rgba(15,23,42,.07);--cds-chart-reference:#64748B;
-    --cds-surface-popover:#FFFFFF;--cds-shadow-popover:0 8px 24px #0000001f,0 2px 6px #00000014;--cds-text-secondary:#475569;
-    --sk-a:rgba(15,23,42,.05);--sk-b:rgba(15,23,42,.11);
-  }
+  --font-anthropic-sans:"Inter",ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+  --page-bg:#0A0A0F;
+  --color-fg:#F1EFF7;--color-fg-muted:#9E9AB0;--color-panel:#15141C;--color-border-line:rgba(255,255,255,.075);--color-bad:#F87171;
+  --cds-border:rgba(255,255,255,.09);--cds-chart-axis:rgba(255,255,255,.22);--cds-chart-grid:rgba(255,255,255,.07);--cds-chart-reference:#BF94FF;
+  --cds-surface-popover:rgba(24,22,34,.92);--cds-shadow-popover:0 14px 34px -10px rgba(0,0,0,.7),0 0 0 1px rgba(145,70,255,.28);--cds-text-secondary:#B7B2C9;
+  --cds-dur-slow:.45s;--cds-ease-out:cubic-bezier(.2,.8,.2,1);--cds-font-weight-medium:500;
+  --cds-font-size-caption:.75rem;--cds-font-size-body:.875rem;--cds-font-size-heading:.98rem;--cds-font-size-title:1.6rem;
+  --cds-gap-xs:.5rem;--cds-gap-sm:.75rem;--cds-gap-md:1rem;--cds-gap-lg:1.5rem;--cds-gap-xl:2.25rem;
+  --cds-pad-xs:.375rem;--cds-pad-sm:.5rem;--cds-pad-md:.85rem;--cds-pad-lg:1.15rem;--cds-pad-xl:1.6rem;
+  --cds-radius:.75rem;
+  --sk-a:rgba(255,255,255,.04);--sk-b:rgba(191,148,255,.12);
+  /* heat scale */
+  --h0:#2A1F45;--h1:#4A2C8A;--h2:#6E36D6;--h3:#9146FF;--h4:#D4B8FF;
 }
 *{box-sizing:border-box}
 [hidden]{display:none!important}
-html{-webkit-text-size-adjust:100%}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
 body{margin:0;background:var(--page-bg);color:var(--color-fg);font-family:var(--font-anthropic-sans);font-size:var(--cds-font-size-body);line-height:1.5;
-  padding:clamp(16px,3vw,32px) 16px 40px}
-a{color:#40B0FF}
-.dash-skeleton{color:transparent!important;border-radius:6px;background:linear-gradient(90deg,var(--sk-a),var(--sk-b),var(--sk-a));background-size:200% 100%;
-  animation:dash-sk 1.3s ease-in-out infinite}
+  padding:clamp(14px,3vw,34px) clamp(12px,2.5vw,28px) 48px;min-height:100vh;-webkit-font-smoothing:antialiased}
+a{color:#BF94FF}
+::selection{background:rgba(145,70,255,.45);color:#fff}
+.dash-skeleton{color:transparent!important;border-radius:8px;background:linear-gradient(90deg,var(--sk-a),var(--sk-b),var(--sk-a));background-size:200% 100%;animation:dash-sk 1.3s ease-in-out infinite}
 .dash-skeleton *{visibility:hidden}
 @keyframes dash-sk{0%{background-position:100% 0}100%{background-position:-100% 0}}
-@media (prefers-reduced-motion:reduce){.dash-skeleton{animation:none}}
-.ah-live{display:inline-flex;align-items:center;gap:.35rem;text-decoration:none;font-weight:600}
-.ah-live:hover{background:rgba(125,211,255,.24)}
-.ah-foot{color:var(--color-fg-muted);font-size:var(--cds-font-size-caption);text-align:center;padding-top:var(--cds-gap-md)}
+
+/* ---------- page glow (sits behind the glass cards) */
+.ah-bg{position:fixed;inset:0;z-index:0;pointer-events:none;overflow:hidden}
+.ah-bg i{position:absolute;border-radius:50%;filter:blur(90px);opacity:.55}
+.ah-bg .b1{width:46vw;height:46vw;left:-12vw;top:-16vw;background:radial-gradient(circle,rgba(145,70,255,.55),transparent 65%)}
+.ah-bg .b2{width:34vw;height:34vw;right:-10vw;top:-8vw;background:radial-gradient(circle,rgba(247,201,72,.22),transparent 65%)}
+.ah-bg .b3{width:50vw;height:50vw;right:-14vw;bottom:-24vw;background:radial-gradient(circle,rgba(110,54,214,.35),transparent 65%)}
+.ah-bg::after{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.018) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.018) 1px,transparent 1px);background-size:48px 48px;
+  -webkit-mask-image:radial-gradient(ellipse 80% 60% at 50% 0%,#000 30%,transparent 80%);mask-image:radial-gradient(ellipse 80% 60% at 50% 0%,#000 30%,transparent 80%)}
+
+/* ---------- shell */
+.ah{
+  --c-purple:#9146FF;--c-purple-l:#BF94FF;--c-purple-d:#5C16C5;
+  --c-blue:#9146FF;--c-sky:#60A5FA;--c-ice:#D4B8FF;--c-violet:#A78BFA;--c-pink:#F472B6;--c-amber:#FBBF24;
+  --c-green:#34D399;--c-cyan:#3DD6F5;--c-red:#F87171;--c-gold:#F7C948;--c-gold-d:#D99A12;--c-silver:#C9CFDA;--c-bronze:#D9935A;
+  --glass:rgba(21,20,29,.62);--glass-hi:rgba(255,255,255,.035);
+  --ah-display:"AH Poppins",var(--font-anthropic-sans);
+  --r-lg:22px;--r-md:16px;
+  position:relative;z-index:1;max-width:1220px;margin-inline:auto;display:grid;gap:var(--cds-gap-lg);font-family:var(--font-anthropic-sans);color:var(--color-fg)}
+.ah *{box-sizing:border-box}
+.ah svg.ic{width:1.1em;height:1.1em;flex:none;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.ah{container-type:inline-size}
+
+/* ---------- glass surfaces with a soft gradient border */
+.ah-hero,.ah-card,.ah-panel,.ah-tile,.ah-hl,.ah-tabs{position:relative;isolation:isolate;
+  background:linear-gradient(180deg,var(--glass-hi),transparent 60%),var(--glass);
+  -webkit-backdrop-filter:blur(18px) saturate(140%);backdrop-filter:blur(18px) saturate(140%);
+  box-shadow:0 1px 0 rgba(255,255,255,.04) inset,0 20px 44px -28px rgba(0,0,0,.85)}
+.ah-hero::before,.ah-card::before,.ah-panel::before,.ah-tile::before,.ah-hl::before,.ah-tabs::before{content:"";position:absolute;inset:0;border-radius:inherit;padding:1px;pointer-events:none;z-index:-1;
+  background:linear-gradient(140deg,var(--edge,rgba(191,148,255,.42)),rgba(255,255,255,.07) 32%,rgba(255,255,255,.04) 68%,var(--edge2,rgba(247,201,72,.2)));
+  -webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;
+  mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);mask-composite:exclude}
+
+/* ---------- hero banner */
+.ah-hero{border-radius:28px;padding:clamp(1.4rem,4vw,2.6rem);display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);gap:clamp(1.25rem,3vw,2.5rem);align-items:center;overflow:hidden;
+  background:radial-gradient(ellipse 60% 90% at 0% 0%,rgba(145,70,255,.34),transparent 62%),radial-gradient(ellipse 45% 70% at 100% 0%,rgba(247,201,72,.13),transparent 60%),radial-gradient(ellipse 50% 60% at 70% 110%,rgba(92,22,197,.3),transparent 65%),linear-gradient(160deg,rgba(26,22,40,.85),rgba(14,13,20,.88));
+  --edge:rgba(191,148,255,.6);--edge2:rgba(247,201,72,.45);box-shadow:0 30px 70px -40px rgba(145,70,255,.8),0 1px 0 rgba(255,255,255,.06) inset}
+.ah-hero > *{position:relative;z-index:1;min-width:0}
+.ah-hero-main{display:grid;gap:.9rem;align-content:center}
+.ah-eyebrow{display:inline-flex;align-items:center;gap:.5rem;width:fit-content;font-family:var(--ah-display);font-size:var(--cds-font-size-caption);letter-spacing:.2em;text-transform:uppercase;color:var(--c-purple-l)}
+.ah-eyebrow svg.ic{width:1.05rem;height:1.05rem;color:var(--c-purple)}
+.ah-title{font-family:var(--ah-display);font-weight:700;font-size:clamp(3rem,8.5vw,5.8rem);line-height:.92;letter-spacing:-.02em;margin:0;padding-bottom:.06em;
+  background:linear-gradient(100deg,#FFFFFF 0%,#EFE6FF 38%,#BF94FF 72%,#9146FF 100%);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 6px 30px rgba(145,70,255,.45))}
+.ah-take{margin:0;max-width:62ch;font-size:.95rem;line-height:1.65;color:var(--color-fg-muted)}
+.ah .ah-take b{font-weight:600;color:var(--color-fg)}
+.ah-hero-top{display:flex;flex-wrap:wrap;align-items:center;gap:.5rem;margin-top:.2rem}
+.ah-chip-h{display:inline-flex;align-items:center;gap:.45rem;font-size:var(--cds-font-size-caption);font-weight:500;padding:.38rem .8rem;border-radius:999px;color:var(--color-fg);
+  background:rgba(255,255,255,.055);border:1px solid rgba(255,255,255,.1);white-space:nowrap}
+.ah-chip-h svg.ic{width:.95rem;height:.95rem;color:var(--c-purple-l)}
+.ah-chip-h.ah-live{text-decoration:none;font-weight:600;color:#fff;border-color:transparent;background:linear-gradient(135deg,#9146FF,#6E2BE0);box-shadow:0 8px 22px -10px rgba(145,70,255,.95)}
+.ah-chip-h.ah-live svg.ic{color:#fff}
+.ah-chip-h.ah-live:hover{filter:brightness(1.12)}
+.ah-chip-h.ah-age svg.ic{color:var(--c-gold)}
+.ah-fresh-dot{width:.5rem;height:.5rem;border-radius:50%;background:var(--c-green);box-shadow:0 0 0 0 rgba(52,211,153,.6);animation:ah-ping 2s infinite}
+.ah-fresh.is-stale .ah-fresh-dot{background:var(--c-amber);animation:none}
+@keyframes ah-ping{0%{box-shadow:0 0 0 0 rgba(52,211,153,.55)}70%{box-shadow:0 0 0 .5rem rgba(52,211,153,0)}100%{box-shadow:0 0 0 0 rgba(52,211,153,0)}}
+.ah-meta{margin:0}
+.ah-hstats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+.ah-hstat{padding:1.05rem 1.25rem;min-width:0}
+.ah-hstat:nth-child(odd){border-right:1px solid rgba(255,255,255,.09)}
+.ah-hstat:nth-child(-n+2){border-bottom:1px solid rgba(255,255,255,.09)}
+.ah-hstat .k{display:flex;align-items:center;gap:.45rem;font-size:var(--cds-font-size-caption);letter-spacing:.06em;text-transform:uppercase;color:var(--color-fg-muted)}
+.ah-hstat .k svg{color:var(--hc)}
+.ah-hstat .v{font-family:var(--ah-display);font-weight:700;font-size:clamp(1.9rem,3.6vw,2.7rem);line-height:1.1;color:#fff;font-variant-numeric:tabular-nums;margin-top:.25rem;letter-spacing:-.01em}
+.ah-hstat.is-gold .v{background:linear-gradient(180deg,#FFE7A3,var(--c-gold) 55%,var(--c-gold-d));-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 4px 18px rgba(247,201,72,.35))}
+
+/* ---------- tabs */
+.ah-tabs{position:sticky;top:10px;z-index:20;display:flex;flex-wrap:wrap;gap:.25rem;padding:.35rem;border-radius:999px;width:fit-content;max-width:100%;margin-inline:auto;--edge:rgba(191,148,255,.35);--edge2:rgba(255,255,255,.08)}
+.ah-tab-ind{position:absolute;top:.35rem;left:0;height:calc(100% - .7rem);width:0;border-radius:999px;z-index:0;background:linear-gradient(135deg,#9146FF,#6E2BE0);box-shadow:0 8px 22px -8px rgba(145,70,255,.9);
+  transition:left .45s var(--cds-ease-out),width .45s var(--cds-ease-out);opacity:0}
+.ah-tab-ind.is-ready{opacity:1}
+.ah-tab{position:relative;z-index:1;font:inherit;font-size:var(--cds-font-size-body);font-weight:500;display:inline-flex;align-items:center;gap:.45rem;padding:.55rem 1.05rem;border-radius:999px;border:0;background:transparent;color:var(--color-fg-muted);cursor:pointer;transition:color .3s}
+.ah-tab:hover{color:var(--color-fg)}
+.ah-tab[aria-selected=true]{color:#fff}
+.ah-tab:focus-visible,.ah-seg:focus-visible,.ah-link:focus-visible,.ah-more:focus-visible{outline:2px solid var(--c-purple-l);outline-offset:2px}
+
+/* ---------- bento pages */
+.ah-page{display:grid;gap:18px}
+.ah-page.bento{grid-template-columns:repeat(12,minmax(0,1fr));grid-auto-flow:row dense}
+.bento > .ah-grid{display:contents}
+.bento > *{grid-column:span 12;min-width:0}
+.bento .s-12{grid-column:span 12}.bento .s-8{grid-column:span 8}.bento .s-7{grid-column:span 7}.bento .s-6{grid-column:span 6}.bento .s-5{grid-column:span 5}.bento .s-4{grid-column:span 4}
+.bento .r-2{grid-row:span 2}
+@container (max-width:61rem){.bento .s-8,.bento .s-7,.bento .s-6,.bento .s-5,.bento .s-4{grid-column:span 12}.bento .r-2{grid-row:auto}}
+.ah-sec{display:grid;gap:var(--cds-gap-md);align-content:start}
+.ah-h2{display:flex;align-items:center;gap:.6rem;font-family:var(--ah-display);font-weight:700;font-size:1.05rem;margin:0;letter-spacing:.005em}
+.ah-h2 .bub,.ah-card h3 .bub{display:inline-grid;place-items:center;width:1.95rem;height:1.95rem;border-radius:.7rem;color:#fff;flex:none;
+  background:linear-gradient(135deg,color-mix(in srgb,var(--bc,var(--c-purple)) 80%,#fff),var(--bc,var(--c-purple)));box-shadow:0 6px 16px -8px var(--bc,var(--c-purple))}
+.ah-h2 .bub svg,.ah-card h3 .bub svg{width:1rem;height:1rem}
+.ah-sechead{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:var(--cds-gap-sm)}
+.ah-card,.ah-panel{border-radius:var(--r-lg);padding:clamp(1rem,2vw,1.4rem);display:grid;gap:var(--cds-gap-sm);align-content:start;min-width:0;transition:box-shadow .4s var(--cds-ease-out)}
+.ah-card:hover,.ah-panel:hover{box-shadow:0 1px 0 rgba(255,255,255,.05) inset,0 24px 54px -30px rgba(145,70,255,.55)}
+.ah-card.feature{--edge:rgba(191,148,255,.6);--edge2:rgba(247,201,72,.3);background:radial-gradient(ellipse 70% 60% at 0% 0%,rgba(145,70,255,.16),transparent 65%),linear-gradient(180deg,var(--glass-hi),transparent 60%),var(--glass)}
+.ah-card h3{display:flex;align-items:center;gap:.6rem;font-family:var(--ah-display);font-size:var(--cds-font-size-heading);font-weight:700;margin:0}
+.ah-note{margin:0;font-size:var(--cds-font-size-caption);color:var(--color-fg-muted);line-height:1.55}
+.ah-tag{font-size:var(--cds-font-size-caption);color:var(--c-purple-l);padding:.2rem .6rem;border-radius:999px;background:rgba(145,70,255,.14);border:1px solid rgba(145,70,255,.3)}
+.ah-tag:empty{display:none}
+
+/* ---------- tiles */
+.ah-tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,11rem),1fr));gap:14px}
+.ah-tile{border-radius:var(--r-md);padding:1rem 1.1rem;display:grid;gap:.28rem;align-content:start;min-width:0;overflow:hidden;
+  --edge:color-mix(in srgb,var(--tc) 55%,transparent);--edge2:rgba(255,255,255,.05);
+  background:radial-gradient(circle at 100% 0%,color-mix(in srgb,var(--tc) 24%,transparent),transparent 58%),linear-gradient(180deg,var(--glass-hi),transparent 60%),var(--glass);
+  transition:transform .35s var(--cds-ease-out),box-shadow .35s var(--cds-ease-out)}
+.ah-tile:hover,.ah-hl:hover{transform:translateY(-3px);box-shadow:0 1px 0 rgba(255,255,255,.05) inset,0 22px 40px -22px color-mix(in srgb,var(--tc) 70%,transparent)}
+.ah-tile .ico{width:2.1rem;height:2.1rem;border-radius:.75rem;display:grid;place-items:center;color:#fff;margin-bottom:.25rem;
+  background:linear-gradient(135deg,color-mix(in srgb,var(--tc) 75%,#fff),var(--tc));box-shadow:0 8px 18px -8px var(--tc)}
+.ah-tile .ico svg{width:1.1rem;height:1.1rem}
+.ah-lab{font-size:var(--cds-font-size-caption);color:var(--color-fg-muted);letter-spacing:.02em}
+.ah-big{font-family:var(--ah-display);font-weight:700;font-size:var(--cds-font-size-title);line-height:1.12;font-variant-numeric:tabular-nums;min-height:1.1em;overflow-wrap:anywhere;letter-spacing:-.01em}
+.ah-sub{font-size:var(--cds-font-size-caption);color:var(--color-fg-muted);font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+.ah-mini{display:inline-flex;align-items:center;gap:.3rem;padding:.12rem .55rem;border-radius:999px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.08);color:var(--color-fg-muted)}
+.ah-mini b{color:var(--color-fg);font-weight:600}
+.ah-tile .ah-sub,.ah-hl .ah-sub{display:flex;flex-wrap:wrap;align-items:center;gap:.35rem}
+.ah-c-blue{--tc:var(--c-purple)}.ah-c-purple{--tc:var(--c-purple)}.ah-c-sky{--tc:var(--c-sky)}.ah-c-violet{--tc:var(--c-violet)}.ah-c-pink{--tc:var(--c-pink)}.ah-c-amber{--tc:var(--c-amber)}.ah-c-green{--tc:var(--c-green)}.ah-c-cyan{--tc:var(--c-cyan)}.ah-c-gold{--tc:var(--c-gold)}.ah-c-red{--tc:var(--c-red)}
+#overview-tiles{grid-template-columns:repeat(2,minmax(0,1fr));align-content:stretch}
+#overview-tiles .ah-tile{align-content:center}
+#overview-tiles .is-wide{grid-column:span 2}
+#overview-tiles .is-wide .ah-big{font-size:2.1rem}
+.ah-tiles.is-community{grid-template-columns:1.5fr repeat(3,minmax(0,1fr))}
+.ah-tiles.is-community .is-wide .ah-big{font-size:2.2rem}
+@container (max-width:46rem){.ah-tiles.is-community{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.ah-link,.ah-more{font:inherit;font-size:var(--cds-font-size-caption);font-weight:500;display:inline-flex;align-items:center;gap:.35rem;border-radius:999px;padding:.32rem .8rem;color:var(--color-fg);cursor:pointer;
+  background:rgba(145,70,255,.14);border:1px solid rgba(145,70,255,.38);transition:background .25s,transform .25s}
+.ah-link:hover,.ah-more:hover{background:rgba(145,70,255,.26);transform:translateX(2px)}
+.ah-link svg.ic{width:.9rem;height:.9rem}
+.ah-more{justify-self:start;margin-top:.35rem}
+.ah-bar{display:flex;flex-wrap:wrap;gap:.35rem;align-items:center}
+.ah-seg{font:inherit;font-size:var(--cds-font-size-caption);font-weight:500;display:inline-flex;align-items:center;gap:.4rem;padding:.32rem .8rem;border:1px solid var(--color-border-line);border-radius:999px;background:rgba(255,255,255,.03);color:var(--color-fg-muted);cursor:pointer;transition:all .25s}
+.ah-seg i{width:.5rem;height:.5rem;border-radius:50%;background:var(--sc,var(--c-purple));display:inline-block}
+.ah-seg:hover{color:var(--color-fg);border-color:color-mix(in srgb,var(--sc,var(--c-purple)) 55%,transparent)}
+.ah-seg.is-on{color:#fff;background:color-mix(in srgb,var(--sc,var(--c-purple)) 32%,transparent);border-color:color-mix(in srgb,var(--sc,var(--c-purple)) 70%,transparent);box-shadow:0 6px 16px -10px var(--sc,var(--c-purple))}
+.ah-seg.is-on i{background:#fff}
+
+/* ---------- this month strip */
+#this-month{--edge:rgba(52,211,153,.4)}
+#tm-tiles{grid-template-columns:repeat(auto-fit,minmax(min(100%,9.5rem),1fr));gap:10px}
+#tm-tiles .ah-tile{background:rgba(255,255,255,.028);-webkit-backdrop-filter:none;backdrop-filter:none;box-shadow:none;padding:.85rem .95rem}
+#tm-tiles .ah-tile::before{background:linear-gradient(160deg,color-mix(in srgb,var(--tc) 45%,transparent),rgba(255,255,255,.05) 50%)}
+#tm-tiles .ah-tile .ico{width:1.75rem;height:1.75rem;border-radius:.6rem}
+#tm-tiles .ah-tile .ico svg{width:.95rem;height:.95rem}
+.ah-cmp{display:grid;gap:3px;margin-top:.35rem}
+.ah-cmp i{display:block;height:5px;border-radius:999px;width:0;transition:width 1s var(--cds-ease-out)}
+.ah-cmp i.now{background:linear-gradient(90deg,color-mix(in srgb,var(--tc) 60%,#fff),var(--tc))}
+.ah-cmp i.then{background:rgba(255,255,255,.14)}
+
+/* ---------- highlight + record bento */
+.ah-grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,19rem),1fr));gap:14px}
+.ah-bento3{grid-template-columns:minmax(0,1.3fr) minmax(0,1fr) minmax(0,1fr);grid-template-areas:"a b b" "a c d" "e f f"}
+.ah-bento3 > :nth-child(1){grid-area:a}.ah-bento3 > :nth-child(2){grid-area:b}.ah-bento3 > :nth-child(3){grid-area:c}
+.ah-bento3 > :nth-child(4){grid-area:d}.ah-bento3 > :nth-child(5){grid-area:e}.ah-bento3 > :nth-child(6){grid-area:f}
+@container (max-width:52rem){.ah-bento3{grid-template-columns:repeat(2,minmax(0,1fr));grid-template-areas:"a a" "b b" "c d" "e e" "f f"}}
+@container (max-width:30rem){.ah-bento3{grid-template-columns:minmax(0,1fr);grid-template-areas:"a" "b" "c" "d" "e" "f"}}
+.ah-hl{overflow:hidden;display:grid;grid-template-columns:auto minmax(0,1fr);gap:.2rem .95rem;align-items:center;align-content:center;min-width:0;padding:1rem 1.15rem;border-radius:var(--r-md);
+  --edge:color-mix(in srgb,var(--tc) 55%,transparent);--edge2:rgba(255,255,255,.05);
+  background:radial-gradient(circle at 0% 0%,color-mix(in srgb,var(--tc) 20%,transparent),transparent 60%),linear-gradient(180deg,var(--glass-hi),transparent 60%),var(--glass);
+  transition:transform .35s var(--cds-ease-out),box-shadow .35s var(--cds-ease-out)}
+.ah-hl .ico{grid-row:span 3;width:2.7rem;height:2.7rem;border-radius:.9rem;display:grid;place-items:center;color:#fff;
+  background:linear-gradient(135deg,color-mix(in srgb,var(--tc) 75%,#fff),var(--tc));box-shadow:0 10px 22px -10px var(--tc)}
+.ah-hl .ico svg{width:1.3rem;height:1.3rem}
+.ah-hl > :not(.ico){min-width:0}
+.ah-hl.is-feature{grid-template-columns:minmax(0,1fr);align-content:end;gap:.4rem;padding:1.4rem 1.5rem;min-height:15rem;
+  --edge:rgba(247,201,72,.75);--edge2:rgba(145,70,255,.45);
+  background:radial-gradient(ellipse 90% 70% at 100% 0%,rgba(247,201,72,.26),transparent 60%),radial-gradient(ellipse 80% 70% at 0% 100%,rgba(145,70,255,.25),transparent 62%),linear-gradient(180deg,var(--glass-hi),transparent 60%),var(--glass)}
+.ah-hl.is-feature .ico{grid-row:auto;width:3.2rem;height:3.2rem;border-radius:1rem;margin-bottom:auto;background:linear-gradient(135deg,#FFE7A3,var(--c-gold) 55%,var(--c-gold-d));color:#3A2A00;box-shadow:0 12px 30px -10px rgba(247,201,72,.8)}
+.ah-hl.is-feature .ah-big{font-size:clamp(2.4rem,5vw,3.4rem);background:linear-gradient(180deg,#FFF3CC,var(--c-gold) 60%,var(--c-gold-d));-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 6px 24px rgba(247,201,72,.35))}
+.ah-hl.is-feature .ah-lab{font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;color:#F3DDA0}
+.ah-hl.is-feature::after{content:"";position:absolute;right:-30px;top:-30px;width:170px;height:170px;border-radius:50%;border:1px dashed rgba(247,201,72,.25);box-shadow:0 0 0 22px rgba(247,201,72,.04),0 0 0 46px rgba(247,201,72,.025);pointer-events:none}
+.ah-hl.is-wide .ah-big{font-size:1.85rem}
+
+/* ---------- charts */
+.ah-wrap{position:relative;min-width:0}
+.ah-chart{min-height:240px}
+.ah-chart.is-mini{min-height:210px}
+.ah-chart.is-heat{min-height:150px}
+.ah-chart.is-small{min-height:190px}
+.ah-chart svg{display:block;overflow:visible}
+.ah-tip{position:absolute;pointer-events:none;background:var(--cds-surface-popover);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border:1px solid rgba(191,148,255,.3);border-radius:12px;
+  box-shadow:var(--cds-shadow-popover);padding:.45rem .7rem;font-size:var(--cds-font-size-caption);white-space:nowrap;z-index:5;font-variant-numeric:tabular-nums;transition:left .12s ease-out,top .12s ease-out}
+.ah-tip .ah-tip-k{color:var(--cds-text-secondary);display:block;font-size:.7rem;letter-spacing:.03em}
+.ah-tip span:last-child{font-weight:600}
+.ah-tick{fill:var(--color-fg-muted);font-size:.7rem;font-family:var(--font-anthropic-sans)}
+.ah-ann{fill:#FFE7A3;font-size:.72rem;font-family:var(--ah-display);font-weight:700}
+.ah-legend{display:flex;align-items:center;gap:4px;justify-content:flex-end;font-size:.7rem;color:var(--color-fg-muted)}
+.ah-legend i{width:12px;height:12px;border-radius:3px}
+.ah-legend i:nth-of-type(1){background:var(--h0)}.ah-legend i:nth-of-type(2){background:var(--h1)}.ah-legend i:nth-of-type(3){background:var(--h2)}.ah-legend i:nth-of-type(4){background:var(--h3)}.ah-legend i:nth-of-type(5){background:var(--h4)}
+.ah-legend span{margin:0 4px}
+.ah-heatcell{transition:stroke .15s}
+.ah-chart-sum{display:flex;flex-wrap:wrap;gap:.4rem}
+
+/* ---------- tables */
+.ah-scroll{overflow-x:auto;max-width:100%}
+.ah-table{width:100%;border-collapse:separate;border-spacing:0;font-size:var(--cds-font-size-body);font-variant-numeric:tabular-nums}
+.ah-table th{text-align:left;font-weight:600;font-size:.68rem;letter-spacing:.08em;text-transform:uppercase;color:var(--color-fg-muted);padding:.5rem .6rem;border-bottom:1px solid var(--color-border-line);white-space:nowrap}
+.ah-table td{padding:.6rem .6rem;border-bottom:1px solid rgba(255,255,255,.05);vertical-align:middle}
+.ah-table tbody tr{transition:background .2s}
+.ah-table tbody tr:hover td{background:rgba(145,70,255,.08)}
+.ah-table tbody tr:hover td:first-child{box-shadow:inset 2px 0 0 var(--c-purple)}
+.ah-table tr:last-child td{border-bottom:0}
+.ah-table .num{text-align:right;white-space:nowrap}
+.ah-table th.num{text-align:right}
+.ah-table .ah-dim{color:var(--color-fg-muted);font-size:var(--cds-font-size-caption)}
+.ah-table .yr{font-family:var(--ah-display);font-weight:700}
+.ah-cellbar{display:flex;align-items:center;gap:var(--cds-gap-sm);min-width:9rem}
+.ah-cellbar i{display:block;height:.5rem;border-radius:999px;min-width:2px;background:linear-gradient(90deg,#6E36D6,var(--c-purple-l));transition:width 1s var(--cds-ease-out)}
+.ah-cellbar i.is-gold{background:linear-gradient(90deg,var(--c-gold-d),#FFE7A3)}
+.ah-cellbar span{min-width:3.2rem;text-align:right}
+.ah-cellbar.is-right{justify-content:flex-end}
+.ah-gchip{display:inline-flex;align-items:center;gap:.4rem;padding:.16rem .62rem;border-radius:999px;font-size:var(--cds-font-size-caption);white-space:nowrap;background:color-mix(in srgb,var(--gc) 14%,transparent);border:1px solid color-mix(in srgb,var(--gc) 38%,transparent)}
+.ah-gchip::before{content:"";width:.5rem;height:.5rem;border-radius:50%;background:var(--gc);box-shadow:0 0 8px var(--gc)}
+.ah-pill{display:inline-block;min-width:2.6rem;text-align:center;padding:.12rem .55rem;border-radius:999px;font-weight:600;background:color-mix(in srgb,var(--pc,var(--c-violet)) 18%,transparent);border:1px solid color-mix(in srgb,var(--pc,var(--c-violet)) 40%,transparent);color:var(--color-fg)}
+
+/* ---------- bar lists */
+.ah-rows{display:grid;gap:.5rem;align-content:start}
+.ah-row{display:grid;grid-template-columns:1.9rem minmax(0,10.5rem) minmax(0,1fr) auto;gap:var(--cds-gap-sm);align-items:center;font-size:var(--cds-font-size-body);min-height:1.8rem;padding:.12rem .25rem;border-radius:10px;transition:background .2s}
+.ah-row:hover{background:rgba(255,255,255,.035)}
+.ah-row.no-rank{grid-template-columns:minmax(0,11.5rem) minmax(0,1fr) auto}
+.ah-rk{display:grid;place-items:center;width:1.65rem;height:1.65rem;border-radius:50%;font-size:.7rem;font-weight:700;color:var(--color-fg-muted);background:rgba(255,255,255,.06);font-variant-numeric:tabular-nums}
+.ah-rk.r1{background:linear-gradient(135deg,#FFE7A3,var(--c-gold));color:#3A2A00}.ah-rk.r2{background:linear-gradient(135deg,#fff,var(--c-silver));color:#1B2230}.ah-rk.r3{background:linear-gradient(135deg,#F6C7A0,var(--c-bronze));color:#2D1600}
+.ah-nm{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;display:flex;align-items:center;gap:.5rem;min-width:0}
+.ah-nm > span{overflow:hidden;text-overflow:ellipsis}
+.ah-track{height:.55rem;position:relative;border-radius:999px;background:rgba(255,255,255,.06);overflow:hidden}
+.ah-track i{position:absolute;inset:0 auto 0 0;border-radius:999px;width:0;background:linear-gradient(90deg,color-mix(in srgb,var(--rc,var(--c-purple)) 55%,#000),var(--rc,var(--c-purple)));box-shadow:0 0 12px color-mix(in srgb,var(--rc,var(--c-purple)) 60%,transparent);transition:width 1s var(--cds-ease-out)}
+.ah-val{font-variant-numeric:tabular-nums;white-space:nowrap;font-size:var(--cds-font-size-caption);color:var(--color-fg-muted);display:inline-flex;align-items:center;gap:.35rem}
+.ah-val b{color:var(--color-fg);font-weight:600}
+.ah-yr{font-size:.68rem;padding:.05rem .45rem;border-radius:999px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.08)}
+.ah-collapsible:not(.is-open) > .is-extra{display:none}
+
+/* ---------- podium */
+.ah-podium{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;align-items:end;margin-top:.4rem}
+.ah-pod{position:relative;display:grid;gap:.25rem;justify-items:center;text-align:center;min-width:0;transition:transform .35s var(--cds-ease-out)}
+.ah-pod:hover{transform:translateY(-4px)}
+.ah-pod.p1{--mc:var(--c-gold);--mc2:#FFE7A3}.ah-pod.p2{--mc:var(--c-silver);--mc2:#FFFFFF}.ah-pod.p3{--mc:var(--c-bronze);--mc2:#F6C7A0}
+.ah-av-pod{width:3.4rem;height:3.4rem;border-radius:50%;display:grid;place-items:center;font-family:var(--ah-display);font-weight:700;font-size:1.25rem;color:#fff;
+  background:radial-gradient(circle at 30% 25%,rgba(255,255,255,.25),transparent 55%),linear-gradient(135deg,#6E36D6,#2A1F45);box-shadow:0 0 0 3px var(--mc),0 10px 26px -8px var(--mc)}
+.ah-pod.p1 .ah-av-pod{width:4.4rem;height:4.4rem;font-size:1.6rem}
+.ah-medal{margin-top:-1.1rem;position:relative;width:1.55rem;height:1.55rem;border-radius:50%;display:grid;place-items:center;font-family:var(--ah-display);font-weight:700;font-size:.75rem;color:#1a1300;
+  background:linear-gradient(135deg,var(--mc2),var(--mc));box-shadow:0 0 0 3px #16141f}
+.ah-pod .ah-crown{color:var(--c-gold);height:1.5rem;filter:drop-shadow(0 4px 10px rgba(247,201,72,.6))}
+.ah-pod .ah-crown svg{width:1.5rem;height:1.5rem}
+.ah-pod .ah-pname{font-weight:600;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;margin-top:.2rem}
+.ah-pod .ah-big{font-size:1.15rem;color:var(--mc2)}
+.ah-pod.p1 .ah-big{font-size:1.55rem;background:linear-gradient(180deg,#FFF3CC,var(--c-gold));-webkit-background-clip:text;background-clip:text;color:transparent}
+.ah-step{width:100%;margin-top:.5rem;border-radius:14px 14px 6px 6px;display:grid;place-items:center;font-family:var(--ah-display);font-weight:700;color:rgba(255,255,255,.9);letter-spacing:.06em;
+  background:linear-gradient(180deg,color-mix(in srgb,var(--mc) 40%,transparent),color-mix(in srgb,var(--mc) 8%,transparent));border:1px solid color-mix(in srgb,var(--mc) 50%,transparent);border-bottom:0;
+  box-shadow:0 -10px 30px -18px var(--mc) inset}
+.ah-pod.p1 .ah-step{height:5.6rem;font-size:1.3rem}.ah-pod.p2 .ah-step{height:4rem}.ah-pod.p3 .ah-step{height:3rem}
+.ah-step span{text-shadow:0 2px 10px rgba(0,0,0,.4)}
+
+/* ---------- emotes */
+.ah-emotes{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:10px;min-height:4rem;align-content:start}
+.ah-emote{grid-column:span 3;display:grid;grid-template-columns:auto minmax(0,1fr);grid-template-rows:auto auto;column-gap:.6rem;align-items:center;border-radius:14px;padding:.55rem .7rem;min-width:0;
+  background:rgba(255,255,255,.03);border:1px solid color-mix(in srgb,var(--ec) 30%,rgba(255,255,255,.06));transition:transform .3s var(--cds-ease-out),border-color .3s,background .3s}
+.ah-emote:hover{transform:translateY(-3px);border-color:color-mix(in srgb,var(--ec) 70%,transparent);background:color-mix(in srgb,var(--ec) 10%,transparent)}
+.ah-emote .em-img{grid-row:span 2}
+.ah-emote b{font-weight:700;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:.82rem}
+.ah-emote span{font-size:var(--cds-font-size-caption);color:var(--color-fg-muted);font-variant-numeric:tabular-nums}
+.ah-emote.top{grid-column:span 4;padding:.8rem .9rem;background:radial-gradient(circle at 0% 0%,color-mix(in srgb,var(--mc) 22%,transparent),transparent 65%),rgba(255,255,255,.03);border-color:color-mix(in srgb,var(--mc) 55%,transparent)}
+.ah-emote.top b{font-family:var(--ah-display);font-size:var(--cds-font-size-heading)}
+.ah-emote.top span{color:var(--mc)}
+.ah-emote.t1{--mc:var(--c-gold)}.ah-emote.t2{--mc:var(--c-silver)}.ah-emote.t3{--mc:var(--c-bronze)}
+@container (max-width:46rem){.ah-emote{grid-column:span 6}.ah-emote.top{grid-column:span 12}}
+.em-img{width:2rem;height:2rem;border-radius:.55rem;display:grid;place-items:center;flex:none;overflow:hidden;font-family:var(--ah-display);font-weight:700;font-size:.85rem;color:#fff;
+  background:linear-gradient(135deg,color-mix(in srgb,var(--ec,var(--c-purple)) 70%,#fff),var(--ec,var(--c-purple)))}
+.em-img.has-img{background:rgba(255,255,255,.04)}
+.em-img img{width:100%;height:100%;object-fit:contain}
+.ah-emote.top .em-img{width:3rem;height:3rem;border-radius:.8rem;font-size:1.1rem}
+.ah-row .em-img{width:1.6rem;height:1.6rem;border-radius:.45rem;font-size:.7rem}
+
+/* ---------- games */
+@property --p{syntax:'<number>';inherits:true;initial-value:0}
+.ah-gfeat{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-bottom:.45rem}
+.ah-gtile{position:relative;display:grid;justify-items:center;text-align:center;gap:.6rem;padding:1rem .7rem .9rem;border-radius:16px;min-width:0;
+  background:radial-gradient(circle at 50% 0%,color-mix(in srgb,var(--gc) 22%,transparent),transparent 70%),rgba(255,255,255,.03);border:1px solid color-mix(in srgb,var(--gc) 32%,transparent);
+  transition:transform .3s var(--cds-ease-out),border-color .3s}
+.ah-gtile:hover{transform:translateY(-3px);border-color:color-mix(in srgb,var(--gc) 70%,transparent)}
+.ah-gring{position:relative;width:4.8rem;height:4.8rem;display:grid;place-items:center;transition:--p 1.3s var(--cds-ease-out);filter:drop-shadow(0 0 8px color-mix(in srgb,var(--gc) 55%,transparent))}
+.ah-gring::before{content:"";position:absolute;inset:0;border-radius:50%;background:conic-gradient(var(--gc) calc(var(--p) * 1%),rgba(255,255,255,.08) 0);
+  -webkit-mask:radial-gradient(farthest-side,transparent calc(100% - 8px),#000 calc(100% - 7px));mask:radial-gradient(farthest-side,transparent calc(100% - 8px),#000 calc(100% - 7px))}
+.ah-gring b{position:relative;font-family:var(--ah-display);font-size:.95rem;font-variant-numeric:tabular-nums}
+.ah-gtile .tx{display:grid;justify-items:center;gap:.2rem;min-width:0;max-width:100%}
+.ah-gtile .tx b{font-weight:700;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.ah-gtile .rk{font-family:var(--ah-display);font-weight:700;font-size:.72rem;padding:.08rem .5rem;border-radius:999px;color:#1a1300;background:linear-gradient(135deg,#fff,var(--c-silver))}
+.ah-gtile.g1 .rk{background:linear-gradient(135deg,#FFE7A3,var(--c-gold))}.ah-gtile.g3 .rk{background:linear-gradient(135deg,#F6C7A0,var(--c-bronze))}
+.ah-gtile .hrs{font-size:var(--cds-font-size-caption);color:var(--color-fg-muted)}
+@container (max-width:30rem){.ah-gfeat{grid-template-columns:minmax(0,1fr)}}
+
+/* ---------- commands */
+.ah-cmds{grid-template-columns:repeat(auto-fill,minmax(min(100%,12.5rem),1fr));gap:10px}
+.ah-cmd{display:grid;gap:.45rem;padding:.8rem .9rem;border-radius:14px;background:rgba(255,255,255,.03);border:1px solid rgba(61,214,245,.18);transition:transform .3s var(--cds-ease-out),border-color .3s}
+.ah-cmd:hover{transform:translateY(-3px);border-color:rgba(61,214,245,.55)}
+.ah-cmd-top{display:flex;align-items:center;justify-content:space-between;gap:.5rem}
+.ah-cmd code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:.82rem;font-weight:600;padding:.18rem .55rem;border-radius:8px;color:#BFF3FF;background:rgba(61,214,245,.12);border:1px solid rgba(61,214,245,.3);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.ah-cmd .n{font-family:var(--ah-display);font-weight:700;font-size:1.25rem;font-variant-numeric:tabular-nums}
+.ah-cmd .n small{font-family:var(--font-anthropic-sans);font-weight:400;font-size:.7rem;color:var(--color-fg-muted);margin-left:.25rem}
+.ah-cmd .ah-track{--rc:var(--c-cyan);height:.4rem}
+
+/* ---------- last stream */
+.ah-now{display:grid;gap:var(--cds-gap-sm);align-content:start}
+.ah-count{font-family:var(--ah-display);font-weight:700;font-size:1.7rem;line-height:1.15;display:flex;flex-wrap:wrap;align-items:center;gap:.5rem;letter-spacing:-.01em}
+.ah-count small{flex-basis:100%;display:flex;flex-wrap:wrap;gap:.35rem;font-family:var(--font-anthropic-sans);font-weight:400;font-size:var(--cds-font-size-caption);color:var(--color-fg-muted);margin-top:.15rem}
+.ah-stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,7rem),1fr));gap:10px}
+.ah-stat{display:grid;gap:.1rem;padding:.7rem .85rem;border-radius:14px;min-width:0;position:relative;overflow:hidden;
+  background:linear-gradient(160deg,color-mix(in srgb,var(--sc2) 16%,transparent),rgba(255,255,255,.02) 70%);border:1px solid color-mix(in srgb,var(--sc2) 30%,transparent)}
+.ah-stat span{font-size:var(--cds-font-size-caption);color:var(--color-fg-muted)}
+.ah-stat b{font-family:var(--ah-display);font-size:1.35rem;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+.ah-chips{display:flex;flex-wrap:wrap;gap:.4rem;align-items:center}
+.ah-chip{display:inline-flex;align-items:center;gap:.35rem;padding:.2rem .65rem;border-radius:999px;font-size:var(--cds-font-size-caption);max-width:100%;
+  background:color-mix(in srgb,var(--cc,var(--c-purple)) 13%,transparent);border:1px solid color-mix(in srgb,var(--cc,var(--c-purple)) 36%,transparent)}
+.ah-chip svg{width:.9rem;height:.9rem;color:var(--cc,var(--c-purple))}
+a.ah-chip{text-decoration:none;font-weight:600}
+.ah-delta{display:inline-flex;align-items:center;gap:.25rem;font-size:var(--cds-font-size-caption);font-weight:600;padding:.08rem .5rem;border-radius:999px;white-space:nowrap}
+.ah-delta svg{width:.85rem;height:.85rem}
+.ah-delta.up{color:#6EE7B7;background:rgba(52,211,153,.14)}
+.ah-delta.down{color:#FCA5A5;background:rgba(248,113,113,.13)}
+.ah-delta.flat{color:var(--color-fg-muted);background:rgba(255,255,255,.06)}
+
+#last-stream{grid-template-rows:auto 1fr}
+#last-body{display:flex;flex-direction:column;gap:.8rem;height:100%}
+.ah-spark{margin-top:auto;display:grid;gap:.55rem;padding-top:.85rem;border-top:1px solid rgba(255,255,255,.06)}
+.ah-spark-h{display:flex;justify-content:space-between;gap:.5rem;font-size:var(--cds-font-size-caption);color:var(--color-fg-muted)}
+.ah-spark-h span:first-child{color:var(--color-fg);font-weight:600}
+.ah-spark-bars{display:grid;grid-template-columns:repeat(30,minmax(0,1fr));gap:4px;align-items:end;height:68px}
+.ah-spark-bars i{display:block;border-radius:4px 4px 2px 2px;background:linear-gradient(180deg,#BF94FF,#5C16C5);transform-origin:bottom;animation:ah-grow .8s var(--cds-ease-out) both;animation-delay:calc(var(--i) * 18ms);transition:filter .2s}
+.ah-spark-bars i:hover{filter:brightness(1.35)}
+.ah-spark-bars i.off{background:rgba(255,255,255,.07);height:4px}
+.ah-spark-bars i.last{background:linear-gradient(180deg,#FFE7A3,#D99A12);box-shadow:0 0 12px rgba(247,201,72,.5)}
+@keyframes ah-grow{from{transform:scaleY(0)}}
+.ah-cellbar .ah-pill{min-width:3.9rem}
+.ah-try{font-size:var(--cds-font-size-caption);color:var(--color-fg-muted);align-self:center;margin-right:.1rem}
+
+/* ---------- milestones */
+.ah-next{display:grid;gap:.9rem}
+.ah-goal{display:grid;grid-template-columns:auto minmax(0,1fr);gap:.9rem;align-items:center;padding:.55rem .65rem;border-radius:16px;background:rgba(255,255,255,.025);border:1px solid rgba(255,255,255,.06);transition:transform .3s var(--cds-ease-out)}
+.ah-goal:hover{transform:translateX(3px)}
+.ah-ring{position:relative;width:4.4rem;height:4.4rem}
+.ah-ring svg{width:100%;height:100%;transform:rotate(-90deg)}
+.ah-ring circle{fill:none;stroke-width:7}
+.ah-ring .trk{stroke:rgba(255,255,255,.08)}
+.ah-ring .arc{stroke-linecap:round;transition:stroke-dashoffset 1.3s var(--cds-ease-out);filter:drop-shadow(0 0 6px var(--gc2))}
+.ah-ring b{position:absolute;inset:0;display:grid;place-items:center;font-family:var(--ah-display);font-size:.9rem;font-variant-numeric:tabular-nums}
+.ah-goal .t{display:grid;gap:.1rem;min-width:0}
+.ah-goal .t b{font-family:var(--ah-display);font-size:.98rem}
+.ah-goal .t span{font-size:var(--cds-font-size-caption);color:var(--color-fg-muted)}
+.ah-tl{list-style:none;margin:0;padding:0;columns:2 22rem;column-gap:2.5rem}
+.ah-tl li{display:grid;grid-template-columns:2.2rem minmax(0,1fr);gap:var(--cds-gap-sm);align-items:center;padding:.4rem 0;position:relative;break-inside:avoid}
+.ah-tl li::before{content:"";position:absolute;left:calc(1.1rem - 1px);top:0;bottom:0;width:2px;background:linear-gradient(180deg,rgba(145,70,255,.5),rgba(145,70,255,.15))}
+.ah-tl .dot{width:2.2rem;height:2.2rem;border-radius:50%;display:grid;place-items:center;color:#fff;background:linear-gradient(135deg,color-mix(in srgb,var(--mk) 70%,#fff),var(--mk));box-shadow:0 0 0 4px #15141c,0 6px 16px -6px var(--mk);position:relative;z-index:1}
+.ah-tl .dot svg{width:1rem;height:1rem}
+.ah-tl .when{font-size:var(--cds-font-size-caption);color:var(--color-fg-muted);font-variant-numeric:tabular-nums}
+.ah-tl .what{font-weight:600}
+.ah-tl li.is-year{padding:.7rem 0 .15rem}
+.ah-tl li.is-year span{width:.9rem;height:.9rem;border-radius:50%;margin-left:.65rem;background:#15141c;border:2px solid var(--c-purple-l);position:relative;z-index:1}
+.ah-tl .yr-mark{font-family:var(--ah-display);font-weight:700;color:var(--c-purple-l);font-size:1.05rem}
+
+/* ---------- find yourself + team */
+.ah-search{display:flex;align-items:center;gap:.6rem;padding:.7rem 1rem;border-radius:999px;cursor:text;border:1px solid rgba(145,70,255,.4);background:rgba(145,70,255,.07);transition:box-shadow .25s,border-color .25s}
+.ah-search svg{width:1.1rem;height:1.1rem;color:var(--c-purple-l);flex:none}
+.ah-search input{flex:1;min-width:0;border:0;outline:0;background:transparent;color:var(--color-fg);font:inherit;font-size:var(--cds-font-size-body)}
+.ah-search:focus-within{border-color:var(--c-purple);box-shadow:0 0 0 4px rgba(145,70,255,.22)}
+.ah-sugg{display:flex;flex-wrap:wrap;gap:.4rem}
+.ah-sugg:empty{display:none}
+.ah-sugg button{font:inherit;font-size:var(--cds-font-size-caption);padding:.28rem .8rem;border-radius:999px;border:1px solid var(--color-border-line);background:rgba(255,255,255,.03);color:var(--color-fg);cursor:pointer}
+.ah-sugg button:hover,.ah-sugg button:focus-visible{border-color:var(--c-purple);background:rgba(145,70,255,.16);outline:none}
+.ah-me{display:grid;gap:var(--cds-gap-sm);padding:1rem 1.1rem;border-radius:var(--r-md);background:radial-gradient(circle at 0% 0%,rgba(145,70,255,.22),transparent 65%),rgba(255,255,255,.03);border:1px solid rgba(145,70,255,.35);animation:ah-rise .45s var(--cds-ease-out)}
+.ah-me-name{font-family:var(--ah-display);font-weight:700;font-size:var(--cds-font-size-title);overflow-wrap:anywhere}
+.ah-team{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,12.5rem),1fr));gap:10px}
+.ah-member{display:grid;grid-template-columns:auto minmax(0,1fr);gap:.1rem .7rem;align-items:center;padding:.6rem .75rem;border-radius:14px;min-width:0;
+  background:rgba(255,255,255,.03);border:1px solid color-mix(in srgb,var(--rc2) 28%,rgba(255,255,255,.05));transition:transform .3s var(--cds-ease-out),border-color .3s}
+.ah-member:hover{transform:translateY(-3px);border-color:color-mix(in srgb,var(--rc2) 65%,transparent)}
+.ah-av{grid-row:span 2;width:2.4rem;height:2.4rem;border-radius:50%;display:grid;place-items:center;color:#fff;font-family:var(--ah-display);font-weight:700;background:linear-gradient(135deg,color-mix(in srgb,var(--rc2) 65%,#fff),var(--rc2))}
+.ah-member b{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.ah-member span{display:inline-flex;align-items:center;gap:.3rem;font-size:var(--cds-font-size-caption);color:var(--color-fg-muted);min-width:0}
+.ah-member span svg{width:.85rem;height:.85rem;color:var(--rc2);flex:none}
+.ah-member span em{font-style:normal;color:var(--color-fg)}
+
+.ah a{color:inherit;text-decoration-color:rgba(191,148,255,.5);text-underline-offset:2px}
+.ah a:hover{text-decoration-color:var(--c-purple-l)}
+.ah [data-dash-source-state=empty]{color:transparent}
+.ah-fail{display:flex;align-items:center;justify-content:center;gap:.5rem;min-height:inherit;height:100%;color:var(--color-fg-muted);font-size:var(--cds-font-size-caption)}
+.ah-fail::before{content:"";width:.375rem;height:.375rem;border-radius:50%;background:var(--color-bad)}
+.ah-foot{color:var(--color-fg-muted);font-size:var(--cds-font-size-caption);text-align:center;padding:1rem 1rem 0;border-top:1px solid var(--color-border-line);max-width:80ch;margin-inline:auto}
 .ah-foot a{color:inherit;font-weight:600}
+
+/* ---------- motion */
+@keyframes ah-rise{from{opacity:0;transform:translateY(12px) scale(.985);filter:blur(4px)}to{opacity:1;transform:none;filter:none}}
+@media (prefers-reduced-motion:no-preference){
+  .ah-page:not([hidden]) > *, .ah-page:not([hidden]) > .ah-grid > *{animation:ah-rise .6s var(--cds-ease-out) both}
+  .ah-page:not([hidden]) > :nth-child(2), .ah-page:not([hidden]) > .ah-grid:nth-child(2) > *{animation-delay:.06s}
+  .ah-page:not([hidden]) > :nth-child(3), .ah-page:not([hidden]) > .ah-grid:nth-child(3) > *{animation-delay:.12s}
+  .ah-page:not([hidden]) > :nth-child(4), .ah-page:not([hidden]) > .ah-grid:nth-child(4) > *{animation-delay:.18s}
+  .ah-page:not([hidden]) > :nth-child(5), .ah-page:not([hidden]) > .ah-grid:nth-child(5) > *{animation-delay:.24s}
+  .ah-page:not([hidden]) > :nth-child(n+6){animation-delay:.3s}
+  .ah-hero{animation:ah-rise .7s var(--cds-ease-out) both}
+}
+@media (prefers-reduced-motion:reduce){.dash-skeleton,.ah-fresh-dot,.ah-spark-bars i{animation:none}*{transition:none!important}}
+
+/* ---------- small screens */
+@media (max-width:760px){
+  .ah-hero{grid-template-columns:minmax(0,1fr)}
+  .ah-tabs{border-radius:22px;justify-content:center}
+  .ah-tab{padding:.5rem .8rem}
+  .ah-row{grid-template-columns:1.7rem minmax(0,7.5rem) minmax(0,1fr) auto}.ah-row.no-rank{grid-template-columns:minmax(0,8rem) minmax(0,1fr) auto}
+  .ah-hide-sm{display:none}.ah-podium{gap:8px}
+}
+@media (max-width:420px){.ah-hstat{padding:.85rem .9rem}.ah-tab svg{display:none}}
 </style>
 <script src="d3.min.js"></script>
 <script>
@@ -83,256 +478,30 @@ a{color:#40B0FF}
 </script>
 </head>
 <body>
-<style>
-@font-face{font-family:"AH Poppins";src:url(data:font/woff2;base64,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) format("woff2");font-weight:700;font-style:normal;font-display:swap}
-/* Layout: navy brand banner on top, colourful pill tabs, then cards with one colour per kind of number. */
-.ah{
-  --c-blue:#1F69FF;--c-sky:#40B0FF;--c-ice:#7DD3FF;--c-violet:#8B5CF6;--c-pink:#EC4899;--c-amber:#F59E0B;
-  --c-green:#10B981;--c-cyan:#06B6D4;--c-red:#F43F5E;--c-gold:#F5B700;--c-silver:#A9B4C6;--c-bronze:#D08A4E;
-  --navy0:#060A15;--navy1:#0D1F3F;--hero-fg:#F2F8FF;--hero-muted:#A9C4E4;
-  --ah-display:"AH Poppins",var(--font-anthropic-sans);
-  max-width:1180px;margin-inline:auto;display:grid;gap:var(--cds-gap-lg);font-family:var(--font-anthropic-sans);color:var(--color-fg)}
-.ah *{box-sizing:border-box}
-.ah svg.ic{width:1.1em;height:1.1em;flex:none;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
-
-/* ---------- banner */
-.ah-hero{position:relative;overflow:hidden;border-radius:calc(var(--cds-radius) * 2.5);padding:clamp(1.25rem,4vw,2.5rem);color:var(--hero-fg);
-  background:radial-gradient(ellipse 70% 90% at 95% 0%,rgba(64,176,255,.45),transparent 60%),radial-gradient(ellipse 55% 80% at 0% 100%,rgba(31,105,255,.35),transparent 65%),linear-gradient(140deg,var(--navy0),var(--navy1));
-  box-shadow:0 18px 40px -22px rgba(31,105,255,.55);display:grid;gap:var(--cds-gap-md)}
-.ah-hero::after{content:"";position:absolute;inset:0;pointer-events:none;opacity:.5;background-image:radial-gradient(1.5px 1.5px at 12% 22%,#fff,transparent 60%),radial-gradient(1px 1px at 33% 12%,#fff,transparent 60%),radial-gradient(1px 1px at 58% 30%,#fff,transparent 60%),radial-gradient(1.5px 1.5px at 81% 62%,#fff,transparent 60%),radial-gradient(1px 1px at 91% 18%,#fff,transparent 60%),radial-gradient(1px 1px at 7% 70%,#fff,transparent 60%),radial-gradient(1px 1px at 46% 88%,#fff,transparent 60%),radial-gradient(1px 1px at 70% 8%,#fff,transparent 60%)}
-.ah-hero > *{position:relative;z-index:1}
-.ah-hero-top{display:flex;flex-wrap:wrap;align-items:center;gap:.6rem}
-.ah-eyebrow{font-family:var(--ah-display);font-size:var(--cds-font-size-caption);letter-spacing:.18em;text-transform:uppercase;color:var(--c-ice)}
-.ah-chip-h{font-size:var(--cds-font-size-caption);padding:.2rem .65rem;border-radius:999px;background:rgba(125,211,255,.14);border:1px solid rgba(125,211,255,.3);color:var(--hero-fg)}
-.ah-title{font-family:var(--ah-display);font-weight:700;font-size:clamp(2.4rem,7vw,4.4rem);line-height:.95;letter-spacing:-.01em;margin:0;
-  background:linear-gradient(90deg,#FFFFFF 0%,var(--c-ice) 55%,var(--c-sky) 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
-.ah-take{margin:0;max-width:66ch;font-size:var(--cds-font-size-body);line-height:1.6;color:var(--hero-muted)}
-.ah .ah-take b{font-weight:600;color:var(--hero-fg)}
-.ah-hstats{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,9rem),1fr));gap:var(--cds-gap-sm);margin-top:var(--cds-gap-xs)}
-.ah-hstat{border-radius:var(--cds-radius);padding:.7rem .9rem;background:rgba(255,255,255,.06);border:1px solid rgba(125,211,255,.18);backdrop-filter:blur(2px);min-width:0}
-.ah-hstat .k{display:flex;align-items:center;gap:.4rem;font-size:var(--cds-font-size-caption);color:var(--hero-muted)}
-.ah-hstat .k svg{color:var(--hc)}
-.ah-hstat .v{font-family:var(--ah-display);font-size:var(--cds-font-size-title);line-height:1.15;color:#fff;font-variant-numeric:tabular-nums;margin-top:.15rem}
-.ah-meta{margin:0;font-size:var(--cds-font-size-caption);color:var(--hero-muted)}
-
-/* ---------- tabs */
-.ah-tabs{display:flex;flex-wrap:wrap;gap:var(--cds-gap-xs);padding:.3rem;border-radius:999px;background:var(--color-panel);border:1px solid var(--color-border-line);width:fit-content;max-width:100%}
-.ah-tab{font:inherit;font-size:var(--cds-font-size-body);display:inline-flex;align-items:center;gap:.45rem;padding:.45rem .95rem;border-radius:999px;border:0;background:transparent;color:var(--color-fg-muted);cursor:pointer;transition:background var(--cds-dur-slow) var(--cds-ease-out),color var(--cds-dur-slow)}
-.ah-tab:hover{color:var(--color-fg);background:color-mix(in srgb,var(--c-sky) 12%,transparent)}
-.ah-tab[aria-selected=true]{color:#fff;background:linear-gradient(135deg,var(--c-sky),var(--c-blue));box-shadow:0 6px 16px -8px rgba(31,105,255,.8)}
-.ah-tab:focus-visible,.ah-seg:focus-visible,.ah-link:focus-visible{outline:2px solid var(--c-sky);outline-offset:2px}
-
-/* ---------- building blocks */
-.ah-page{display:grid;gap:var(--cds-gap-xl)}
-.ah-sec{display:grid;gap:var(--cds-gap-md)}
-.ah-h2{display:flex;align-items:center;gap:.55rem;font-family:var(--ah-display);font-size:var(--cds-font-size-heading);margin:0;letter-spacing:.01em}
-.ah-h2 .bub,.ah-card h3 .bub{display:inline-grid;place-items:center;width:1.8rem;height:1.8rem;border-radius:.6rem;color:#fff;background:var(--bc,var(--c-blue));flex:none}
-.ah-h2 .bub svg,.ah-card h3 .bub svg{width:1rem;height:1rem}
-.ah-sechead{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:var(--cds-gap-sm)}
-.ah-card{background:var(--color-panel);border:1px solid var(--color-border-line);border-radius:calc(var(--cds-radius) * 1.6);padding:var(--cds-pad-lg);display:grid;gap:var(--cds-gap-sm);align-content:start;min-width:0}
-.ah-card h3{display:flex;align-items:center;gap:.55rem;font-family:var(--ah-display);font-size:var(--cds-font-size-heading);font-weight:700;margin:0}
-.ah-note{margin:0;font-size:var(--cds-font-size-caption);color:var(--color-fg-muted);line-height:1.5}
-.ah-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,22rem),1fr));gap:var(--cds-gap-md)}
-.ah-grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,19rem),1fr));gap:var(--cds-gap-md)}
-.ah-tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,12rem),1fr));gap:var(--cds-gap-md)}
-.ah{container-type:inline-size}
-@container (min-width:56rem){.ah-tiles:has(> :nth-child(4):last-child){grid-template-columns:repeat(4,minmax(0,1fr))}}
-@container (min-width:26rem) and (max-width:55.99rem){.ah-tiles:has(> :nth-child(4):last-child){grid-template-columns:repeat(2,minmax(0,1fr))}}
-.ah-tile{position:relative;overflow:hidden;border-radius:calc(var(--cds-radius) * 1.6);padding:var(--cds-pad-md) var(--cds-pad-lg);display:grid;gap:.3rem;align-content:start;min-width:0;
-  background:linear-gradient(160deg,color-mix(in srgb,var(--tc) 16%,var(--color-panel)) 0%,var(--color-panel) 70%);border:1px solid color-mix(in srgb,var(--tc) 30%,var(--color-border-line))}
-.ah-tile .ico{width:2.1rem;height:2.1rem;border-radius:.7rem;display:grid;place-items:center;color:#fff;background:var(--tc);box-shadow:0 6px 14px -8px var(--tc);margin-bottom:.2rem}
-.ah-tile .ico svg{width:1.1rem;height:1.1rem}
-.ah-lab{font-size:var(--cds-font-size-caption);color:var(--color-fg-muted)}
-.ah-big{font-family:var(--ah-display);font-weight:700;font-size:var(--cds-font-size-title);line-height:1.12;font-variant-numeric:tabular-nums;min-height:1.1em;overflow-wrap:anywhere}
-.ah-sub{font-size:var(--cds-font-size-caption);color:var(--color-fg-muted);font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
-.ah-c-blue{--tc:var(--c-blue)}.ah-c-sky{--tc:var(--c-sky)}.ah-c-violet{--tc:var(--c-violet)}.ah-c-pink{--tc:var(--c-pink)}.ah-c-amber{--tc:var(--c-amber)}.ah-c-green{--tc:var(--c-green)}.ah-c-cyan{--tc:var(--c-cyan)}.ah-c-gold{--tc:var(--c-gold)}.ah-c-red{--tc:var(--c-red)}
-.ah-link{font:inherit;font-size:var(--cds-font-size-caption);display:inline-flex;align-items:center;gap:.3rem;background:color-mix(in srgb,var(--c-sky) 12%,transparent);border:1px solid color-mix(in srgb,var(--c-sky) 35%,transparent);border-radius:999px;padding:.25rem .7rem;color:var(--color-fg);cursor:pointer}
-.ah-link:hover{background:color-mix(in srgb,var(--c-sky) 22%,transparent)}
-.ah-bar{display:flex;flex-wrap:wrap;gap:var(--cds-gap-xs);align-items:center}
-.ah-seg{font:inherit;font-size:var(--cds-font-size-caption);display:inline-flex;align-items:center;gap:.4rem;padding:.3rem .75rem;border:1px solid var(--color-border-line);border-radius:999px;background:transparent;color:var(--color-fg-muted);cursor:pointer}
-.ah-seg i{width:.55rem;height:.55rem;border-radius:50%;background:var(--sc,var(--c-sky));display:inline-block}
-.ah-seg:hover{color:var(--color-fg);border-color:color-mix(in srgb,var(--sc,var(--c-sky)) 50%,var(--color-border-line))}
-.ah-seg.is-on{color:#fff;background:var(--sc,var(--c-blue));border-color:var(--sc,var(--c-blue))}
-.ah-seg.is-on i{background:#fff}
-.ah-wrap{position:relative;min-width:0}
-.ah-chart{min-height:240px}
-.ah-chart.is-mini{min-height:200px}
-.ah-chart.is-heat{min-height:150px}
-.ah-chart.is-small{min-height:170px}
-.ah-chart svg{display:block;overflow:visible}
-.ah-tip{position:absolute;pointer-events:none;background:var(--cds-surface-popover);border:1px solid var(--cds-border);border-radius:var(--cds-radius);box-shadow:var(--cds-shadow-popover);padding:var(--cds-pad-xs) var(--cds-pad-sm);font-size:var(--cds-font-size-caption);white-space:nowrap;z-index:2;font-variant-numeric:tabular-nums}
-.ah-tip .ah-tip-k{color:var(--cds-text-secondary);display:block}
-.ah-tick{fill:var(--color-fg-muted);font-size:var(--cds-font-size-caption);font-family:var(--font-anthropic-sans)}
-.ah-ann{fill:var(--color-fg);font-size:var(--cds-font-size-caption);font-family:var(--ah-display);font-weight:700}
-
-/* ---------- highlights */
-.ah-hl{position:relative;overflow:hidden;display:grid;grid-template-columns:auto 1fr;gap:.25rem .9rem;align-items:center;min-width:0;padding:var(--cds-pad-md) var(--cds-pad-lg);border-radius:calc(var(--cds-radius) * 1.6);
-  background:linear-gradient(135deg,color-mix(in srgb,var(--tc) 20%,var(--color-panel)),var(--color-panel) 75%);border:1px solid color-mix(in srgb,var(--tc) 32%,var(--color-border-line))}
-.ah-hl .ico{grid-row:span 3;width:2.6rem;height:2.6rem;border-radius:.85rem;display:grid;place-items:center;color:#fff;background:var(--tc);box-shadow:0 8px 18px -10px var(--tc)}
-.ah-hl .ico svg{width:1.3rem;height:1.3rem}
-.ah-hl > :not(.ico){min-width:0}
-
-/* ---------- tables */
-.ah-scroll{overflow-x:auto;max-width:100%}
-.ah-table{width:100%;border-collapse:separate;border-spacing:0;font-size:var(--cds-font-size-body);font-variant-numeric:tabular-nums}
-.ah-table th{text-align:left;font-weight:var(--cds-font-weight-medium);font-size:var(--cds-font-size-caption);color:var(--color-fg-muted);padding:var(--cds-pad-xs) var(--cds-pad-sm);border-bottom:1px solid var(--color-border-line);white-space:nowrap}
-.ah-table td{padding:.5rem var(--cds-pad-sm);border-bottom:1px solid var(--color-border-line);vertical-align:middle}
-.ah-table tbody tr:hover td{background:color-mix(in srgb,var(--c-sky) 6%,transparent)}
-.ah-table tr:last-child td{border-bottom:0}
-.ah-table .num{text-align:right;white-space:nowrap}
-.ah-table th.num{text-align:right}
-.ah-table .ah-dim{color:var(--color-fg-muted);font-size:var(--cds-font-size-caption)}
-.ah-table .yr{font-family:var(--ah-display);font-weight:700}
-.ah-cellbar{display:flex;align-items:center;gap:var(--cds-gap-sm);min-width:9rem}
-.ah-cellbar i{display:block;height:.6rem;border-radius:4px;min-width:2px;background:linear-gradient(90deg,var(--c-sky),var(--c-blue))}
-.ah-cellbar span{min-width:3.2rem;text-align:right}
-.ah-gchip{display:inline-flex;align-items:center;gap:.4rem;padding:.15rem .6rem;border-radius:999px;font-size:var(--cds-font-size-caption);white-space:nowrap;background:color-mix(in srgb,var(--gc) 16%,var(--color-panel));border:1px solid color-mix(in srgb,var(--gc) 35%,var(--color-border-line))}
-.ah-gchip::before{content:"";width:.5rem;height:.5rem;border-radius:50%;background:var(--gc)}
-.ah-pill{display:inline-block;min-width:2.6rem;text-align:center;padding:.1rem .5rem;border-radius:999px;font-weight:600;background:color-mix(in srgb,var(--pc,var(--c-violet)) 16%,var(--color-panel));color:var(--color-fg)}
-
-/* ---------- bar lists */
-.ah-rows{display:grid;gap:.45rem;align-content:start}
-.ah-row{display:grid;grid-template-columns:1.9rem minmax(0,10rem) minmax(0,1fr) auto;gap:var(--cds-gap-sm);align-items:center;font-size:var(--cds-font-size-body);min-height:1.7rem}
-.ah-row.no-rank{grid-template-columns:minmax(0,11rem) minmax(0,1fr) auto}
-.ah-rk{display:grid;place-items:center;width:1.6rem;height:1.6rem;border-radius:50%;font-size:var(--cds-font-size-caption);font-weight:600;color:var(--color-fg-muted);background:color-mix(in srgb,var(--color-fg) 6%,transparent);font-variant-numeric:tabular-nums}
-.ah-rk.r1{background:var(--c-gold);color:#3A2A00}.ah-rk.r2{background:var(--c-silver);color:#1B2230}.ah-rk.r3{background:var(--c-bronze);color:#2D1600}
-.ah-nm{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-.ah-track{height:.65rem;position:relative;border-radius:999px;background:color-mix(in srgb,var(--rc,var(--c-sky)) 12%,transparent)}
-.ah-track i{position:absolute;inset:0 auto 0 0;border-radius:999px;background:linear-gradient(90deg,color-mix(in srgb,var(--rc,var(--c-sky)) 70%,#fff),var(--rc,var(--c-sky)))}
-.ah-val{font-variant-numeric:tabular-nums;white-space:nowrap;font-size:var(--cds-font-size-caption);color:var(--color-fg-muted)}
-.ah-val b{color:var(--color-fg);font-weight:600}
-
-/* ---------- podium */
-.ah-podium{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--cds-gap-md);align-items:end}
-.ah-pod{border-radius:calc(var(--cds-radius) * 1.6);padding:var(--cds-pad-md);display:grid;gap:.3rem;justify-items:center;text-align:center;min-width:0;
-  background:linear-gradient(180deg,color-mix(in srgb,var(--mc) 26%,var(--color-panel)),var(--color-panel));border:1px solid color-mix(in srgb,var(--mc) 45%,var(--color-border-line))}
-.ah-pod.p1{--mc:var(--c-gold);padding-block:var(--cds-pad-xl)}.ah-pod.p2{--mc:var(--c-silver)}.ah-pod.p3{--mc:var(--c-bronze)}
-.ah-medal{width:2.4rem;height:2.4rem;border-radius:50%;display:grid;place-items:center;font-family:var(--ah-display);font-weight:700;color:#fff;background:var(--mc);box-shadow:0 8px 18px -10px var(--mc)}
-.ah-pod.p1 .ah-medal{width:3rem;height:3rem}
-.ah-pod .ah-crown{color:var(--c-gold);height:1.4rem}
-.ah-pod .ah-crown svg{width:1.4rem;height:1.4rem}
-.ah-pod .ah-pname{font-weight:600;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-.ah-pod .ah-big{font-size:var(--cds-font-size-heading)}
-.ah-pod.p1 .ah-big{font-size:var(--cds-font-size-title)}
-
-/* ---------- emotes */
-.ah-emotes{display:flex;flex-wrap:wrap;gap:.5rem;min-height:4rem;align-content:flex-start}
-.ah-emote{display:inline-flex;align-items:baseline;gap:.45rem;border-radius:999px;padding:.35rem .8rem;max-width:100%;
-  background:color-mix(in srgb,var(--ec) 16%,var(--color-panel));border:1px solid color-mix(in srgb,var(--ec) 40%,var(--color-border-line))}
-.ah-emote b{font-weight:700;overflow-wrap:anywhere}
-.ah-emote span{font-size:var(--cds-font-size-caption);color:var(--color-fg-muted);font-variant-numeric:tabular-nums}
-.ah-emote.top{padding:.5rem 1rem}
-.ah-emote.top b{font-family:var(--ah-display);font-size:var(--cds-font-size-heading)}
-
-/* ---------- next + last stream */
-.ah-now{display:grid;gap:var(--cds-gap-sm);align-content:start}
-.ah-count{font-family:var(--ah-display);font-weight:700;font-size:var(--cds-font-size-title);line-height:1.15;display:flex;flex-wrap:wrap;align-items:center}
-.ah-count small{flex-basis:100%;font-family:var(--font-anthropic-sans);font-weight:400;font-size:var(--cds-font-size-caption);color:var(--color-fg-muted);margin-top:.25rem}
-.ah-live-dot{display:inline-block;width:.6rem;height:.6rem;border-radius:50%;background:var(--c-red);margin-right:.5rem;animation:ah-pulse 1.6s infinite}
-@keyframes ah-pulse{0%{box-shadow:0 0 0 0 rgba(244,63,94,.55)}70%{box-shadow:0 0 0 .55rem rgba(244,63,94,0)}100%{box-shadow:0 0 0 0 rgba(244,63,94,0)}}
-@media (prefers-reduced-motion:reduce){.ah-live-dot{animation:none}}
-.ah-days{display:flex;flex-wrap:wrap;gap:.4rem}
-.ah-day{display:grid;gap:.05rem;min-width:4.2rem;padding:.35rem .6rem;border-radius:.7rem;font-size:var(--cds-font-size-caption);color:var(--color-fg-muted);
-  background:color-mix(in srgb,var(--c-sky) 9%,var(--color-panel));border:1px solid color-mix(in srgb,var(--c-sky) 26%,var(--color-border-line))}
-.ah-day b{font-family:var(--ah-display);font-size:var(--cds-font-size-body);color:var(--color-fg)}
-.ah-day.is-next{background:linear-gradient(135deg,var(--c-sky),var(--c-blue));color:rgba(255,255,255,.85);border-color:transparent}
-.ah-day.is-next b{color:#fff}
-.ah-day.is-off{opacity:.55;text-decoration:line-through}
-.ah-stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,6.5rem),1fr));gap:var(--cds-gap-xs)}
-.ah-stat{display:grid;gap:.05rem;padding:.45rem .65rem;border-radius:.7rem;min-width:0;
-  background:color-mix(in srgb,var(--sc2) 10%,var(--color-panel));border:1px solid color-mix(in srgb,var(--sc2) 28%,var(--color-border-line))}
-.ah-stat span{font-size:var(--cds-font-size-caption);color:var(--color-fg-muted)}
-.ah-stat b{font-family:var(--ah-display);font-size:var(--cds-font-size-heading);font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
-.ah-chips{display:flex;flex-wrap:wrap;gap:.4rem;align-items:center}
-.ah-chip{display:inline-flex;align-items:center;gap:.35rem;padding:.15rem .6rem;border-radius:999px;font-size:var(--cds-font-size-caption);max-width:100%;
-  background:color-mix(in srgb,var(--cc,var(--c-sky)) 14%,var(--color-panel));border:1px solid color-mix(in srgb,var(--cc,var(--c-sky)) 35%,var(--color-border-line))}
-.ah-chip svg{width:.9rem;height:.9rem;color:var(--cc,var(--c-sky))}
-a.ah-chip{text-decoration:none;font-weight:600}
-.ah-delta{display:inline-flex;align-items:center;gap:.25rem;font-size:var(--cds-font-size-caption);font-weight:600;padding:.05rem .45rem;border-radius:999px;white-space:nowrap}
-.ah-delta svg{width:.85rem;height:.85rem}
-.ah-delta.up{color:color-mix(in srgb,var(--c-green) 65%,var(--color-fg));background:color-mix(in srgb,var(--c-green) 16%,transparent)}
-.ah-delta.down{color:color-mix(in srgb,var(--c-red) 70%,var(--color-fg));background:color-mix(in srgb,var(--c-red) 14%,transparent)}
-.ah-delta.flat{color:var(--color-fg-muted);background:color-mix(in srgb,var(--color-fg) 7%,transparent)}
-.ah-tile .ah-sub{display:flex;flex-wrap:wrap;align-items:center;gap:.35rem}
-#tm-tiles{grid-template-columns:repeat(auto-fit,minmax(min(100%,9.5rem),1fr))}
-
-/* ---------- youtube */
-.ah-vids{display:grid;gap:.45rem;align-content:start}
-.ah-vid{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:var(--cds-gap-sm);align-items:center;padding:.45rem .65rem;border-radius:.8rem;color:inherit;
-  background:color-mix(in srgb,var(--vc,var(--c-red)) 7%,var(--color-panel));border:1px solid color-mix(in srgb,var(--vc,var(--c-red)) 22%,var(--color-border-line))}
-.ah a.ah-vid{text-decoration:none}
-.ah-vid:hover{border-color:var(--vc,var(--c-red))}
-.ah-vid .pl{width:2rem;height:2rem;border-radius:.6rem;display:grid;place-items:center;background:var(--vc,var(--c-red));color:#fff}
-.ah-vid .pl svg{width:.9rem;height:.9rem}
-.ah-vid .tt{display:grid;min-width:0}
-.ah-vid .tn{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-weight:600}
-.ah-vid .mt{font-size:var(--cds-font-size-caption);color:var(--color-fg-muted)}
-
-/* ---------- milestones */
-.ah-next{display:grid;gap:.55rem}
-.ah-goal{display:grid;grid-template-columns:minmax(0,12rem) minmax(0,1fr) auto;gap:var(--cds-gap-sm);align-items:center;font-size:var(--cds-font-size-body)}
-.ah-goal .ah-track{height:.8rem}
-.ah-tl{list-style:none;margin:0;padding:0;columns:2 22rem;column-gap:2.5rem}
-.ah-tl li{display:grid;grid-template-columns:2.1rem minmax(0,1fr);gap:var(--cds-gap-sm);align-items:center;padding:.35rem 0;position:relative;break-inside:avoid}
-.ah-tl li::before{content:"";position:absolute;left:calc(1.05rem - 1px);top:0;bottom:0;width:2px;background:color-mix(in srgb,var(--c-sky) 40%,transparent)}
-.ah-tl .dot{width:2.1rem;height:2.1rem;border-radius:50%;display:grid;place-items:center;color:#fff;background:var(--mk);box-shadow:0 0 0 4px var(--color-panel);position:relative;z-index:1}
-.ah-tl .dot svg{width:1rem;height:1rem}
-.ah-tl .when{font-size:var(--cds-font-size-caption);color:var(--color-fg-muted);font-variant-numeric:tabular-nums}
-.ah-tl .what{font-weight:600}
-.ah-tl li.is-year{padding:.6rem 0 .15rem}
-.ah-tl li.is-year span{width:.9rem;height:.9rem;border-radius:50%;margin-left:.6rem;background:var(--color-panel);border:2px solid var(--c-sky);position:relative;z-index:1}
-.ah-tl .yr-mark{font-family:var(--ah-display);font-weight:700;color:var(--c-sky)}
-
-/* ---------- find yourself + team */
-.ah-search{display:flex;align-items:center;gap:.55rem;padding:.6rem .9rem;border-radius:999px;cursor:text;
-  border:1px solid color-mix(in srgb,var(--c-violet) 40%,var(--color-border-line));background:color-mix(in srgb,var(--c-violet) 6%,var(--color-panel))}
-.ah-search svg{width:1.1rem;height:1.1rem;color:var(--c-violet);flex:none}
-.ah-search input{flex:1;min-width:0;border:0;outline:0;background:transparent;color:var(--color-fg);font:inherit;font-size:var(--cds-font-size-body)}
-.ah-search:focus-within{border-color:var(--c-violet);box-shadow:0 0 0 3px color-mix(in srgb,var(--c-violet) 25%,transparent)}
-.ah-sugg{display:flex;flex-wrap:wrap;gap:.4rem}
-.ah-sugg:empty{display:none}
-.ah-sugg button{font:inherit;font-size:var(--cds-font-size-caption);padding:.25rem .75rem;border-radius:999px;border:1px solid var(--color-border-line);background:transparent;color:var(--color-fg);cursor:pointer}
-.ah-sugg button:hover,.ah-sugg button:focus-visible{border-color:var(--c-violet);background:color-mix(in srgb,var(--c-violet) 12%,transparent);outline:none}
-.ah-me{display:grid;gap:var(--cds-gap-sm);padding:var(--cds-pad-md) var(--cds-pad-lg);border-radius:calc(var(--cds-radius) * 1.6);
-  background:linear-gradient(135deg,color-mix(in srgb,var(--c-violet) 18%,var(--color-panel)),var(--color-panel) 70%);border:1px solid color-mix(in srgb,var(--c-violet) 32%,var(--color-border-line))}
-.ah-me-name{font-family:var(--ah-display);font-weight:700;font-size:var(--cds-font-size-title);overflow-wrap:anywhere}
-.ah-team{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,13rem),1fr));gap:var(--cds-gap-sm)}
-.ah-member{display:grid;grid-template-columns:auto minmax(0,1fr);gap:.1rem .7rem;align-items:center;padding:.6rem .75rem;border-radius:.9rem;min-width:0;
-  background:color-mix(in srgb,var(--rc2) 10%,var(--color-panel));border:1px solid color-mix(in srgb,var(--rc2) 30%,var(--color-border-line))}
-.ah-av{grid-row:span 2;width:2.4rem;height:2.4rem;border-radius:50%;display:grid;place-items:center;color:#fff;font-family:var(--ah-display);font-weight:700;
-  background:linear-gradient(135deg,color-mix(in srgb,var(--rc2) 65%,#fff),var(--rc2))}
-.ah-member b{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-.ah-member span{display:inline-flex;align-items:center;gap:.3rem;font-size:var(--cds-font-size-caption);color:var(--color-fg-muted);min-width:0}
-.ah-member span svg{width:.85rem;height:.85rem;color:var(--rc2);flex:none}
-@media (max-width:560px){.ah-goal{grid-template-columns:minmax(0,1fr) auto}.ah-goal .ah-track{grid-column:1 / -1;grid-row:2}}
-
-.ah a{color:inherit;text-decoration-color:color-mix(in srgb,var(--c-sky) 50%,transparent);text-underline-offset:2px}
-.ah a:hover{text-decoration-color:var(--c-sky)}
-.ah [data-dash-source-state=empty]{color:transparent}
-.ah [data-dash-source-state=refreshing]{opacity:.5;transition:opacity var(--cds-dur-slow)}
-.ah-fail{display:flex;align-items:center;justify-content:center;gap:.5rem;min-height:inherit;height:100%;color:var(--color-fg-muted);font-size:var(--cds-font-size-caption)}
-.ah-fail::before{content:"";width:.375rem;height:.375rem;border-radius:50%;background:var(--color-bad)}
-.ah-foot{border-top:1px solid var(--color-border-line);padding-top:var(--cds-pad-md)}
-@media (max-width:560px){.ah-row{grid-template-columns:1.7rem minmax(0,7rem) minmax(0,1fr) auto}.ah-row.no-rank{grid-template-columns:minmax(0,8rem) minmax(0,1fr) auto}.ah-hide-sm{display:none}.ah-podium{gap:var(--cds-gap-xs)}.ah-tabs{border-radius:calc(var(--cds-radius) * 1.6)}}
-@media (prefers-reduced-motion:no-preference){.ah-page:not([hidden]){animation:ah-in var(--cds-dur-slow) var(--cds-ease-out)}}
-@keyframes ah-in{from{opacity:.4;transform:translateY(4px)}to{opacity:1;transform:none}}
-</style>
-
+<div class="ah-bg" aria-hidden="true"><i class="b1"></i><i class="b2"></i><i class="b3"></i></div>
 <div class="ah" id="ah">
   <header class="ah-hero" id="top">
-    <div class="ah-hero-top"><span class="ah-eyebrow">Twitch channel history</span><a class="ah-chip-h ah-live" href="https://www.twitch.tv/andtho_" target="_blank" rel="noopener"><svg class="ic" data-icon="radio"></svg>twitch.tv/andtho_</a><span class="ah-chip-h">Updated <span class="dash-skeleton" data-source="channel" data-field="updated" data-row="0" data-fmt="date">—</span></span></div>
-    <h1 class="ah-title">Andtho_</h1>
-    <p class="ah-take" id="takeaway">Live <b class="dash-skeleton" data-source="channel" data-field="streams" data-row="0" data-fmt="n">—</b> times since <b class="dash-skeleton" data-source="channel" data-field="first_stream" data-row="0" data-fmt="date">—</b>, across <b class="dash-skeleton" data-source="channel" data-field="games_played" data-row="0" data-fmt="n">—</b> different games. The record is <b class="dash-skeleton" data-source="records" data-field="peak" data-where="id=peak-1" data-fmt="n">—</b> viewers at once on <b class="dash-skeleton" data-source="records" data-field="date" data-where="id=peak-1" data-fmt="date">—</b>, and chat has sent <b class="dash-skeleton" data-source="chat_totals" data-field="total_messages" data-row="0" data-fmt="n">—</b> messages.</p>
+    <div class="ah-hero-main">
+      <span class="ah-eyebrow"><svg class="ic" data-icon="twitch"></svg>Twitch channel history</span>
+      <h1 class="ah-title">Andtho_</h1>
+      <p class="ah-take" id="takeaway">Live <b class="dash-skeleton" data-source="channel" data-field="streams" data-row="0" data-fmt="n">—</b> times since <b class="dash-skeleton" data-source="channel" data-field="first_stream" data-row="0" data-fmt="date">—</b>, across <b class="dash-skeleton" data-source="channel" data-field="games_played" data-row="0" data-fmt="n">—</b> different games. The record is <b class="dash-skeleton" data-source="records" data-field="peak" data-where="id=peak-1" data-fmt="n">—</b> viewers at once on <b class="dash-skeleton" data-source="records" data-field="date" data-where="id=peak-1" data-fmt="date">—</b>, and chat has sent <b class="dash-skeleton" data-source="chat_totals" data-field="total_messages" data-row="0" data-fmt="n">—</b> messages.</p>
+      <div class="ah-hero-top">
+        <a class="ah-chip-h ah-live" href="https://www.twitch.tv/andtho_" target="_blank" rel="noopener"><svg class="ic" data-icon="radio"></svg>twitch.tv/andtho_</a>
+        <span class="ah-chip-h ah-age" id="acct-age"><svg class="ic" data-icon="cake"></svg><span id="acct-age-text">On Twitch</span></span>
+        <span class="ah-chip-h ah-meta"><svg class="ic" data-icon="calendar-days"></svg>Account created <span data-source="channel" data-field="created" data-row="0" data-fmt="date">—</span></span>
+        <span class="ah-chip-h ah-fresh" id="fresh-chip"><i class="ah-fresh-dot" aria-hidden="true"></i>Updated <span class="dash-skeleton" data-source="channel" data-field="updated" data-row="0" data-fmt="date">—</span></span>
+      </div>
+    </div>
     <div class="ah-hstats">
       <div class="ah-hstat" style="--hc:var(--c-pink)"><div class="k"><svg class="ic" data-icon="heart"></svg>Followers</div><div class="v dash-skeleton" data-source="channel" data-field="followers" data-row="0" data-fmt="n">—</div></div>
-      <div class="ah-hstat" style="--hc:var(--c-sky)"><div class="k"><svg class="ic" data-icon="radio"></svg>Streams</div><div class="v dash-skeleton" data-source="channel" data-field="streams" data-row="0" data-fmt="n">—</div></div>
+      <div class="ah-hstat" style="--hc:var(--c-purple-l)"><div class="k"><svg class="ic" data-icon="radio"></svg>Streams</div><div class="v dash-skeleton" data-source="channel" data-field="streams" data-row="0" data-fmt="n">—</div></div>
       <div class="ah-hstat" style="--hc:var(--c-cyan)"><div class="k"><svg class="ic" data-icon="clock"></svg>Hours live</div><div class="v dash-skeleton" data-source="channel" data-field="hours_streamed" data-row="0" data-fmt="n">—</div></div>
-      <div class="ah-hstat" style="--hc:var(--c-amber)"><div class="k"><svg class="ic" data-icon="flame"></svg>Peak viewers</div><div class="v dash-skeleton" data-source="channel" data-field="peak_viewers" data-row="0" data-fmt="n">—</div></div>
+      <div class="ah-hstat is-gold" style="--hc:var(--c-gold)"><div class="k"><svg class="ic" data-icon="flame"></svg>Peak viewers</div><div class="v dash-skeleton" data-source="channel" data-field="peak_viewers" data-row="0" data-fmt="n">—</div></div>
     </div>
-    <p class="ah-meta">Account created <span data-source="channel" data-field="created" data-row="0" data-fmt="date">—</span> · refreshed every day</p>
   </header>
 
   <nav class="ah-tabs" role="tablist" aria-label="Sections" id="ah-tabs">
+    <span class="ah-tab-ind" id="ah-tab-ind" aria-hidden="true"></span>
     <button class="ah-tab" role="tab" type="button" data-tab="overview" id="tab-overview"><svg class="ic" data-icon="sparkles"></svg>Overview</button>
     <button class="ah-tab" role="tab" type="button" data-tab="history" id="tab-history"><svg class="ic" data-icon="history"></svg>History</button>
     <button class="ah-tab" role="tab" type="button" data-tab="records" id="tab-records"><svg class="ic" data-icon="trophy"></svg>Records</button>
@@ -341,82 +510,69 @@ a.ah-chip{text-decoration:none;font-weight:600}
   </nav>
 
   <!-- ===================================================== OVERVIEW -->
-  <section class="ah-page" id="overview" role="tabpanel" aria-labelledby="tab-overview">
-    <div class="ah-tiles" id="overview-tiles">
-      <div class="ah-tile ah-c-cyan"><div class="ico"><svg class="ic" data-icon="eye"></svg></div><div class="ah-lab">Hours watched by viewers</div><div class="ah-big dash-skeleton" data-source="channel" data-field="hours_watched" data-row="0" data-fmt="n">—</div><div class="ah-sub">on <span data-source="channel" data-field="stream_days" data-row="0" data-fmt="n">—</span> stream days</div></div>
-      <div class="ah-tile ah-c-violet"><div class="ico"><svg class="ic" data-icon="gamepad-2"></svg></div><div class="ah-lab">Different games</div><div class="ah-big dash-skeleton" data-source="channel" data-field="games_played" data-row="0" data-fmt="n">—</div><div class="ah-sub">most: <span data-source="games" data-field="game" data-where="rank=1" data-fmt="text">—</span></div></div>
-      <div class="ah-tile ah-c-pink"><div class="ico"><svg class="ic" data-icon="message-circle"></svg></div><div class="ah-lab">Chat messages</div><div class="ah-big dash-skeleton" data-source="chat_totals" data-field="total_messages" data-row="0" data-fmt="compact">—</div><div class="ah-sub">from <span data-source="chat_totals" data-field="unique_chatters" data-row="0" data-fmt="n">—</span> chatters</div></div>
-      <div class="ah-tile ah-c-green"><div class="ico"><svg class="ic" data-icon="radio"></svg></div><div class="ah-lab">Average viewers, last 30 days</div><div class="ah-big dash-skeleton" data-source="channel" data-field="last30_avg_viewers" data-row="0" data-fmt="n1">—</div><div class="ah-sub"><span data-source="channel" data-field="last30_new_followers" data-row="0" data-fmt="signed">—</span> followers · <span data-source="channel" data-field="last30_hours" data-row="0" data-fmt="n1">—</span> h live</div></div>
-    </div>
-
+  <section class="ah-page bento" id="overview" role="tabpanel" aria-labelledby="tab-overview">
     <div class="ah-grid" id="now">
-      <div class="ah-card ah-now" id="next-stream">
-        <h3><span class="bub" style="--bc:var(--c-sky)"><svg class="ic" data-icon="calendar-clock"></svg></span>Next stream</h3>
-        <div class="ah-now dash-skeleton" id="next-body" data-source="schedule" style="min-height:6.5rem"></div>
-      </div>
-      <div class="ah-card ah-now" id="last-stream">
-        <h3><span class="bub" style="--bc:var(--c-violet)"><svg class="ic" data-icon="play"></svg></span>Last stream</h3>
+      <div class="ah-card ah-now s-7 feature" id="last-stream">
+        <div class="ah-sechead"><h3><span class="bub" style="--bc:var(--c-purple)"><svg class="ic" data-icon="play"></svg></span>Last stream</h3><span class="ah-tag" id="last-ago"></span></div>
         <div class="ah-now dash-skeleton" id="last-body" data-source="last_stream" style="min-height:6.5rem"></div>
       </div>
     </div>
 
-    <div class="ah-sec" id="this-month">
+    <div class="ah-tiles s-5" id="overview-tiles">
+      <div class="ah-tile ah-c-cyan is-wide"><div class="ico"><svg class="ic" data-icon="eye"></svg></div><div class="ah-lab">Hours watched by viewers</div><div class="ah-big dash-skeleton" data-source="channel" data-field="hours_watched" data-row="0" data-fmt="n">—</div><div class="ah-sub">on <span data-source="channel" data-field="stream_days" data-row="0" data-fmt="n">—</span> stream days</div></div>
+      <div class="ah-tile ah-c-violet"><div class="ico"><svg class="ic" data-icon="gamepad-2"></svg></div><div class="ah-lab">Different games</div><div class="ah-big dash-skeleton" data-source="channel" data-field="games_played" data-row="0" data-fmt="n">—</div><div class="ah-sub">most: <span data-source="games" data-field="game" data-where="rank=1" data-fmt="text">—</span></div></div>
+      <div class="ah-tile ah-c-pink"><div class="ico"><svg class="ic" data-icon="message-circle"></svg></div><div class="ah-lab">Chat messages</div><div class="ah-big dash-skeleton" data-source="chat_totals" data-field="total_messages" data-row="0" data-fmt="compact">—</div><div class="ah-sub">from <span data-source="chat_totals" data-field="unique_chatters" data-row="0" data-fmt="n">—</span> chatters</div></div>
+      <div class="ah-tile ah-c-green is-wide"><div class="ico"><svg class="ic" data-icon="radio"></svg></div><div class="ah-lab">Average viewers, last 30 days</div><div class="ah-big dash-skeleton" data-source="channel" data-field="last30_avg_viewers" data-row="0" data-fmt="n1">—</div><div class="ah-sub"><span class="ah-mini"><b data-source="channel" data-field="last30_new_followers" data-row="0" data-fmt="signed">—</b> followers</span><span class="ah-mini"><b data-source="channel" data-field="last30_hours" data-row="0" data-fmt="n1">—</b> h live</span></div></div>
+    </div>
+
+    <div class="ah-sec ah-panel s-12" id="this-month">
       <div class="ah-sechead"><h2 class="ah-h2"><span class="bub" style="--bc:var(--c-green)"><svg class="ic" data-icon="trending-up"></svg></span><span id="tm-title">This month</span></h2><span class="ah-note" id="tm-note"></span></div>
       <div class="ah-tiles" id="tm-tiles" data-source="monthly"></div>
     </div>
 
-    <div class="ah-card" id="career">
-      <div class="ah-sechead"><h3><span class="bub" style="--bc:var(--c-blue)"><svg class="ic" data-icon="history"></svg></span>Average viewers, month by month</h3><button class="ah-link" type="button" data-goto="history">Full history →</button></div>
+    <div class="ah-card s-12" id="career">
+      <div class="ah-sechead"><h3><span class="bub" style="--bc:var(--c-purple)"><svg class="ic" data-icon="history"></svg></span>Average viewers, month by month</h3><button class="ah-link" type="button" data-goto="history">Full history <svg class="ic" data-icon="arrow-right"></svg></button></div>
       <p class="ah-note">From the first stream in 2015 to today. The best month is marked in gold.</p>
       <div class="ah-wrap"><div class="ah-chart is-mini dash-skeleton" id="career-chart" data-source="monthly"></div><div class="ah-tip" id="career-tip" hidden></div></div>
     </div>
 
-    <div class="ah-sec" id="highlights">
-      <h2 class="ah-h2"><span class="bub" style="--bc:var(--c-amber)"><svg class="ic" data-icon="star"></svg></span>Highlights</h2>
-      <div class="ah-grid3">
-        <div class="ah-hl ah-c-amber"><div class="ico"><svg class="ic" data-icon="flame"></svg></div><div class="ah-lab">Biggest stream</div><div class="ah-big dash-skeleton" data-source="records" data-field="peak" data-where="id=peak-1" data-fmt="viewers">—</div><div class="ah-sub"><span data-source="records" data-field="date" data-where="id=peak-1" data-fmt="date">—</span> · <span data-source="records" data-field="games" data-where="id=peak-1" data-fmt="text">—</span></div></div>
-        <div class="ah-hl ah-c-blue"><div class="ico"><svg class="ic" data-icon="calendar-days"></svg></div><div class="ah-lab">Best month</div><div class="ah-big dash-skeleton" data-source="best_month" data-field="month" data-row="0" data-fmt="month">—</div><div class="ah-sub"><span data-source="best_month" data-field="avg" data-row="0" data-fmt="n">—</span> average viewers</div></div>
+    <div class="ah-sec s-12" id="highlights">
+      <h2 class="ah-h2"><span class="bub" style="--bc:var(--c-gold)"><svg class="ic" data-icon="star"></svg></span>Highlights</h2>
+      <div class="ah-grid3 ah-bento3">
+        <div class="ah-hl ah-c-gold is-feature"><div class="ico"><svg class="ic" data-icon="flame"></svg></div><div class="ah-lab">Biggest stream</div><div class="ah-big dash-skeleton" data-source="records" data-field="peak" data-where="id=peak-1" data-fmt="viewers">—</div><div class="ah-sub"><span class="ah-mini" data-source="records" data-field="date" data-where="id=peak-1" data-fmt="date">—</span><span class="ah-mini" data-source="records" data-field="games" data-where="id=peak-1" data-fmt="text">—</span></div></div>
+        <div class="ah-hl ah-c-purple is-wide"><div class="ico"><svg class="ic" data-icon="calendar-days"></svg></div><div class="ah-lab">Best month</div><div class="ah-big dash-skeleton" data-source="best_month" data-field="month" data-row="0" data-fmt="month">—</div><div class="ah-sub"><span data-source="best_month" data-field="avg" data-row="0" data-fmt="n">—</span> average viewers</div></div>
         <div class="ah-hl ah-c-cyan"><div class="ico"><svg class="ic" data-icon="timer"></svg></div><div class="ah-lab">Longest stream</div><div class="ah-big dash-skeleton" data-source="records" data-field="hours" data-where="id=longest-1" data-fmt="hours">—</div><div class="ah-sub"><span data-source="records" data-field="date" data-where="id=longest-1" data-fmt="date">—</span></div></div>
         <div class="ah-hl ah-c-green"><div class="ico"><svg class="ic" data-icon="zap"></svg></div><div class="ah-lab">Longest streak</div><div class="ah-big dash-skeleton" data-source="channel" data-field="streak_days" data-row="0" data-fmt="days">—</div><div class="ah-sub"><span data-source="channel" data-field="streak_from" data-row="0" data-fmt="date">—</span> – <span data-source="channel" data-field="streak_to" data-row="0" data-fmt="date">—</span></div></div>
         <div class="ah-hl ah-c-pink"><div class="ico"><svg class="ic" data-icon="crown"></svg></div><div class="ah-lab">Number one chatter</div><div class="ah-big dash-skeleton" data-source="top_chatters" data-field="name" data-where="rank=1" data-fmt="text">—</div><div class="ah-sub"><span data-source="top_chatters" data-field="messages" data-where="rank=1" data-fmt="n">—</span> messages, all time</div></div>
-        <div class="ah-hl ah-c-violet"><div class="ico"><svg class="ic" data-icon="gamepad-2"></svg></div><div class="ah-lab">Most streamed game</div><div class="ah-big dash-skeleton" data-source="games" data-field="game" data-where="rank=1" data-fmt="text">—</div><div class="ah-sub"><span data-source="games" data-field="hours" data-where="rank=1" data-fmt="n">—</span> hours live</div></div>
-      </div>
-    </div>
-
-    <div class="ah-sec" id="youtube" hidden>
-      <div class="ah-sechead"><h2 class="ah-h2"><span class="bub" style="--bc:var(--c-red)"><svg class="ic" data-icon="youtube"></svg></span>On YouTube</h2><a class="ah-link" id="yt-link" href="https://www.youtube.com/@Andthoo" target="_blank" rel="noopener">Open the channel <svg class="ic" data-icon="arrow-up-right"></svg></a></div>
-      <div class="ah-tiles">
-        <div class="ah-tile ah-c-red"><div class="ico"><svg class="ic" data-icon="youtube"></svg></div><div class="ah-lab">Subscribers</div><div class="ah-big dash-skeleton" data-source="youtube_channel" data-field="subscribers" data-row="0" data-fmt="n">—</div></div>
-        <div class="ah-tile ah-c-amber"><div class="ico"><svg class="ic" data-icon="eye"></svg></div><div class="ah-lab">Views, all videos</div><div class="ah-big dash-skeleton" data-source="youtube_channel" data-field="views" data-row="0" data-fmt="n">—</div></div>
-        <div class="ah-tile ah-c-violet"><div class="ico"><svg class="ic" data-icon="film"></svg></div><div class="ah-lab">Videos and Shorts</div><div class="ah-big dash-skeleton" data-source="youtube_channel" data-field="videos" data-row="0" data-fmt="n">—</div></div>
-      </div>
-      <div class="ah-grid">
-        <div class="ah-card">
-          <h3><span class="bub" style="--bc:var(--c-red)"><svg class="ic" data-icon="flame"></svg></span>Most watched Shorts</h3>
-          <div class="ah-vids" id="yt-shorts" data-source="youtube_videos"></div>
-        </div>
-        <div class="ah-card">
-          <h3><span class="bub" style="--bc:var(--c-blue)"><svg class="ic" data-icon="film"></svg></span>Latest uploads</h3>
-          <div class="ah-vids" id="yt-latest" data-source="youtube_videos"></div>
-        </div>
+        <div class="ah-hl ah-c-violet is-wide"><div class="ico"><svg class="ic" data-icon="gamepad-2"></svg></div><div class="ah-lab">Most streamed game</div><div class="ah-big dash-skeleton" data-source="games" data-field="game" data-where="rank=1" data-fmt="text">—</div><div class="ah-sub"><span data-source="games" data-field="hours" data-where="rank=1" data-fmt="n">—</span> hours live</div></div>
       </div>
     </div>
   </section>
 
   <!-- ===================================================== HISTORY -->
-  <section class="ah-page" id="history" role="tabpanel" aria-labelledby="tab-history" hidden>
-    <div class="ah-card" id="monthly">
-      <h3><span class="bub" style="--bc:var(--c-blue)"><svg class="ic" data-icon="history"></svg></span>The whole story, month by month</h3>
+  <section class="ah-page bento" id="history" role="tabpanel" aria-labelledby="tab-history" hidden>
+    <div class="ah-card s-12" id="monthly">
+      <div class="ah-sechead"><h3><span class="bub" style="--bc:var(--c-purple)"><svg class="ic" data-icon="history"></svg></span>The whole story, month by month</h3><div class="ah-bar" id="metric-bar" role="group" aria-label="Choose a measure"></div></div>
       <p class="ah-note" id="monthly-note">Average viewers per month.</p>
-      <div class="ah-bar" id="metric-bar" role="group" aria-label="Choose a measure"></div>
       <div class="ah-wrap"><div class="ah-chart dash-skeleton" id="monthly-chart" data-source="monthly"></div><div class="ah-tip" id="monthly-tip" hidden></div></div>
     </div>
-    <div class="ah-card" id="follower-growth">
+    <div class="ah-card s-8" id="follower-growth">
       <h3><span class="bub" style="--bc:var(--c-pink)"><svg class="ic" data-icon="heart"></svg></span>Followers over time</h3>
       <p class="ah-note">Running total of new followers each month, lined up so the last month matches today’s follower count. An estimate: early months before tracking are not included.</p>
       <div class="ah-wrap"><div class="ah-chart is-mini dash-skeleton" id="followers-chart" data-source="followers_total"></div><div class="ah-tip" id="followers-tip" hidden></div></div>
     </div>
-    <div class="ah-sec" id="years">
+    <div class="ah-card s-4" id="ms-goals">
+      <h3><span class="bub" style="--bc:var(--c-gold)"><svg class="ic" data-icon="target"></svg></span>Next milestones</h3>
+      <p class="ah-note">How close the next big numbers are.</p>
+      <div class="ah-next" id="ms-next" data-source="milestones"></div>
+    </div>
+    <div class="ah-card s-12" id="calendar">
+      <div class="ah-sechead"><h3><span class="bub" style="--bc:var(--c-cyan)"><svg class="ic" data-icon="calendar-days"></svg></span>Stream calendar</h3><div class="ah-bar" id="heat-years" role="group" aria-label="Choose a year"></div></div>
+      <p class="ah-note"><span data-source="yearly" data-field="days" data-where="year=2026" data-fmt="n" id="heat-days">—</span> stream days and <span data-source="yearly" data-field="hours" data-where="year=2026" data-fmt="n" id="heat-hours">—</span> hours live in <span data-source="yearly" data-field="year" data-where="year=2026" data-fmt="text" id="heat-year">—</span>. Brighter purple means more hours that day.</p>
+      <div class="ah-wrap"><div class="ah-chart is-heat dash-skeleton" id="heat-chart" data-source="daily"></div><div class="ah-tip" id="heat-tip" hidden></div></div>
+      <div class="ah-legend" id="heat-legend" aria-hidden="true"><span>Less</span><i style="--l:0"></i><i style="--l:1"></i><i style="--l:2"></i><i style="--l:3"></i><i style="--l:4"></i><span>More</span></div>
+    </div>
+    <div class="ah-sec s-12" id="years">
       <h2 class="ah-h2"><span class="bub" style="--bc:var(--c-violet)"><svg class="ic" data-icon="calendar-days"></svg></span>Year by year</h2>
       <div class="ah-card">
         <div class="ah-scroll">
@@ -427,32 +583,25 @@ a.ah-chip{text-decoration:none;font-weight:600}
         </div>
       </div>
     </div>
-    <div class="ah-card" id="calendar">
-      <h3><span class="bub" style="--bc:var(--c-cyan)"><svg class="ic" data-icon="calendar-days"></svg></span>Stream calendar</h3>
-      <div class="ah-bar" id="heat-years" role="group" aria-label="Choose a year"></div>
-      <p class="ah-note"><span data-source="yearly" data-field="days" data-where="year=2026" data-fmt="n" id="heat-days">—</span> stream days and <span data-source="yearly" data-field="hours" data-where="year=2026" data-fmt="n" id="heat-hours">—</span> hours live in <span data-source="yearly" data-field="year" data-where="year=2026" data-fmt="text" id="heat-year">—</span>. Darker blue means more hours that day.</p>
-      <div class="ah-wrap"><div class="ah-chart is-heat dash-skeleton" id="heat-chart" data-source="daily"></div><div class="ah-tip" id="heat-tip" hidden></div></div>
-    </div>
-    <div class="ah-card" id="milestones">
-      <h3><span class="bub" style="--bc:var(--c-amber)"><svg class="ic" data-icon="flag"></svg></span>Milestones</h3>
-      <p class="ah-note">Big moments since the first stream, and what comes next. Follower dates are estimates from the followers gained per stream.</p>
-      <div class="ah-next" id="ms-next" data-source="milestones"></div>
+    <div class="ah-card s-12" id="milestones">
+      <h3><span class="bub" style="--bc:var(--c-gold)"><svg class="ic" data-icon="flag"></svg></span>Milestones</h3>
+      <p class="ah-note">Big moments since the first stream. Follower dates are estimates from the followers gained per stream.</p>
       <ol class="ah-tl dash-skeleton" id="ms-list" data-source="milestones" style="min-height:8rem"></ol>
     </div>
   </section>
 
   <!-- ===================================================== RECORDS -->
-  <section class="ah-page" id="records" role="tabpanel" aria-labelledby="tab-records" hidden>
-    <div class="ah-grid3">
-      <div class="ah-hl ah-c-amber"><div class="ico"><svg class="ic" data-icon="flame"></svg></div><div class="ah-lab">Most viewers at once</div><div class="ah-big dash-skeleton" data-source="records" data-field="peak" data-where="id=peak-1" data-fmt="n">—</div><div class="ah-sub"><span data-source="records" data-field="date" data-where="id=peak-1" data-fmt="date">—</span> · <span data-source="records" data-field="games" data-where="id=peak-1" data-fmt="text">—</span></div></div>
-      <div class="ah-hl ah-c-blue"><div class="ico"><svg class="ic" data-icon="users"></svg></div><div class="ah-lab">Best average in one stream</div><div class="ah-big dash-skeleton" data-source="records" data-field="avg" data-where="id=avg-1" data-fmt="n">—</div><div class="ah-sub"><span data-source="records" data-field="date" data-where="id=avg-1" data-fmt="date">—</span> · <span data-source="records" data-field="games" data-where="id=avg-1" data-fmt="text">—</span></div></div>
-      <div class="ah-hl ah-c-cyan"><div class="ico"><svg class="ic" data-icon="timer"></svg></div><div class="ah-lab">Longest stream</div><div class="ah-big dash-skeleton" data-source="records" data-field="hours" data-where="id=longest-1" data-fmt="hours">—</div><div class="ah-sub"><span data-source="records" data-field="date" data-where="id=longest-1" data-fmt="date">—</span> · <span data-source="records" data-field="games" data-where="id=longest-1" data-fmt="text">—</span></div></div>
-      <div class="ah-hl ah-c-pink"><div class="ico"><svg class="ic" data-icon="heart"></svg></div><div class="ah-lab">Most new followers in one stream</div><div class="ah-big dash-skeleton" data-source="records" data-field="followers" data-where="id=followers-1" data-fmt="signed">—</div><div class="ah-sub"><span data-source="records" data-field="date" data-where="id=followers-1" data-fmt="date">—</span> · <span data-source="records" data-field="games" data-where="id=followers-1" data-fmt="text">—</span></div></div>
-      <div class="ah-hl ah-c-violet"><div class="ico"><svg class="ic" data-icon="eye"></svg></div><div class="ah-lab">Most watched stream (hours watched)</div><div class="ah-big dash-skeleton" data-source="records" data-field="hours_watched" data-where="id=watched-1" data-fmt="n">—</div><div class="ah-sub"><span data-source="records" data-field="date" data-where="id=watched-1" data-fmt="date">—</span> · <span data-source="records" data-field="games" data-where="id=watched-1" data-fmt="text">—</span></div></div>
-      <div class="ah-hl ah-c-green"><div class="ico"><svg class="ic" data-icon="zap"></svg></div><div class="ah-lab">Most days in a row</div><div class="ah-big dash-skeleton" data-source="channel" data-field="streak_days" data-row="0" data-fmt="days">—</div><div class="ah-sub"><span data-source="channel" data-field="streak_from" data-row="0" data-fmt="date">—</span> – <span data-source="channel" data-field="streak_to" data-row="0" data-fmt="date">—</span></div></div>
+  <section class="ah-page bento" id="records" role="tabpanel" aria-labelledby="tab-records" hidden>
+    <div class="ah-grid3 ah-bento3 is-records s-12">
+      <div class="ah-hl ah-c-gold is-feature"><div class="ico"><svg class="ic" data-icon="flame"></svg></div><div class="ah-lab">Most viewers at once</div><div class="ah-big dash-skeleton" data-source="records" data-field="peak" data-where="id=peak-1" data-fmt="n">—</div><div class="ah-sub"><span class="ah-mini" data-source="records" data-field="date" data-where="id=peak-1" data-fmt="date">—</span><span class="ah-mini" data-source="records" data-field="games" data-where="id=peak-1" data-fmt="text">—</span></div></div>
+      <div class="ah-hl ah-c-purple is-wide"><div class="ico"><svg class="ic" data-icon="users"></svg></div><div class="ah-lab">Best average in one stream</div><div class="ah-big dash-skeleton" data-source="records" data-field="avg" data-where="id=avg-1" data-fmt="n">—</div><div class="ah-sub"><span class="ah-mini" data-source="records" data-field="date" data-where="id=avg-1" data-fmt="date">—</span><span class="ah-mini" data-source="records" data-field="games" data-where="id=avg-1" data-fmt="text">—</span></div></div>
+      <div class="ah-hl ah-c-cyan"><div class="ico"><svg class="ic" data-icon="timer"></svg></div><div class="ah-lab">Longest stream</div><div class="ah-big dash-skeleton" data-source="records" data-field="hours" data-where="id=longest-1" data-fmt="hours">—</div><div class="ah-sub"><span class="ah-mini" data-source="records" data-field="date" data-where="id=longest-1" data-fmt="date">—</span><span class="ah-mini" data-source="records" data-field="games" data-where="id=longest-1" data-fmt="text">—</span></div></div>
+      <div class="ah-hl ah-c-pink"><div class="ico"><svg class="ic" data-icon="heart"></svg></div><div class="ah-lab">Most new followers in one stream</div><div class="ah-big dash-skeleton" data-source="records" data-field="followers" data-where="id=followers-1" data-fmt="signed">—</div><div class="ah-sub"><span class="ah-mini" data-source="records" data-field="date" data-where="id=followers-1" data-fmt="date">—</span><span class="ah-mini" data-source="records" data-field="games" data-where="id=followers-1" data-fmt="text">—</span></div></div>
+      <div class="ah-hl ah-c-violet"><div class="ico"><svg class="ic" data-icon="eye"></svg></div><div class="ah-lab">Most watched stream (hours watched)</div><div class="ah-big dash-skeleton" data-source="records" data-field="hours_watched" data-where="id=watched-1" data-fmt="n">—</div><div class="ah-sub"><span class="ah-mini" data-source="records" data-field="date" data-where="id=watched-1" data-fmt="date">—</span><span class="ah-mini" data-source="records" data-field="games" data-where="id=watched-1" data-fmt="text">—</span></div></div>
+      <div class="ah-hl ah-c-green is-wide"><div class="ico"><svg class="ic" data-icon="zap"></svg></div><div class="ah-lab">Most days in a row</div><div class="ah-big dash-skeleton" data-source="channel" data-field="streak_days" data-row="0" data-fmt="days">—</div><div class="ah-sub"><span data-source="channel" data-field="streak_from" data-row="0" data-fmt="date">—</span> – <span data-source="channel" data-field="streak_to" data-row="0" data-fmt="date">—</span></div></div>
     </div>
-    <div class="ah-card" id="top-peaks">
-      <h3><span class="bub" style="--bc:var(--c-amber)"><svg class="ic" data-icon="trophy"></svg></span>The ten biggest peaks</h3>
+    <div class="ah-card s-12" id="top-peaks">
+      <h3><span class="bub" style="--bc:var(--c-gold)"><svg class="ic" data-icon="trophy"></svg></span>The ten biggest peaks</h3>
       <p class="ah-note">Big peaks usually come from raids. The average shows how many stayed.</p>
       <div class="ah-scroll">
         <table class="ah-table" id="peak-table" data-source="records" data-row-key="id">
@@ -461,7 +610,7 @@ a.ah-chip{text-decoration:none;font-weight:600}
         </table>
       </div>
     </div>
-    <div class="ah-card" id="marathons">
+    <div class="ah-card s-12" id="marathons">
       <h3><span class="bub" style="--bc:var(--c-cyan)"><svg class="ic" data-icon="timer"></svg></span>Marathon streams</h3>
       <p class="ah-note">The longest streams on the channel.</p>
       <div class="ah-scroll">
@@ -474,46 +623,46 @@ a.ah-chip{text-decoration:none;font-weight:600}
   </section>
 
   <!-- ===================================================== COMMUNITY -->
-  <section class="ah-page" id="community" role="tabpanel" aria-labelledby="tab-community" hidden>
-    <div class="ah-tiles">
-      <div class="ah-tile ah-c-pink"><div class="ico"><svg class="ic" data-icon="message-circle"></svg></div><div class="ah-lab">Chat messages, all time</div><div class="ah-big dash-skeleton" data-source="chat_totals" data-field="total_messages" data-row="0" data-fmt="n">—</div><div class="ah-sub">counted by StreamElements</div></div>
+  <section class="ah-page bento" id="community" role="tabpanel" aria-labelledby="tab-community" hidden>
+    <div class="ah-tiles is-community s-12">
+      <div class="ah-tile ah-c-pink is-wide"><div class="ico"><svg class="ic" data-icon="message-circle"></svg></div><div class="ah-lab">Chat messages, all time</div><div class="ah-big dash-skeleton" data-source="chat_totals" data-field="total_messages" data-row="0" data-fmt="n">—</div><div class="ah-sub">counted by StreamElements</div></div>
       <div class="ah-tile ah-c-violet"><div class="ico"><svg class="ic" data-icon="users"></svg></div><div class="ah-lab">Different chatters</div><div class="ah-big dash-skeleton" data-source="chat_totals" data-field="unique_chatters" data-row="0" data-fmt="n">—</div><div class="ah-sub">all time</div></div>
       <div class="ah-tile ah-c-sky"><div class="ico"><svg class="ic" data-icon="smile"></svg></div><div class="ah-lab">Your own messages</div><div class="ah-big dash-skeleton" data-source="chat_totals" data-field="own_messages" data-row="0" data-fmt="n">—</div><div class="ah-sub">as andtho_ in chat</div></div>
       <div class="ah-tile ah-c-green"><div class="ico"><svg class="ic" data-icon="calendar-days"></svg></div><div class="ah-lab">Messages this month</div><div class="ah-big dash-skeleton" data-source="month_totals" data-field="messages" data-row="0" data-fmt="n">—</div><div class="ah-sub"><span data-source="month_totals" data-field="chatters" data-row="0" data-fmt="n">—</span> chatters in <span data-source="month_totals" data-field="month" data-row="0" data-fmt="month">—</span></div></div>
     </div>
 
-    <div class="ah-card" id="find">
-      <h3><span class="bub" style="--bc:var(--c-violet)"><svg class="ic" data-icon="search"></svg></span>Find yourself</h3>
+    <div class="ah-card s-5" id="find">
+      <h3><span class="bub" style="--bc:var(--c-purple)"><svg class="ic" data-icon="search"></svg></span>Find yourself</h3>
       <p class="ah-note">Type your Twitch name to see your own chat stats.</p>
       <label class="ah-search"><svg class="ic" data-icon="search"></svg><input id="find-input" type="search" placeholder="Your Twitch name" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Your Twitch name"></label>
       <div class="ah-sugg" id="find-sugg" role="list"></div>
       <div id="find-out" aria-live="polite"></div>
     </div>
 
-    <div class="ah-card" id="leaderboard">
+    <div class="ah-card s-7 r-2 feature" id="leaderboard">
       <h3><span class="bub" style="--bc:var(--c-gold)"><svg class="ic" data-icon="crown"></svg></span>Top chatters of all time</h3>
       <p class="ah-note">Messages per person since StreamElements started counting. Bots and your own messages are left out.</p>
       <div class="ah-podium">
-        <div class="ah-pod p2"><div class="ah-medal">2</div><div class="ah-pname dash-skeleton" data-source="top_chatters" data-field="name" data-where="rank=2" data-fmt="text">—</div><div class="ah-big" data-source="top_chatters" data-field="messages" data-where="rank=2" data-fmt="n">—</div><div class="ah-sub">messages</div></div>
-        <div class="ah-pod p1"><div class="ah-crown"><svg class="ic" data-icon="crown"></svg></div><div class="ah-medal">1</div><div class="ah-pname dash-skeleton" data-source="top_chatters" data-field="name" data-where="rank=1" data-fmt="text">—</div><div class="ah-big" data-source="top_chatters" data-field="messages" data-where="rank=1" data-fmt="n">—</div><div class="ah-sub">messages</div></div>
-        <div class="ah-pod p3"><div class="ah-medal">3</div><div class="ah-pname dash-skeleton" data-source="top_chatters" data-field="name" data-where="rank=3" data-fmt="text">—</div><div class="ah-big" data-source="top_chatters" data-field="messages" data-where="rank=3" data-fmt="n">—</div><div class="ah-sub">messages</div></div>
+        <div class="ah-pod p2"><div class="ah-av-pod" data-rank="2"></div><div class="ah-medal">2</div><div class="ah-pname dash-skeleton" data-source="top_chatters" data-field="name" data-where="rank=2" data-fmt="text">—</div><div class="ah-big" data-source="top_chatters" data-field="messages" data-where="rank=2" data-fmt="n">—</div><div class="ah-sub">messages</div><div class="ah-step"><span>2nd</span></div></div>
+        <div class="ah-pod p1"><div class="ah-crown"><svg class="ic" data-icon="crown"></svg></div><div class="ah-av-pod" data-rank="1"></div><div class="ah-medal">1</div><div class="ah-pname dash-skeleton" data-source="top_chatters" data-field="name" data-where="rank=1" data-fmt="text">—</div><div class="ah-big" data-source="top_chatters" data-field="messages" data-where="rank=1" data-fmt="n">—</div><div class="ah-sub">messages</div><div class="ah-step"><span>1st</span></div></div>
+        <div class="ah-pod p3"><div class="ah-av-pod" data-rank="3"></div><div class="ah-medal">3</div><div class="ah-pname dash-skeleton" data-source="top_chatters" data-field="name" data-where="rank=3" data-fmt="text">—</div><div class="ah-big" data-source="top_chatters" data-field="messages" data-where="rank=3" data-fmt="n">—</div><div class="ah-sub">messages</div><div class="ah-step"><span>3rd</span></div></div>
       </div>
-      <div class="ah-rows" id="chatters-list" data-source="top_chatters"></div>
+      <div class="ah-rows ah-collapsible" id="chatters-list" data-source="top_chatters"></div>
     </div>
 
-    <div class="ah-card" id="team-card" hidden>
+    <div class="ah-card s-5" id="team-card" hidden>
       <h3><span class="bub" style="--bc:var(--c-green)"><svg class="ic" data-icon="shield-check"></svg></span>Meet the team</h3>
       <p class="ah-note" id="team-note">The mods and VIPs who help keep chat a good place.</p>
       <div class="ah-team" id="team-list" data-source="team"></div>
     </div>
 
     <div class="ah-grid">
-      <div class="ah-card" id="month-chatters">
+      <div class="ah-card s-5" id="month-chatters">
         <h3><span class="bub" style="--bc:var(--c-green)"><svg class="ic" data-icon="message-circle"></svg></span>Most active this month</h3>
         <p class="ah-note">Messages in <span data-source="month_totals" data-field="month" data-row="0" data-fmt="month">—</span>, counted by the companion.</p>
         <div class="ah-rows" id="month-list" data-source="month_chat"></div>
       </div>
-      <div class="ah-card" id="regulars">
+      <div class="ah-card s-7" id="regulars">
         <h3><span class="bub" style="--bc:var(--c-violet)"><svg class="ic" data-icon="award"></svg></span>Regulars lately</h3>
         <p class="ah-note">Over the last <span data-source="month_totals" data-field="tracked_streams" data-row="0" data-fmt="n">—</span> streams: how many each person chatted in, their best run in a row, and how often they were first in chat.</p>
         <div class="ah-scroll">
@@ -526,62 +675,46 @@ a.ah-chip{text-decoration:none;font-weight:600}
     </div>
 
     <div class="ah-grid">
-      <div class="ah-card" id="emotes-all">
-        <h3><span class="bub" style="--bc:var(--c-amber)"><svg class="ic" data-icon="smile"></svg></span>Most used emotes</h3>
+      <div class="ah-card s-7" id="emotes-all">
+        <h3><span class="bub" style="--bc:var(--c-gold)"><svg class="ic" data-icon="smile"></svg></span>Most used emotes</h3>
         <p class="ah-note">All time, Twitch, BTTV, FFZ and 7TV together.</p>
         <div class="ah-emotes" id="emote-wall" data-source="emotes"></div>
       </div>
-      <div class="ah-card" id="emotes-own">
-        <h3><span class="bub" style="--bc:var(--c-sky)"><svg class="ic" data-icon="heart"></svg></span>Your channel emotes</h3>
+      <div class="ah-card s-5" id="emotes-own">
+        <h3><span class="bub" style="--bc:var(--c-purple)"><svg class="ic" data-icon="heart"></svg></span>Your channel emotes</h3>
         <p class="ah-note">How often chat used the andtho emotes.</p>
         <div class="ah-rows" id="own-emotes" data-source="emotes"></div>
       </div>
     </div>
 
-    <div class="ah-card" id="commands">
+    <div class="ah-card s-12" id="commands">
       <h3><span class="bub" style="--bc:var(--c-cyan)"><svg class="ic" data-icon="terminal"></svg></span>Favourite chat commands</h3>
-      <div class="ah-rows" id="command-list" data-source="commands"></div>
+      <div class="ah-rows ah-cmds" id="command-list" data-source="commands"></div>
     </div>
   </section>
 
   <!-- ===================================================== HABITS -->
-  <section class="ah-page" id="habits" role="tabpanel" aria-labelledby="tab-habits" hidden>
-    <div class="ah-card" id="games">
+  <section class="ah-page bento" id="habits" role="tabpanel" aria-labelledby="tab-habits" hidden>
+    <div class="ah-card s-7 r-2 feature" id="games">
       <h3><span class="bub" style="--bc:var(--c-violet)"><svg class="ic" data-icon="gamepad-2"></svg></span>Most streamed games, all years</h3>
       <p class="ah-note">Hours live per game. When a stream had several games the time is split evenly. The years show the first and last time.</p>
-      <div class="ah-rows" id="games-list" data-source="games"></div>
-    </div>
-
-    <div class="ah-sec" id="cs2">
-      <h2 class="ah-h2"><span class="bub" style="--bc:var(--c-red)"><svg class="ic" data-icon="flame"></svg></span>CS2 multikills</h2>
-      <p class="ah-note">Clipped automatically by the companion since <span data-source="cs2" data-field="since" data-where="id=k-3K" data-fmt="date">—</span>, in real matches only. Custom maps with bots, like Aim Rush, don’t count.</p>
-      <div class="ah-grid">
-        <div class="ah-tiles">
-          <div class="ah-tile ah-c-sky"><div class="ico"><svg class="ic" data-icon="zap"></svg></div><div class="ah-lab">3K</div><div class="ah-big dash-skeleton" data-source="cs2" data-field="count" data-where="id=k-3K" data-fmt="n">—</div></div>
-          <div class="ah-tile ah-c-violet"><div class="ico"><svg class="ic" data-icon="flame"></svg></div><div class="ah-lab">4K</div><div class="ah-big dash-skeleton" data-source="cs2" data-field="count" data-where="id=k-4K" data-fmt="n">—</div></div>
-          <div class="ah-tile ah-c-gold"><div class="ico"><svg class="ic" data-icon="crown"></svg></div><div class="ah-lab">ACE</div><div class="ah-big dash-skeleton" data-source="cs2" data-field="count" data-where="id=k-ACE" data-fmt="n">—</div></div>
-        </div>
-        <div class="ah-card">
-          <h3><span class="bub" style="--bc:var(--c-red)"><svg class="ic" data-icon="star"></svg></span>Maps with the most multikills</h3>
-          <div class="ah-rows" id="map-list" data-source="cs2"></div>
-        </div>
-      </div>
+      <div class="ah-rows ah-collapsible" id="games-list" data-source="games"></div>
     </div>
 
     <div class="ah-grid">
-      <div class="ah-card" id="weekdays">
-        <h3><span class="bub" style="--bc:var(--c-blue)"><svg class="ic" data-icon="calendar-days"></svg></span>Hours live by weekday</h3>
+      <div class="ah-card s-5" id="weekdays">
+        <h3><span class="bub" style="--bc:var(--c-purple)"><svg class="ic" data-icon="calendar-days"></svg></span>Hours live by weekday</h3>
         <p class="ah-note">Every stream since 2015 added up. The busiest day is gold.</p>
         <div class="ah-wrap"><div class="ah-chart is-small dash-skeleton" id="weekday-chart" data-source="rhythm"></div><div class="ah-tip" id="weekday-tip" hidden></div></div>
       </div>
-      <div class="ah-card" id="start-times">
+      <div class="ah-card s-5" id="start-times">
         <h3><span class="bub" style="--bc:var(--c-cyan)"><svg class="ic" data-icon="clock"></svg></span>When streams start</h3>
         <p class="ah-note">Streams started in each hour, Norway time. The most common hour is gold.</p>
         <div class="ah-wrap"><div class="ah-chart is-small dash-skeleton" id="hour-chart" data-source="rhythm"></div><div class="ah-tip" id="hour-tip" hidden></div></div>
       </div>
     </div>
 
-    <div class="ah-card" id="clips">
+    <div class="ah-card s-12" id="clips">
       <h3><span class="bub" style="--bc:var(--c-pink)"><svg class="ic" data-icon="eye"></svg></span>Most watched clips</h3>
       <div class="ah-scroll">
         <table class="ah-table" id="clip-table" data-source="clips" data-row-key="rank">
@@ -595,13 +728,17 @@ a.ah-chip{text-decoration:none;font-weight:600}
   <footer class="ah-foot" id="about">
     <p class="ah-note">About the numbers: streams up to Oct 20, 2026 come from SullyGnome, which samples viewers every few minutes, and newer streams are noted by the companion, so they can differ a little from Twitch’s own analytics. In the last 30 days: <b data-source="channel" data-field="last30_avg_viewers" data-row="0" data-fmt="n1">—</b> average viewers, <b data-source="channel" data-field="last30_new_followers" data-row="0" data-fmt="signed">—</b> followers and <b data-source="channel" data-field="last30_hours" data-row="0" data-fmt="n1">—</b> hours live. All-time chat is from StreamElements; this month’s chat and the regulars are counted by the companion. The page is refreshed once a day.</p>
   </footer>
-  <footer class="ah-foot">Watch live Tue–Sun 18:00 CET on <a href="https://www.twitch.tv/andtho_" target="_blank" rel="noopener">twitch.tv/andtho_</a> · new numbers every day</footer>
 </div>
 
 <script>
 (function () {
   const root = document.getElementById('ah');
   const ICONS = {
+    twitch: '<path d="M21 2H3v16h5v4l4-4h5l4-4V2zm-10 9V7m5 4V7"/>',
+    cake: '<path d="M20 21v-8a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8"/><path d="M4 16s.5-1 2-1 2.5 2 4 2 2.5-2 4-2 2.5 2 4 2 2-1 2-1"/><path d="M2 21h20"/><path d="M7 8v3"/><path d="M12 8v3"/><path d="M17 8v3"/><path d="M7 4h.01"/><path d="M12 4h.01"/><path d="M17 4h.01"/>',
+    target: '<circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/>',
+    'arrow-right': '<path d="M5 12h14"/><path d="m12 5 7 7-7 7"/>',
+    'chevron-down': '<path d="m6 9 6 6 6-6"/>',
     'calendar-clock': '<path d="M21 7.5V6a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h3.5"/><path d="M16 2v4"/><path d="M8 2v4"/><path d="M3 10h5"/><path d="M17.5 17.5 16 16.3V14"/><circle cx="16" cy="16" r="6"/>',
     'search': '<circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/>',
     'shield-check': '<path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/>',
@@ -636,8 +773,10 @@ a.ah-chip{text-decoration:none;font-weight:600}
   };
   root.querySelectorAll('svg[data-icon]').forEach((s) => { s.setAttribute('viewBox', '0 0 24 24'); s.setAttribute('aria-hidden', 'true'); s.innerHTML = ICONS[s.dataset.icon] || ''; });
 
-  const C = { blue: '#1F69FF', sky: '#40B0FF', ice: '#7DD3FF', violet: '#8B5CF6', pink: '#EC4899', amber: '#F59E0B', green: '#10B981', cyan: '#06B6D4', red: '#F43F5E', gold: '#F5B700' };
-  const PALETTE = [C.sky, C.violet, C.pink, C.amber, C.green, C.cyan, C.blue, C.red, '#A3E635', '#FB923C'];
+  const C = { purple: '#9146FF', purpleL: '#BF94FF', purpleD: '#5C16C5', blue: '#9146FF', sky: '#60A5FA', ice: '#D4B8FF', violet: '#A78BFA',
+    pink: '#F472B6', amber: '#FBBF24', green: '#34D399', cyan: '#3DD6F5', red: '#F87171', gold: '#F7C948', goldD: '#D99A12' };
+  const PALETTE = [C.purple, C.purpleL, C.pink, C.gold, C.green, C.cyan, C.sky, '#FB923C', '#A3E635', C.red];
+  const reduceMotion = !!(window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches);
   const gameColor = (name) => { let h = 0; for (const ch of String(name)) h = (h * 31 + ch.codePointAt(0)) >>> 0; return PALETTE[h % PALETTE.length]; };
 
   const nf = new Intl.NumberFormat('en-US');
@@ -736,19 +875,92 @@ a.ah-chip{text-decoration:none;font-weight:600}
     return `url(#${id})`;
   }
 
+  // ---------------------------------------------------------------- motion helpers
+  // Bars ([data-w]), rings ([data-off]) and game rings ([data-p]) grow from zero whenever their tab is shown.
+  function replay(scope) {
+    if (!scope) return;
+    const bars = scope.querySelectorAll('[data-w]'), arcs = scope.querySelectorAll('[data-off]'), rings = scope.querySelectorAll('[data-p]');
+    const done = () => {
+      bars.forEach((b) => { b.style.transition = ''; b.style.width = b.dataset.w; });
+      arcs.forEach((c) => { c.style.transition = ''; c.style.strokeDashoffset = c.dataset.off; });
+      rings.forEach((r) => { r.style.transition = ''; r.style.setProperty('--p', r.dataset.p); });
+    };
+    if (reduceMotion) { done(); return; }
+    bars.forEach((b) => { b.style.transition = 'none'; b.style.width = '0'; });
+    arcs.forEach((c) => { c.style.transition = 'none'; c.style.strokeDashoffset = c.getAttribute('stroke-dasharray'); });
+    rings.forEach((r) => { r.style.transition = 'none'; r.style.setProperty('--p', 0); });
+    void scope.offsetWidth;
+    requestAnimationFrame(() => requestAnimationFrame(done));
+  }
+  // Numbers count up from zero the first time they are on screen.
+  const COUNT_FMT = new Set(['n', 'n1', 'compact', 'signed', 'viewers', 'hours', 'days']);
+  function animateNum(node, target, fmt) {
+    const f = FMT[fmt] || FMT.n;
+    if (reduceMotion || !isFinite(target) || target === 0 || node.closest('[hidden]')) { node.textContent = f(target); return; }
+    const t0 = performance.now(), dur = 1100, whole = fmt !== 'n1' && fmt !== 'hours' && fmt !== 'compact';
+    const step = (t) => {
+      const p = Math.min(1, (t - t0) / dur), e = 1 - Math.pow(1 - p, 3);
+      let v = target * e; if (whole) v = Math.round(v);
+      node.textContent = p < 1 ? f(v) : f(target);
+      if (p < 1) requestAnimationFrame(step);
+    };
+    requestAnimationFrame(step);
+  }
+  function countUp(scope) {
+    if (!scope || reduceMotion) return;
+    scope.querySelectorAll('[data-fmt]').forEach((node) => {
+      if (node.dataset.counted || !COUNT_FMT.has(node.dataset.fmt) || node.closest('[hidden]')) return;
+      const d = dash.data(node.dataset.source);
+      if (d.status !== 'ok') return;
+      const r = rowFor(node, Array.isArray(d.data) ? d.data : []);
+      const v = r ? Number(r[node.dataset.field]) : NaN;
+      if (!isFinite(v)) return;
+      node.dataset.counted = '1';
+      animateNum(node, v, node.dataset.fmt);
+    });
+  }
+  // Emote picture, or a coloured letter when there is no picture (or it fails to load).
+  function emoteImg(name, url, color) {
+    const w = el('span', 'em-img'); w.style.setProperty('--ec', color || C.purple);
+    const letter = () => { w.classList.remove('has-img'); w.replaceChildren(document.createTextNode((String(name).replace(/[^A-Za-z0-9]/g, '')[0] || '?').toUpperCase())); };
+    if (url && /^https:\/\//.test(String(url))) {
+      const im = new Image(); im.alt = ''; im.loading = 'lazy'; im.decoding = 'async'; im.referrerPolicy = 'no-referrer';
+      im.onerror = letter; im.src = String(url);
+      w.classList.add('has-img'); w.appendChild(im);
+    } else letter();
+    return w;
+  }
+  function moreToggle(box, total, limit, shown) {
+    let btn = box.nextElementSibling && box.nextElementSibling.classList.contains('ah-more') ? box.nextElementSibling : null;
+    if (total <= limit) { if (btn) btn.remove(); box.classList.add('is-open'); return; }
+    const label = () => { const open = box.classList.contains('is-open'); btn.replaceChildren(document.createTextNode(open ? 'Show less' : 'Show all ' + (shown || total)), icon('chevron-down')); btn.setAttribute('aria-expanded', open); btn.querySelector('svg').style.transform = open ? 'rotate(180deg)' : ''; };
+    if (!btn) {
+      btn = el('button', 'ah-more'); btn.type = 'button';
+      btn.addEventListener('click', () => { box.classList.toggle('is-open'); label(); replay(box); });
+      box.after(btn);
+    }
+    label();
+  }
+
   function barRows(box, items, opts) {
     const max = d3.max(items, (r) => r.value) || 1;
-    box.replaceChildren(...items.map((r, i) => {
-      const row = el('div', 'ah-row' + (opts.rank ? '' : ' no-rank'));
+    const rows = items.map((r, i) => {
+      const row = el('div', 'ah-row' + (opts.rank ? '' : ' no-rank') + (opts.limit && i >= opts.limit ? ' is-extra' : ''));
       if (opts.rank) row.appendChild(el('div', 'ah-rk' + (Number(r.rank) <= 3 ? ' r' + r.rank : ''), String(r.rank)));
-      const n = el('div', 'ah-nm', r.label); n.title = r.label; row.appendChild(n);
-      const tr = el('div', 'ah-track'); tr.style.setProperty('--rc', r.color || opts.color || C.sky);
-      const b = el('i'); b.style.width = (Math.max(0, r.value) / max * 100).toFixed(1) + '%'; tr.appendChild(b); row.appendChild(tr);
+      const n = el('div', 'ah-nm'); n.title = r.label;
+      if (opts.thumbs) n.appendChild(emoteImg(r.label, r.img, r.color));
+      n.appendChild(el('span', null, r.label)); row.appendChild(n);
+      const tr = el('div', 'ah-track'); tr.style.setProperty('--rc', r.color || opts.color || C.purple);
+      const b = el('i'); b.dataset.w = (Math.max(0, r.value) / max * 100).toFixed(1) + '%'; b.style.width = b.dataset.w; tr.appendChild(b); row.appendChild(tr);
       const v = el('div', 'ah-val'); v.appendChild(el('b', null, nf.format(r.value)));
       if (r.extra) v.appendChild(document.createTextNode(' ' + r.extra));
+      if (r.chip) v.appendChild(el('span', 'ah-yr', r.chip));
       row.appendChild(v);
       return row;
-    }));
+    });
+    box.replaceChildren(...(opts.prepend || []), ...rows);
+    if (opts.limit) { box.classList.add('ah-collapsible'); moreToggle(box, items.length, opts.limit, items.length + (opts.offset || 0)); }
+    replay(box);
   }
 
   // ---------------------------------------------------------------- monthly bars (shared)
@@ -760,7 +972,11 @@ a.ah-chip{text-decoration:none;font-weight:600}
     const H = opts.height(W);
     box.replaceChildren();
     const svg = d3.select(box).append('svg').attr('width', '100%').attr('viewBox', `0 0 ${W} ${H}`).attr('role', 'img').attr('aria-label', label);
-    const fillUp = vGrad(svg, opts.c2, opts.c1), fillDown = vGrad(svg, C.red, C.red);
+    const fillUp = vGrad(svg, opts.c2, opts.c1), fillDown = vGrad(svg, C.red, C.red), fillBest = vGrad(svg, '#FFE7A3', C.goldD);
+    const glow = 'ah-glow' + (++gradN);
+    const fl = svg.select('defs').append('filter').attr('id', glow).attr('x', '-50%').attr('y', '-50%').attr('width', '200%').attr('height', '200%');
+    fl.append('feGaussianBlur').attr('stdDeviation', 4).attr('result', 'b');
+    const fm = fl.append('feMerge'); fm.append('feMergeNode').attr('in', 'b'); fm.append('feMergeNode').attr('in', 'SourceGraphic');
     const vals = rows.map((r) => r.v);
     const lo = Math.min(0, d3.min(vals)), hi = d3.max(vals) || 1;
     const y0 = d3.scaleLinear([lo, hi * 1.15], [0, 1]).nice();
@@ -770,24 +986,27 @@ a.ah-chip{text-decoration:none;font-weight:600}
     const x = d3.scaleBand(months, [ml, W - mr]).paddingInner(months.length > 80 ? 0.12 : 0.2);
     svg.append('g').selectAll('line').data(ticks).join('line')
       .attr('x1', ml).attr('x2', W - mr).attr('y1', (t) => y(t)).attr('y2', (t) => y(t))
-      .style('stroke', (t) => (t === 0 ? 'var(--cds-chart-axis)' : 'var(--cds-chart-grid)')).attr('stroke-width', 1);
+      .style('stroke', (t) => (t === 0 ? 'var(--cds-chart-axis)' : 'var(--cds-chart-grid)')).attr('stroke-width', 1).attr('stroke-dasharray', (t) => (t === 0 ? null : '3 5'));
     svg.append('g').selectAll('text').data(ticks).join('text').attr('class', 'ah-tick')
       .attr('x', ml - 8).attr('y', (t) => y(t)).attr('dy', '0.32em').attr('text-anchor', 'end').text((t) => nf.format(t));
     const bw = x.bandwidth();
     const best = rows.reduce((a, b) => (b.v > a.v ? b : a));
-    svg.append('g').selectAll('rect').data(rows.filter((r) => x(r.month) != null)).join('rect')
+    const bars = svg.append('g').selectAll('rect').data(rows.filter((r) => x(r.month) != null)).join('rect')
       .attr('x', (r) => x(r.month)).attr('width', Math.max(1, bw))
-      .attr('y', (r) => y(Math.max(0, r.v))).attr('height', (r) => Math.max(r.v === 0 ? 0 : 1, Math.abs(y(r.v) - y(0))))
-      .attr('rx', bw > 6 ? 2 : 0).style('fill', (r) => (r === best ? C.gold : r.v < 0 ? fillDown : fillUp));
+      .attr('rx', bw > 5 ? Math.min(4, bw / 2) : 0).style('fill', (r) => (r === best ? fillBest : r.v < 0 ? fillDown : fillUp))
+      .attr('filter', (r) => (r === best ? `url(#${glow})` : null));
+    const finalY = (r) => y(Math.max(0, r.v)), finalH = (r) => Math.max(r.v === 0 ? 0 : 1, Math.abs(y(r.v) - y(0)));
+    if (reduceMotion) bars.attr('y', finalY).attr('height', finalH);
+    else bars.attr('y', y(0)).attr('height', 0).transition().duration(700).delay((r, i) => Math.min(500, i * 4)).ease(d3.easeCubicOut).attr('y', finalY).attr('height', finalH);
     const step = W < 520 ? 3 : W < 860 ? 2 : 1;
     const yearTicks = months.filter((mo) => mo.endsWith('-01') && Number(mo.slice(0, 4)) % step === 0);
     svg.append('g').selectAll('text').data(yearTicks).join('text').attr('class', 'ah-tick')
       .attr('x', (mo) => x(mo) + bw / 2).attr('y', H - 6).attr('text-anchor', 'middle').text((mo) => mo.slice(0, 4));
     const bx = x(best.month) + bw / 2;
-    const ann = svg.append('text').attr('class', 'ah-ann').attr('y', y(best.v) - 8).text(nf.format(best.v) + ' · ' + monthShort.format(asMonth(best.month)));
+    const ann = svg.append('text').attr('class', 'ah-ann').attr('y', y(best.v) - 9).text('Best: ' + nf.format(best.v) + ' in ' + monthShort.format(asMonth(best.month)));
     const aw = ann.node().getComputedTextLength();
     ann.attr('x', Math.max(ml, Math.min(W - mr - aw, bx - aw / 2)));
-    const hover = svg.append('rect').attr('y', mt).attr('width', Math.max(2, bw)).attr('height', H - mt - mb)
+    const hover = svg.append('rect').attr('y', mt).attr('width', Math.max(2, bw)).attr('height', H - mt - mb).attr('rx', Math.min(4, bw / 2))
       .style('fill', 'var(--cds-chart-reference)').style('opacity', 0).style('pointer-events', 'none');
     svg.append('rect').attr('x', ml).attr('y', mt).attr('width', W - ml - mr).attr('height', H - mt - mb).style('fill', 'transparent')
       .on('mousemove', (ev) => {
@@ -795,7 +1014,7 @@ a.ah-chip{text-decoration:none;font-weight:600}
         const i = Math.max(0, Math.min(months.length - 1, Math.floor((px - ml) / x.step())));
         const mo = months[i];
         const scale = box.clientWidth / W;
-        hover.attr('x', x(mo)).style('opacity', 0.25);
+        hover.attr('x', x(mo)).style('opacity', 0.16);
         const v = byMonth.get(mo);
         tipAt(tip, box.parentElement, (x(mo) + bw / 2) * scale, (v != null ? y(Math.max(0, v)) : y(0)) * scale,
           monthFmt.format(asMonth(mo)), v != null ? label + ': ' + nf.format(v) : 'No streams');
@@ -812,11 +1031,11 @@ a.ah-chip{text-decoration:none;font-weight:600}
     if (failed(box, d)) return;
     const rows = monthlyRows('avg');
     if (!rows.length) { box.replaceChildren(); return; }
-    monthBars(box, document.getElementById('career-tip'), rows, 'Average viewers', { c1: C.blue, c2: C.sky, height: (W) => Math.round(Math.max(200, Math.min(250, W * 0.3))) });
+    monthBars(box, document.getElementById('career-tip'), rows, 'Average viewers', { c1: C.purpleD, c2: C.purpleL, height: (W) => Math.round(Math.max(200, Math.min(250, W * 0.3))) });
   }
 
   const METRICS = [
-    { k: 'avg', l: 'Average viewers', note: 'Average viewers per month', c1: C.blue, c2: C.sky },
+    { k: 'avg', l: 'Average viewers', note: 'Average viewers per month', c1: C.purpleD, c2: C.purpleL },
     { k: 'peak', l: 'Peak viewers', note: 'Most viewers at once in each month', c1: '#6D28D9', c2: C.violet },
     { k: 'hours', l: 'Hours live', note: 'Hours streamed per month', c1: '#0E7490', c2: C.cyan },
     { k: 'watched', l: 'Hours watched', note: 'Hours viewers spent watching, per month', c1: '#047857', c2: C.green },
@@ -859,22 +1078,24 @@ a.ah-chip{text-decoration:none;font-weight:600}
     const y = d3.scaleLinear(y0.domain(), [H - mb, mt]);
     const gid = 'ah-f' + (++gradN);
     const g = svg.append('defs').append('linearGradient').attr('id', gid).attr('x1', 0).attr('y1', 0).attr('x2', 0).attr('y2', 1);
-    [[0, 0.38], [0.3, 0.2], [0.65, 0.07], [1, 0]].forEach(([o, a]) => g.append('stop').attr('offset', o).style('stop-color', C.pink).style('stop-opacity', a));
+    [[0, 0.5], [0.35, 0.22], [0.7, 0.06], [1, 0]].forEach(([o, a]) => g.append('stop').attr('offset', o).style('stop-color', C.purple).style('stop-opacity', a));
     svg.append('g').selectAll('line').data(ticks).join('line').attr('x1', ml).attr('x2', W - mr).attr('y1', (t) => y(t)).attr('y2', (t) => y(t))
-      .style('stroke', (t) => (t === 0 ? 'var(--cds-chart-axis)' : 'var(--cds-chart-grid)'));
+      .style('stroke', (t) => (t === 0 ? 'var(--cds-chart-axis)' : 'var(--cds-chart-grid)')).attr('stroke-dasharray', (t) => (t === 0 ? null : '3 5'));
     svg.append('g').selectAll('text').data(ticks).join('text').attr('class', 'ah-tick').attr('x', ml - 8).attr('y', (t) => y(t)).attr('dy', '0.32em').attr('text-anchor', 'end').text((t) => nf.format(t));
     const yearStep = W < 520 ? 3 : W < 860 ? 2 : 1;
     const yrs = d3.utcYear.range(d3.utcYear.ceil(rows[0].t), rows[rows.length - 1].t).filter((t) => t.getUTCFullYear() % yearStep === 0);
     svg.append('g').selectAll('text').data(yrs).join('text').attr('class', 'ah-tick').attr('x', (t) => x(t)).attr('y', H - 6).attr('text-anchor', 'middle').text((t) => t.getUTCFullYear());
-    svg.append('path').datum(rows).attr('d', d3.area().x((r) => x(r.t)).y0(y(0)).y1((r) => y(r.v))).style('fill', `url(#${gid})`);
-    svg.append('path').datum(rows).attr('d', d3.line().x((r) => x(r.t)).y((r) => y(r.v))).style('fill', 'none').style('stroke', C.pink)
-      .attr('stroke-width', 2.5).attr('stroke-linejoin', 'round').attr('stroke-linecap', 'round');
+    svg.append('path').datum(rows).attr('d', d3.area().curve(d3.curveMonotoneX).x((r) => x(r.t)).y0(y(0)).y1((r) => y(r.v))).style('fill', `url(#${gid})`);
+    const line = svg.append('path').datum(rows).attr('d', d3.line().curve(d3.curveMonotoneX).x((r) => x(r.t)).y((r) => y(r.v))).style('fill', 'none').style('stroke', C.purpleL)
+      .attr('stroke-width', 2.5).attr('stroke-linejoin', 'round').attr('stroke-linecap', 'round').style('filter', 'drop-shadow(0 0 6px rgba(145,70,255,.7))');
+    if (!reduceMotion) { const len = line.node().getTotalLength(); line.attr('stroke-dasharray', len + ' ' + len).attr('stroke-dashoffset', len).transition().duration(1200).ease(d3.easeCubicOut).attr('stroke-dashoffset', 0).on('end', () => line.attr('stroke-dasharray', null)); }
     const lastR = rows[rows.length - 1];
-    svg.append('circle').attr('cx', x(lastR.t)).attr('cy', y(lastR.v)).attr('r', 5).style('fill', C.pink).style('stroke', 'var(--color-panel)').attr('stroke-width', 2);
+    svg.append('circle').attr('cx', x(lastR.t)).attr('cy', y(lastR.v)).attr('r', 9).style('fill', C.gold).style('opacity', 0.25);
+    svg.append('circle').attr('cx', x(lastR.t)).attr('cy', y(lastR.v)).attr('r', 5).style('fill', C.gold).style('stroke', '#15141c').attr('stroke-width', 2);
     const lab = svg.append('text').attr('class', 'ah-ann').attr('y', y(lastR.v) - 12).text(nf.format(lastR.v));
     const lw = lab.node().getComputedTextLength();
     lab.attr('x', Math.min(W - mr - lw, x(lastR.t) - lw / 2));
-    const dot = svg.append('circle').attr('r', 4.5).style('fill', C.pink).style('opacity', 0);
+    const dot = svg.append('circle').attr('r', 5).style('fill', C.purpleL).style('stroke', '#15141c').attr('stroke-width', 2).style('opacity', 0);
     const bis = d3.bisector((r) => r.t).center;
     svg.append('rect').attr('x', ml).attr('y', mt).attr('width', W - ml - mr).attr('height', H - mt - mb).style('fill', 'transparent')
       .on('mousemove', (ev) => {
@@ -899,7 +1120,7 @@ a.ah-chip{text-decoration:none;font-weight:600}
       tr.appendChild(el('td', 'yr', String(r.year)));
       tr.appendChild(el('td', 'num', nf.format(Number(r.streams))));
       const hc = el('td'); const wrap = el('div', 'ah-cellbar');
-      const bar = el('i'); bar.style.width = (Number(r.hours) / maxH * 100).toFixed(1) + '%'; bar.style.maxWidth = '9rem';
+      const bar = el('i'); bar.dataset.w = (Number(r.hours) / maxH * 100).toFixed(1) + '%'; bar.style.width = bar.dataset.w; bar.style.maxWidth = '9rem'; if (Number(r.hours) === maxH) bar.classList.add('is-gold');
       wrap.append(el('span', null, nf.format(Number(r.hours))), bar); hc.appendChild(wrap); tr.appendChild(hc);
       tr.appendChild(el('td', 'num', nf1.format(Number(r.avg))));
       const pc = el('td', 'num'); const pill = el('span', 'ah-pill', nf.format(Number(r.peak)));
@@ -913,7 +1134,7 @@ a.ah-chip{text-decoration:none;font-weight:600}
   }
 
   let heatYear = null;
-  const HEAT = ['#CFEBFF', '#7DD3FF', '#40B0FF', '#1F69FF', '#1238A8'];
+  const HEAT = ['#2A1F45', '#4A2C8A', '#6E36D6', '#9146FF', '#D4B8FF'];
   function drawHeat() {
     const box = document.getElementById('heat-chart');
     const tip = document.getElementById('heat-tip');
@@ -925,7 +1146,7 @@ a.ah-chip{text-decoration:none;font-weight:600}
     if (!heatYear || !years.includes(heatYear)) heatYear = years[years.length - 1];
     bar.replaceChildren(...years.map((yr) => {
       const b = el('button', 'ah-seg' + (yr === heatYear ? ' is-on' : ''), yr); b.type = 'button';
-      b.style.setProperty('--sc', C.blue);
+      b.style.setProperty('--sc', C.purple);
       b.setAttribute('aria-pressed', yr === heatYear);
       b.addEventListener('click', () => { heatYear = yr; drawHeat(); fillMarks(); });
       return b;
@@ -940,7 +1161,7 @@ a.ah-chip{text-decoration:none;font-weight:600}
     box.replaceChildren();
     const svg = d3.select(box).append('svg');
     const left = Math.ceil(measure(svg, ['Mon', 'Wed', 'Fri'])) + 6, top = 18;
-    const cell = Math.max(5, Math.min(17, Math.floor((W - left) / cols)));
+    const cell = Math.max(5, Math.min(24, Math.floor((W - left) / cols)));
     const gap = cell > 9 ? 3 : 1;
     const Wd = left + cols * cell, H = top + 7 * cell + 2;
     svg.attr('width', '100%').attr('viewBox', `0 0 ${W} ${H}`).attr('role', 'img').attr('aria-label', 'Stream days in ' + heatYear);
@@ -948,8 +1169,11 @@ a.ah-chip{text-decoration:none;font-weight:600}
     svg.append('g').selectAll('rect').data(days).join('rect')
       .attr('x', (t, i) => left + Math.floor((i + offset) / 7) * cell)
       .attr('y', (t, i) => top + ((i + offset) % 7) * cell)
-      .attr('width', cell - gap).attr('height', cell - gap).attr('rx', cell > 9 ? 3 : 1)
-      .style('fill', (t) => { const h = hours.get(t.toISOString().slice(0, 10)); return h != null ? HEAT[level(h)] : 'var(--cds-chart-grid)'; });
+      .attr('width', cell - gap).attr('height', cell - gap).attr('rx', cell > 9 ? 4 : 1).attr('class', 'ah-heatcell')
+      .style('fill', (t) => { const h = hours.get(t.toISOString().slice(0, 10)); return h != null ? HEAT[level(h)] : 'rgba(255,255,255,.045)'; })
+      .style('filter', (t) => { const h = hours.get(t.toISOString().slice(0, 10)); return h != null && level(h) >= 3 ? 'drop-shadow(0 0 3px rgba(145,70,255,.8))' : null; });
+    const hl = svg.append('rect').attr('width', cell - gap).attr('height', cell - gap).attr('rx', cell > 9 ? 4 : 1)
+      .style('fill', 'none').style('stroke', '#fff').attr('stroke-width', 1.5).style('opacity', 0).style('pointer-events', 'none');
     svg.append('g').selectAll('text').data([['Mon', 0], ['Wed', 2], ['Fri', 4]]).join('text').attr('class', 'ah-tick')
       .attr('x', 0).attr('y', (p) => top + p[1] * cell + (cell - gap) / 2).attr('dy', '0.32em').text((p) => p[0]);
     let lastX = -999;
@@ -963,13 +1187,14 @@ a.ah-chip{text-decoration:none;font-weight:600}
         const [px, py] = d3.pointer(ev);
         const c = Math.floor((px - left) / cell), r = Math.floor((py - top) / cell);
         const i = c * 7 + r - offset;
-        if (i < 0 || i >= days.length || r < 0 || r > 6) { tip.hidden = true; return; }
+        if (i < 0 || i >= days.length || r < 0 || r > 6) { tip.hidden = true; hl.style('opacity', 0); return; }
+        hl.attr('x', left + c * cell).attr('y', top + r * cell).style('opacity', 1);
         const key = days[i].toISOString().slice(0, 10);
         const h = hours.get(key);
         const scale = box.clientWidth / W;
         tipAt(tip, box.parentElement, (left + c * cell + cell / 2) * scale, (top + r * cell) * scale, FMT.date(key), h != null ? nf1.format(h) + ' hours live' : 'No stream');
       })
-      .on('mouseleave', () => { tip.hidden = true; });
+      .on('mouseleave', () => { tip.hidden = true; hl.style('opacity', 0); });
   }
 
   function recordTable(sel, cat, cols) {
@@ -984,17 +1209,33 @@ a.ah-chip{text-decoration:none;font-weight:600}
     }));
   }
   const pill = (txt, color) => { const p = el('span', 'ah-pill', txt); p.style.setProperty('--pc', color); return p; };
+  function barCell(node, frac, color) {
+    const w = el('div', 'ah-cellbar is-right');
+    const tr = el('div', 'ah-track'); tr.style.width = '5.5rem'; tr.style.flex = 'none'; tr.style.setProperty('--rc', color);
+    const b = el('i'); b.dataset.w = (Math.max(0, Math.min(1, frac)) * 100).toFixed(1) + '%'; b.style.width = b.dataset.w; tr.appendChild(b);
+    w.append(tr, node);
+    return w;
+  }
   function drawRecords() {
-    recordTable('#peak-table', 'peak', [[(r) => FMT.date(r.date)], [(r) => pill(nf.format(Number(r.peak)), Number(r.rank) === 1 ? C.gold : C.amber), 'num'], [(r) => nf.format(Number(r.avg)), 'num'], [(r) => FMT.hours(r.hours), 'num'], [(r) => String(r.games)]]);
-    recordTable('#long-table', 'longest', [[(r) => FMT.date(r.date)], [(r) => pill(FMT.hours(r.hours), C.cyan), 'num'], [(r) => nf.format(Number(r.avg)), 'num'], [(r) => FMT.signed(r.followers), 'num'], [(r) => String(r.games)]]);
+    const d = dash.data('records');
+    const maxOf = (cat, k) => (d.status === 'ok' ? d3.max(d.data.filter((r) => r.category === cat), (r) => Number(r[k])) : 0) || 1;
+    const mp = maxOf('peak', 'peak'), mh = maxOf('longest', 'hours');
+    recordTable('#peak-table', 'peak', [[(r) => FMT.date(r.date)], [(r) => barCell(pill(nf.format(Number(r.peak)), Number(r.rank) === 1 ? C.gold : C.purple), Number(r.peak) / mp, Number(r.rank) === 1 ? C.gold : C.purple), 'num'], [(r) => nf.format(Number(r.avg)), 'num'], [(r) => FMT.hours(r.hours), 'num'], [(r) => String(r.games)]]);
+    recordTable('#long-table', 'longest', [[(r) => FMT.date(r.date)], [(r) => barCell(pill(FMT.hours(r.hours), Number(r.rank) === 1 ? C.gold : C.cyan), Number(r.hours) / mh, Number(r.rank) === 1 ? C.gold : C.cyan), 'num'], [(r) => nf.format(Number(r.avg)), 'num'], [(r) => FMT.signed(r.followers), 'num'], [(r) => String(r.games)]]);
+    replay(document.getElementById('records'));
   }
 
   function drawCommunity() {
     const tc = dash.data('top_chatters');
     const list = document.getElementById('chatters-list');
     if (!failed(list, tc)) {
-      const rows = tc.data.slice().sort((a, b) => Number(a.rank) - Number(b.rank)).filter((r) => Number(r.rank) > 3);
-      barRows(list, rows.map((r, i) => ({ rank: r.rank, label: String(r.name), value: Number(r.messages), color: i < 7 ? C.violet : C.sky })), { rank: true });
+      const all = tc.data.slice().sort((a, b) => Number(a.rank) - Number(b.rank));
+      const rows = all.filter((r) => Number(r.rank) > 3);
+      barRows(list, rows.map((r, i) => ({ rank: r.rank, label: String(r.name), value: Number(r.messages), color: i < 7 ? C.purple : C.purpleL })), { rank: true, limit: 7, offset: 3 });
+      root.querySelectorAll('.ah-av-pod[data-rank]').forEach((a) => {
+        const p = all.find((r) => String(r.rank) === a.dataset.rank);
+        a.textContent = p ? ((String(p.name).match(/[A-Za-z0-9]/) || ['?'])[0].toUpperCase()) : '';
+      });
     }
     const mc = dash.data('month_chat');
     const ml = document.getElementById('month-list');
@@ -1007,7 +1248,7 @@ a.ah-chip{text-decoration:none;font-weight:600}
     if (ly.status === 'ok') {
       lt.replaceChildren(...ly.data.slice().sort((a, b) => Number(a.rank) - Number(b.rank)).map((r) => {
         const tr = el('tr');
-        const sc = el('td', 'num'); sc.appendChild(pill(nf.format(Number(r.streams)), C.violet));
+        const sc = el('td', 'num'); sc.appendChild(pill(nf.format(Number(r.streams)), C.purple));
         tr.append(el('td', 'num', String(r.rank)), el('td', null, String(r.name)), sc,
           el('td', 'num', nf.format(Number(r.best_streak))), el('td', 'num', nf.format(Number(r.first_in_chat))));
         return tr;
@@ -1018,40 +1259,63 @@ a.ah-chip{text-decoration:none;font-weight:600}
     if (!failed(wall, em)) {
       const all = em.data.filter((r) => r.kind === 'all').sort((a, b) => Number(a.rank) - Number(b.rank));
       wall.replaceChildren(...all.map((r, i) => {
-        const chip = el('div', 'ah-emote' + (i < 3 ? ' top' : ''));
-        chip.style.setProperty('--ec', PALETTE[i % PALETTE.length]);
-        chip.title = r.provider;
-        chip.append(el('b', null, String(r.emote)), el('span', null, nfc.format(Number(r.uses))));
-        return chip;
+        const col = PALETTE[i % PALETTE.length];
+        const card = el('div', 'ah-emote' + (i < 3 ? ' top t' + (i + 1) : ''));
+        card.style.setProperty('--ec', col);
+        card.title = String(r.emote) + (r.provider ? ' (' + r.provider + ')' : '');
+        card.append(emoteImg(r.emote, r.image, col), el('b', null, String(r.emote)), el('span', null, nfc.format(Number(r.uses)) + ' uses'));
+        return card;
       }));
     }
     if (!failed(own, em)) {
       const rows = em.data.filter((r) => r.kind === 'own').sort((a, b) => Number(a.rank) - Number(b.rank));
-      barRows(own, rows.map((r, i) => ({ label: String(r.emote), value: Number(r.uses), color: PALETTE[i % PALETTE.length] })), { rank: false });
+      barRows(own, rows.map((r, i) => ({ label: String(r.emote), value: Number(r.uses), color: PALETTE[i % PALETTE.length], img: r.image })), { rank: false, thumbs: true });
     }
     const cm = dash.data('commands');
     const cl = document.getElementById('command-list');
     if (!failed(cl, cm)) {
       const rows = cm.data.slice().sort((a, b) => Number(a.rank) - Number(b.rank));
-      barRows(cl, rows.map((r) => ({ rank: r.rank, label: String(r.command), value: Number(r.uses), extra: 'uses' })), { rank: true, color: C.cyan });
+      const max = d3.max(rows, (r) => Number(r.uses)) || 1;
+      cl.replaceChildren(...rows.map((r) => {
+        const c = el('div', 'ah-cmd');
+        const top = el('div', 'ah-cmd-top');
+        const code = el('code', null, String(r.command)); code.title = String(r.command);
+        top.append(code, el('div', 'ah-rk' + (Number(r.rank) <= 3 ? ' r' + r.rank : ''), String(r.rank)));
+        const n = el('div', 'n', nf.format(Number(r.uses))); n.appendChild(el('small', null, 'uses'));
+        const tr = el('div', 'ah-track'); const b = el('i'); b.dataset.w = (Number(r.uses) / max * 100).toFixed(1) + '%'; b.style.width = b.dataset.w; tr.appendChild(b);
+        c.append(top, n, tr);
+        return c;
+      }));
+      replay(cl);
     }
   }
 
+  function gameTile(r, i, total) {
+    const col = gameColor(r.game);
+    const t = el('div', 'ah-gtile g' + (i + 1)); t.style.setProperty('--gc', col);
+    const share = total > 0 ? Number(r.hours) / total * 100 : 0;
+    const ring = el('div', 'ah-gring'); ring.dataset.p = share.toFixed(1); ring.style.setProperty('--p', ring.dataset.p);
+    ring.appendChild(el('b', null, (share >= 10 ? Math.round(share) : nf1.format(share)) + '%'));
+    const y1 = String(r.first).slice(0, 4), y2 = String(r.last).slice(0, 4);
+    const tx = el('div', 'tx');
+    const nm = el('b', null, String(r.game)); nm.title = String(r.game);
+    tx.append(el('span', 'rk', '#' + (i + 1)), nm, el('span', 'hrs', nf.format(Number(r.hours)) + ' hours'), el('span', 'ah-yr', y1 === y2 ? y1 : y1 + '–' + y2));
+    t.append(ring, tx);
+    t.title = String(r.game) + ': ' + nf1.format(share) + '% of all hours live';
+    return t;
+  }
   function drawHabits() {
     const gd = dash.data('games');
     const gl = document.getElementById('games-list');
     if (!failed(gl, gd)) {
       const rows = gd.data.slice().sort((a, b) => Number(b.hours) - Number(a.hours));
-      barRows(gl, rows.map((r, i) => {
+      const ch = dash.data('channel');
+      const total = (ch.status === 'ok' && ch.data[0] && Number(ch.data[0].hours_streamed)) || d3.sum(rows, (r) => Number(r.hours));
+      const feat = el('div', 'ah-gfeat'); rows.slice(0, 3).forEach((r, i) => feat.appendChild(gameTile(r, i, total)));
+      barRows(gl, rows.slice(3).map((r, i) => {
         const y1 = String(r.first).slice(0, 4), y2 = String(r.last).slice(0, 4);
-        return { rank: i + 1, label: String(r.game), value: Number(r.hours), color: gameColor(r.game), extra: 'h · ' + (y1 === y2 ? y1 : y1 + '–' + y2) };
-      }), { rank: true });
-    }
-    const cs = dash.data('cs2');
-    const mp = document.getElementById('map-list');
-    if (!failed(mp, cs)) {
-      const rows = cs.data.filter((r) => r.kind === 'map').sort((a, b) => Number(b.count) - Number(a.count));
-      barRows(mp, rows.map((r, i) => ({ label: String(r.label), value: Number(r.count), color: i === 0 ? C.red : '#FB7185' })), { rank: false });
+        return { rank: i + 4, label: String(r.game), value: Number(r.hours), color: gameColor(r.game), extra: 'h', chip: y1 === y2 ? y1 : y1 + '–' + y2 };
+      }), { rank: true, limit: 7, offset: 3, prepend: [feat] });
     }
     drawRhythm();
     drawClips();
@@ -1060,24 +1324,31 @@ a.ah-chip{text-decoration:none;font-weight:600}
   function smallBars(boxId, tipId, rows, labelEvery, valueLabel, c1, c2) {
     const box = document.getElementById(boxId);
     const tip = document.getElementById(tipId);
-    const W = Math.max(240, box.clientWidth), H = 170;
+    const W = Math.max(240, box.clientWidth), H = 190;
     box.replaceChildren();
     const svg = d3.select(box).append('svg').attr('width', '100%').attr('viewBox', `0 0 ${W} ${H}`);
     const fill = vGrad(svg, c2, c1);
     const max = d3.max(rows, (r) => r.value) || 1;
     const y0 = d3.scaleLinear([0, max * 1.12], [0, 1]).nice();
     const ticks = y0.ticks(3);
-    const ml = Math.ceil(measure(svg, ticks.map((t) => nf.format(t)))) + 8, mr = 4, mt = 8, mb = 22;
+    const ml = Math.ceil(measure(svg, ticks.map((t) => nf.format(t)))) + 8, mr = 4, mt = 22, mb = 22;
+    const fillTop = vGrad(svg, '#FFE7A3', C.goldD);
     const y = d3.scaleLinear(y0.domain(), [H - mb, mt]);
     const x = d3.scaleBand(rows.map((r) => r.label), [ml, W - mr]).paddingInner(0.25);
     svg.append('g').selectAll('line').data(ticks).join('line').attr('x1', ml).attr('x2', W - mr)
-      .attr('y1', (t) => y(t)).attr('y2', (t) => y(t)).style('stroke', (t) => (t === 0 ? 'var(--cds-chart-axis)' : 'var(--cds-chart-grid)'));
+      .attr('y1', (t) => y(t)).attr('y2', (t) => y(t)).style('stroke', (t) => (t === 0 ? 'var(--cds-chart-axis)' : 'var(--cds-chart-grid)')).attr('stroke-dasharray', (t) => (t === 0 ? null : '3 5'));
     svg.append('g').selectAll('text').data(ticks).join('text').attr('class', 'ah-tick').attr('x', ml - 6).attr('y', (t) => y(t))
       .attr('dy', '0.32em').attr('text-anchor', 'end').text((t) => nf.format(t));
     const top = rows.reduce((a, b) => (b.value > a.value ? b : a));
-    svg.append('g').selectAll('rect').data(rows).join('rect')
-      .attr('x', (r) => x(r.label)).attr('width', x.bandwidth()).attr('y', (r) => y(r.value)).attr('height', (r) => y(0) - y(r.value))
-      .attr('rx', Math.min(4, x.bandwidth() / 2)).style('fill', (r) => (r === top ? C.gold : fill));
+    const bars = svg.append('g').selectAll('rect').data(rows).join('rect')
+      .attr('x', (r) => x(r.label)).attr('width', x.bandwidth())
+      .attr('rx', Math.min(6, x.bandwidth() / 2)).style('fill', (r) => (r === top ? fillTop : fill))
+      .style('filter', (r) => (r === top ? 'drop-shadow(0 0 8px rgba(247,201,72,.55))' : null));
+    if (reduceMotion) bars.attr('y', (r) => y(r.value)).attr('height', (r) => y(0) - y(r.value));
+    else bars.attr('y', y(0)).attr('height', 0).transition().duration(750).delay((r, i) => i * 25).ease(d3.easeCubicOut).attr('y', (r) => y(r.value)).attr('height', (r) => y(0) - y(r.value));
+    const ta = svg.append('text').attr('class', 'ah-ann').attr('text-anchor', 'middle').attr('x', x(top.label) + x.bandwidth() / 2).attr('y', y(top.value) - 7).text(nf.format(top.value));
+    const hov = svg.append('rect').attr('width', x.bandwidth()).attr('y', mt).attr('height', H - mt - mb).attr('rx', Math.min(6, x.bandwidth() / 2))
+      .style('fill', 'var(--cds-chart-reference)').style('opacity', 0).style('pointer-events', 'none');
     svg.append('g').selectAll('text').data(rows.filter((r, i) => i % labelEvery === 0)).join('text').attr('class', 'ah-tick')
       .attr('x', (r) => x(r.label) + x.bandwidth() / 2).attr('y', H - 6).attr('text-anchor', 'middle').text((r) => r.label);
     svg.append('rect').attr('x', ml).attr('y', mt).attr('width', W - ml - mr).attr('height', H - mt - mb).style('fill', 'transparent')
@@ -1086,9 +1357,10 @@ a.ah-chip{text-decoration:none;font-weight:600}
         const i = Math.max(0, Math.min(rows.length - 1, Math.floor((px - ml) / x.step())));
         const r = rows[i];
         const scale = box.clientWidth / W;
+        hov.attr('x', x(r.label)).style('opacity', 0.14);
         tipAt(tip, box.parentElement, (x(r.label) + x.bandwidth() / 2) * scale, y(r.value) * scale, r.full || r.label, valueLabel(r.value));
       })
-      .on('mouseleave', () => { tip.hidden = true; });
+      .on('mouseleave', () => { tip.hidden = true; hov.style('opacity', 0); });
   }
   const DAYNAMES = { Mon: 'Monday', Tue: 'Tuesday', Wed: 'Wednesday', Thu: 'Thursday', Fri: 'Friday', Sat: 'Saturday', Sun: 'Sunday' };
   function drawRhythm() {
@@ -1098,7 +1370,7 @@ a.ah-chip{text-decoration:none;font-weight:600}
     if (fa || fb) return;
     const wd = d.data.filter((r) => r.kind === 'weekday').map((r) => ({ label: String(r.label), full: DAYNAMES[r.label] || String(r.label), value: Number(r.value) }));
     const hr = d.data.filter((r) => r.kind === 'hour').map((r) => ({ label: String(r.label), full: r.label + ':00–' + r.label + ':59', value: Number(r.value) }));
-    smallBars('weekday-chart', 'weekday-tip', wd, 1, (v) => nf.format(v) + ' hours live', C.blue, C.sky);
+    smallBars('weekday-chart', 'weekday-tip', wd, 1, (v) => nf.format(v) + ' hours live', C.purpleD, C.purpleL);
     smallBars('hour-chart', 'hour-tip', hr, b.clientWidth < 420 ? 6 : 3, (v) => nf.format(v) + ' streams started', '#0E7490', C.cyan);
   }
 
@@ -1112,7 +1384,7 @@ a.ah-chip{text-decoration:none;font-weight:600}
       const url = String(r.url || '');
       if (url.startsWith('https://www.twitch.tv/')) { const a = el('a', null, String(r.title)); a.href = url; a.target = '_blank'; a.rel = 'noopener'; c2.appendChild(a); }
       else c2.textContent = String(r.title);
-      const vc = el('td', 'num'); vc.appendChild(pill(nf.format(Number(r.views)), Number(r.rank) === 1 ? C.gold : C.pink));
+      const vc = el('td', 'num'); vc.appendChild(pill(nf.format(Number(r.views)), Number(r.rank) === 1 ? C.gold : C.purple));
       tr.append(el('td', 'num', String(r.rank)), c2, el('td', 'ah-hide-sm ah-dim', String(r.by)), vc);
       return tr;
     }));
@@ -1147,75 +1419,31 @@ a.ah-chip{text-decoration:none;font-weight:600}
     s.appendChild(document.createTextNode((pct > 0 ? '+' : '') + Math.round(pct) + '%' + (label ? ' ' + label : '')));
     return s;
   }
-  const enDay = new Intl.DateTimeFormat('en-GB', { weekday: 'short', day: 'numeric', month: 'short' });
   const enLong = new Intl.DateTimeFormat('en-GB', { weekday: 'long', day: 'numeric', month: 'long', timeZone: 'UTC' });
-  const enTime = new Intl.DateTimeFormat('en-GB', { hour: '2-digit', minute: '2-digit' });
-  const enWd = new Intl.DateTimeFormat('en-GB', { weekday: 'short' });
-  let tzName = '';
-  try { tzName = new Intl.DateTimeFormat('en-GB', { timeZoneName: 'short' }).formatToParts(new Date()).find((p) => p.type === 'timeZoneName').value; } catch (e) { tzName = ''; }
-  function untilText(ms) {
-    const m = Math.max(1, Math.round(ms / 60000));
-    if (m < 60) return m + ' min';
-    const h = Math.floor(m / 60), mm = m % 60;
-    if (h < 24) return h + ' h' + (mm ? ' ' + mm + ' min' : '');
-    const d = Math.floor(h / 24), hh = h % 24;
-    return d + (d === 1 ? ' day' : ' days') + (hh ? ' ' + hh + ' h' : '');
-  }
   const TWITCH = 'https://www.twitch.tv/andtho_';
 
-  // ---------------------------------------------------------------- next stream
-  function drawNext() {
-    const box = document.getElementById('next-body');
-    const d = dash.data('schedule');
-    if (d.status === 'loading') return;
-    box.classList.remove('dash-skeleton');
-    const now = Date.now();
-    const rows = (d.status === 'ok' ? d.data : []).map((r) => Object.assign({}, r, { s: Date.parse(r.start), e: Date.parse(r.end || r.start) }))
-      .filter((r) => !isNaN(r.s));
-    const vac = rows.find((r) => r.kind === 'vacation' && r.s <= now && r.e > now);
-    const segs = rows.filter((r) => r.kind === 'stream' && r.e > now).sort((a, b) => a.s - b.s);
-    const next = segs.find((r) => !r.canceled);
-    const parts = [];
-    if (!next) {
-      parts.push(el('div', 'ah-count', vac ? 'On a short break' : 'No stream planned yet'));
-      parts.push(el('p', 'ah-note', vac ? 'Back ' + enDay.format(new Date(vac.e)) + '. Follow on Twitch to get a ping when the stream starts.' : 'Follow on Twitch to get a ping when the stream starts.'));
-      parts.push(el('div', 'ah-chips'));
-      parts[2].appendChild(chip('twitch.tv/andtho_', C.violet, 'radio', TWITCH));
-    } else {
-      const c = el('div', 'ah-count');
-      if (next.s <= now) { c.append(el('span', 'ah-live-dot'), document.createTextNode('Should be live now')); }
-      else c.textContent = 'In ' + untilText(next.s - now);
-      c.appendChild(el('small', null, enDay.format(new Date(next.s)) + ' · ' + enTime.format(new Date(next.s)) + '–' + enTime.format(new Date(next.e)) + (tzName ? ' ' + tzName : '') + ' (your time)'));
-      parts.push(c);
-      const chips = el('div', 'ah-chips');
-      if (next.category) chips.appendChild(chip(next.category, gameColor(next.category), 'gamepad-2'));
-      if (next.title) chips.appendChild(chip(next.title, C.sky));
-      chips.appendChild(chip(next.s <= now ? 'Watch on Twitch' : 'twitch.tv/andtho_', C.violet, 'radio', TWITCH));
-      parts.push(chips);
-      const days = el('div', 'ah-days');
-      segs.slice(0, 7).forEach((r) => {
-        const dd = el('div', 'ah-day' + (r === next ? ' is-next' : '') + (r.canceled ? ' is-off' : ''));
-        dd.append(el('b', null, enWd.format(new Date(r.s))), el('span', null, enTime.format(new Date(r.s))));
-        dd.title = enDay.format(new Date(r.s)) + (r.canceled ? ' – cancelled' : '');
-        days.appendChild(dd);
-      });
-      parts.push(days);
-    }
-    box.replaceChildren(...parts);
-  }
-
   // ---------------------------------------------------------------- last stream
+  function agoText(day) {
+    const now = new Date(); const today = Date.UTC(now.getFullYear(), now.getMonth(), now.getDate());
+    const n = Math.round((today - asDay(day).getTime()) / 864e5);
+    return n <= 0 ? 'Today' : n === 1 ? 'Yesterday' : n < 60 ? n + ' days ago' : '';
+  }
   function drawLast() {
     const box = document.getElementById('last-body');
+    if (!box) return;
     const d = dash.data('last_stream');
     if (d.status === 'loading') return;
     box.classList.remove('dash-skeleton');
     const r = d.status === 'ok' ? d.data[0] : null;
-    if (!r) { box.replaceChildren(el('p', 'ah-note', 'No stream noted yet.')); return; }
+    const ago = document.getElementById('last-ago');
+    if (!r) { box.replaceChildren(el('p', 'ah-note', 'No stream noted yet.')); if (ago) ago.textContent = ''; return; }
+    if (ago) ago.textContent = agoText(r.date);
     const head = el('div', 'ah-count', enLong.format(asDay(r.date)));
-    head.appendChild(el('small', null, 'Started ' + r.start + ' Norway time · ' + nf1.format(Number(r.hours)) + ' h live'));
+    const sm = el('small');
+    sm.append(chip('Started ' + r.start + ' Norway time', C.purpleL, 'clock'), chip(nf1.format(Number(r.hours)) + ' h live', C.cyan, 'timer'));
+    head.appendChild(sm);
     const st = el('div', 'ah-stats');
-    st.append(stat('Avg viewers', nf.format(Number(r.avg)), C.sky), stat('Peak', nf.format(Number(r.peak)), C.amber),
+    st.append(stat('Avg viewers', nf.format(Number(r.avg)), C.purple), stat('Peak', nf.format(Number(r.peak)), C.gold),
       stat('New followers', FMT.signed(r.followers), C.pink), stat('Hours watched', nf.format(Number(r.hours_watched)), C.cyan));
     const chips = el('div', 'ah-chips');
     String(r.games || '').split(' / ').filter(Boolean).forEach((g) => { const c = el('span', 'ah-gchip', g); c.style.setProperty('--gc', gameColor(g)); chips.appendChild(c); });
@@ -1225,11 +1453,31 @@ a.ah-chip{text-decoration:none;font-weight:600}
     const parts = [head, st, chips];
     if (r.messages != null) {
       const cc = el('div', 'ah-chips');
-      cc.appendChild(chip(nf.format(Number(r.messages)) + ' messages from ' + nf.format(Number(r.chatters || 0)) + ' chatters', C.violet, 'message-circle'));
+      cc.appendChild(chip(nf.format(Number(r.messages)) + ' messages from ' + nf.format(Number(r.chatters || 0)) + ' chatters', C.purple, 'message-circle'));
       if (r.top_chatter) cc.appendChild(chip('Most active: ' + r.top_chatter + ' (' + nf.format(Number(r.top_chatter_messages || 0)) + ')', C.gold, 'crown'));
-      const k = [['3K', r.k3], ['4K', r.k4], ['ACE', r.ace]].filter((x) => Number(x[1]) > 0).map((x) => x[1] + '× ' + x[0]).join(' · ');
-      if (k) cc.appendChild(chip(k, C.red, 'swords'));
       parts.push(cc);
+    }
+    // the last 30 days as a strip of little bars (one per day, gold = the last stream)
+    const dl = dash.data('daily');
+    if (dl.status === 'ok') {
+      const hrs = new Map(dl.data.map((x) => [String(x.date).slice(0, 10), Number(x.hours)]));
+      const endKey = String((ch.status === 'ok' && ch.data[0] && ch.data[0].updated) || r.date).slice(0, 10);
+      const end = asDay(endKey > String(r.date) ? endKey : r.date);
+      const days = d3.utcDay.range(d3.utcDay.offset(end, -29), d3.utcDay.offset(end, 1)).map((t) => t.toISOString().slice(0, 10));
+      const vals = days.map((k) => hrs.get(k) || 0), mx = d3.max(vals) || 1;
+      const on = vals.filter((v) => v > 0).length, tot = d3.sum(vals);
+      const sp = el('div', 'ah-spark');
+      const h = el('div', 'ah-spark-h'); h.append(el('span', null, 'Last 30 days'), el('span', null, on + (on === 1 ? ' stream day, ' : ' stream days, ') + nf1.format(tot) + ' h live'));
+      const bars = el('div', 'ah-spark-bars');
+      days.forEach((k, i) => {
+        const b = el('i', vals[i] > 0 ? (k === String(r.date).slice(0, 10) ? 'last' : '') : 'off');
+        b.style.setProperty('--i', i);
+        if (vals[i] > 0) b.style.height = Math.max(8, vals[i] / mx * 100).toFixed(1) + '%';
+        b.title = FMT.date(k) + (vals[i] > 0 ? ': ' + nf1.format(vals[i]) + ' h live' : ': no stream');
+        bars.appendChild(b);
+      });
+      sp.append(h, bars);
+      parts.push(sp);
     }
     box.replaceChildren(...parts);
   }
@@ -1250,12 +1498,13 @@ a.ah-chip{text-decoration:none;font-weight:600}
     document.getElementById('tm-title').textContent = monthFmt.format(asMonth(cur)) + ' so far';
     document.getElementById('tm-note').textContent = 'Compared with all of ' + monthFmt.format(asMonth(prev));
     const items = [
-      ['Stream days', days(cur), days(prev), 'calendar-days', C.blue],
+      ['Stream days', days(cur), days(prev), 'calendar-days', C.purple],
       ['Hours live', a.hours, b.hours, 'clock', C.cyan],
       ['Average viewers', a.avg, b.avg, 'users', C.green],
       ['Peak viewers', a.peak, b.peak, 'flame', C.amber],
       ['New followers', a.followers, b.followers, 'heart', C.pink],
     ];
+    const fresh = !box.dataset.counted;
     box.replaceChildren(...items.map(([label, v, pv, ic, color]) => {
       const t = el('div', 'ah-tile'); t.style.setProperty('--tc', color);
       const i = el('div', 'ico'); i.appendChild(icon(ic));
@@ -1263,45 +1512,21 @@ a.ah-chip{text-decoration:none;font-weight:600}
       const sub = el('div', 'ah-sub');
       if (v != null && Number(pv) > 0) sub.appendChild(deltaChip((Number(v || 0) - Number(pv)) / Number(pv) * 100, ''));
       sub.appendChild(document.createTextNode(monthShort.format(asMonth(prev)) + ': ' + (pv == null ? '—' : nf.format(Number(pv || 0)))));
-      t.append(i, el('div', 'ah-lab', label), big, sub);
+      const cmp = el('div', 'ah-cmp'); cmp.title = 'This month compared with last month';
+      const mx = Math.max(Number(v || 0), Number(pv || 0), 0) || 1;
+      [['now', v], ['then', pv]].forEach(([k, n]) => { const b = el('i', k); b.dataset.w = (Math.max(0, Number(n || 0)) / mx * 100).toFixed(1) + '%'; b.style.width = b.dataset.w; cmp.appendChild(b); });
+      t.append(i, el('div', 'ah-lab', label), big, sub, cmp);
+      if (v != null && !box.dataset.counted) animateNum(big, Number(v || 0), 'n');
       return t;
     }));
-  }
-
-  // ---------------------------------------------------------------- youtube
-  function vidRow(v, color) {
-    const a = document.createElement('a'); a.className = 'ah-vid'; a.href = v.url; a.target = '_blank'; a.rel = 'noopener';
-    a.style.setProperty('--vc', color);
-    const pl = el('span', 'pl'); pl.appendChild(icon('play'));
-    const tt = el('span', 'tt');
-    const tn = el('span', 'tn', v.title); tn.title = v.title;
-    const kind = v.kind === 'short' ? 'Short' : v.kind === 'stream' ? 'Full stream' : 'Video';
-    tt.append(tn, el('span', 'mt', kind + (v.date ? ' · ' + dayFmt.format(asDay(v.date)) : '')));
-    const vw = el('span', 'ah-val'); vw.append(el('b', null, nfc.format(Number(v.views || 0))), document.createTextNode(' views'));
-    a.append(pl, tt, vw);
-    return a;
-  }
-  function drawYouTube() {
-    const sec = document.getElementById('youtube');
-    const yc = dash.data('youtube_channel'), yv = dash.data('youtube_videos');
-    if (yc.status === 'loading') return;
-    if (yc.status !== 'ok' || !yc.data.length) { sec.hidden = true; return; }
-    sec.hidden = false;
-    if (yc.data[0].url) document.getElementById('yt-link').href = yc.data[0].url;
-    const vids = yv.status === 'ok' ? yv.data : [];
-    const shorts = vids.filter((v) => v.kind === 'short').sort((a, b) => Number(b.views) - Number(a.views)).slice(0, 5);
-    const latest = vids.slice().sort((a, b) => (a.date < b.date ? 1 : a.date > b.date ? -1 : 0));
-    const lastStream = latest.find((v) => v.kind === 'stream');
-    const pick = [lastStream].concat(latest.filter((v) => v !== lastStream)).filter(Boolean).slice(0, 5);
-    const col = (v) => (v.kind === 'stream' ? C.blue : v.kind === 'short' ? C.red : C.violet);
-    document.getElementById('yt-shorts').replaceChildren(...(shorts.length ? shorts.map((v) => vidRow(v, C.red)) : [el('p', 'ah-note', 'No public Shorts yet.')]));
-    document.getElementById('yt-latest').replaceChildren(...(pick.length ? pick.map((v) => vidRow(v, col(v))) : [el('p', 'ah-note', 'Nothing uploaded yet.')]));
+    if (fresh && !box.closest('[hidden]')) box.dataset.counted = '1';
+    replay(box);
   }
 
   // ---------------------------------------------------------------- milestones
-  const MS_KIND = { start: ['flag', C.sky], game: ['gamepad-2', C.violet], streams: ['radio', C.blue], hours: ['clock', C.cyan],
+  const MS_KIND = { start: ['flag', C.purpleL], game: ['gamepad-2', C.violet], streams: ['radio', C.purple], hours: ['clock', C.cyan],
     followers: ['heart', C.pink], viewers: ['users', C.green], record: ['trophy', C.gold] };
-  const GOAL_COLOR = { 'next-followers': C.pink, 'next-streams': C.blue, 'next-hours': C.cyan };
+  const GOAL_COLOR = { 'next-followers': C.pink, 'next-streams': C.purple, 'next-hours': C.cyan };
   function drawMilestones() {
     const nx = document.getElementById('ms-next'), ul = document.getElementById('ms-list');
     const d = dash.data('milestones');
@@ -1311,12 +1536,23 @@ a.ah-chip{text-decoration:none;font-weight:600}
       const row = el('div', 'ah-goal');
       const from = Number(g.from || 0), val = Number(g.value || 0), tgt = Number(g.target || 0);
       const pct = Math.max(0, Math.min(1, (val - from) / ((tgt - from) || 1)));
-      const nm = el('div', 'ah-nm'); nm.appendChild(el('b', null, 'Next: ' + g.title));
-      const tr = el('div', 'ah-track'); tr.style.setProperty('--rc', GOAL_COLOR[g.id] || C.sky);
-      const b = el('i'); b.style.width = (pct * 100).toFixed(1) + '%'; tr.appendChild(b);
-      row.append(nm, tr, el('div', 'ah-val', g.detail || ''));
+      const col = GOAL_COLOR[g.id] || C.purple;
+      const ring = el('div', 'ah-ring'); ring.style.setProperty('--gc2', col);
+      const R = 26, L = 2 * Math.PI * R;
+      const NS = 'http://www.w3.org/2000/svg';
+      const svg = document.createElementNS(NS, 'svg'); svg.setAttribute('viewBox', '0 0 64 64'); svg.setAttribute('aria-hidden', 'true');
+      const trk = document.createElementNS(NS, 'circle'); trk.setAttribute('class', 'trk');
+      const arc = document.createElementNS(NS, 'circle'); arc.setAttribute('class', 'arc'); arc.setAttribute('stroke', col);
+      [trk, arc].forEach((c) => { c.setAttribute('cx', 32); c.setAttribute('cy', 32); c.setAttribute('r', R); });
+      arc.setAttribute('stroke-dasharray', L.toFixed(2)); arc.dataset.off = (L * (1 - pct)).toFixed(2); arc.style.strokeDashoffset = arc.dataset.off;
+      svg.append(trk, arc);
+      ring.append(svg, el('b', null, Math.round(pct * 100) + '%'));
+      const t = el('div', 't');
+      t.append(el('b', null, String(g.title)), el('span', null, nf.format(val) + ' now, ' + (g.detail || '')));
+      row.append(ring, t);
       return row;
     }));
+    replay(nx);
     const items = d.data.filter((r) => r.kind !== 'next' && r.date).sort((a, b) => (a.date < b.date ? -1 : a.date > b.date ? 1 : String(a.id) < String(b.id) ? -1 : 1));
     const out = [];
     let yr = null;
@@ -1363,7 +1599,15 @@ a.ah-chip{text-decoration:none;font-weight:600}
     const q = String(pick || inp.value || '').trim().toLowerCase().replace(/^@/, '');
     if (d.status !== 'ok') { sg.replaceChildren(); out.replaceChildren(); inp.disabled = d.status === 'loading'; return; }
     inp.disabled = false;
-    if (!q) { sg.replaceChildren(); out.replaceChildren(); return; }
+    if (!q) {
+      const tops = d.data.filter((p) => p.all_time_rank != null).sort((a, b) => Number(a.all_time_rank) - Number(b.all_time_rank)).slice(0, 4);
+      sg.replaceChildren(...(tops.length ? [el('span', 'ah-try', 'Try')] : []), ...tops.map((p) => {
+        const b = el('button', null, p.name); b.type = 'button'; b.setAttribute('role', 'listitem');
+        b.addEventListener('click', () => { inp.value = p.name; drawFind(p.login); });
+        return b;
+      }));
+      out.replaceChildren(); return;
+    }
     const exact = d.data.find((p) => String(p.login) === q);
     if (exact) { sg.replaceChildren(); out.replaceChildren(meCard(exact)); return; }
     const hits = d.data.filter((p) => String(p.login).includes(q)).slice(0, 8);
@@ -1392,13 +1636,33 @@ a.ah-chip{text-decoration:none;font-weight:600}
       const av = el('div', 'ah-av', (String(p.name).match(/[A-Za-z0-9]/) || ['?'])[0].toUpperCase());
       const nm = el('b', null, p.name); nm.title = p.name;
       const role = el('span');
-      role.append(icon(mod ? 'shield-check' : 'gem'), document.createTextNode((mod ? 'Moderator' : 'VIP') + (Number(p.messages) ? ' · ' + nfc.format(Number(p.messages)) + ' messages' : '')));
+      role.append(icon(mod ? 'shield-check' : 'gem'), document.createTextNode(mod ? 'Moderator' : 'VIP'));
+      if (Number(p.messages)) role.append(document.createTextNode(','), el('em', null, nfc.format(Number(p.messages)) + ' messages'));
       m.append(av, nm, role);
       return m;
     }));
   }
-  setInterval(() => { if (current === 'overview' && !document.hidden) drawNext(); }, 30000);
+  // ---------------------------------------------------------------- hero badges
+  function drawHero() {
+    const ch = dash.data('channel');
+    if (ch.status !== 'ok' || !ch.data[0]) return;
+    const c = ch.data[0];
+    const t = document.getElementById('acct-age-text');
+    if (t && c.created) {
+      const a = asDay(c.created), now = new Date();
+      let yrs = now.getUTCFullYear() - a.getUTCFullYear();
+      if (now.getUTCMonth() < a.getUTCMonth() || (now.getUTCMonth() === a.getUTCMonth() && now.getUTCDate() < a.getUTCDate())) yrs--;
+      t.textContent = yrs >= 1 ? yrs + (yrs === 1 ? ' year' : ' years') + ' on Twitch' : 'New on Twitch';
+    }
+    const fr = document.getElementById('fresh-chip');
+    if (fr && c.updated) {
+      const age = (Date.now() - asDay(c.updated).getTime()) / 864e5;
+      fr.classList.toggle('is-stale', age > 2.5);
+      fr.title = age > 2.5 ? 'The numbers are refreshed when the companion runs' : 'Fresh numbers';
+    }
+  }
 
+  // ---------------------------------------------------------------- tabs
   const PAGES = ['overview', 'history', 'records', 'community', 'habits'];
   let current = PAGES.includes(location.hash.slice(1)) ? location.hash.slice(1) : 'overview';
   const DRAW = {
@@ -1408,7 +1672,16 @@ a.ah-chip{text-decoration:none;font-weight:600}
     community: () => {},
     habits: () => drawHabits(),
   };
-  function show(name, link) {
+  const ind = document.getElementById('ah-tab-ind');
+  function moveInd() {
+    const t = document.getElementById('tab-' + current);
+    if (!t || !ind) return;
+    ind.style.left = t.offsetLeft + 'px'; ind.style.width = t.offsetWidth + 'px'; ind.style.top = t.offsetTop + 'px'; ind.style.height = t.offsetHeight + 'px';
+    requestAnimationFrame(() => ind.classList.add('is-ready'));
+  }
+  window.addEventListener('resize', moveInd);
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(moveInd);
+  function show(name, link, animate) {
     current = name;
     PAGES.forEach((p) => {
       document.getElementById(p).hidden = p !== name;
@@ -1417,11 +1690,13 @@ a.ah-chip{text-decoration:none;font-weight:600}
       t.tabIndex = p === name ? 0 : -1;
     });
     DRAW[name]();
+    moveInd();
+    if (animate !== false) { const page = document.getElementById(name); replay(page); countUp(page); }
     if (link) dash.setLink(name);
   }
   document.getElementById('ah-tabs').addEventListener('click', (ev) => {
     const b = ev.target.closest('[data-tab]');
-    if (b) show(b.dataset.tab, true);
+    if (b && b.dataset.tab !== current) show(b.dataset.tab, true);
   });
   document.getElementById('ah-tabs').addEventListener('keydown', (ev) => {
     if (ev.key !== 'ArrowRight' && ev.key !== 'ArrowLeft') return;
@@ -1430,25 +1705,24 @@ a.ah-chip{text-decoration:none;font-weight:600}
     show(next, true);
     document.getElementById('tab-' + next).focus();
   });
-  root.querySelectorAll('[data-goto]').forEach((b) => b.addEventListener('click', () => { show(b.dataset.goto, true); document.getElementById('ah-tabs').scrollIntoView({ block: 'start' }); }));
+  root.querySelectorAll('[data-goto]').forEach((b) => b.addEventListener('click', () => { show(b.dataset.goto, true); document.getElementById('ah-tabs').scrollIntoView({ block: 'start', behavior: reduceMotion ? 'auto' : 'smooth' }); }));
 
   let first = true;
   dash.onData(() => {
-    if (first) { show(current, false); first = false; } else DRAW[current]();
+    if (first) show(current, false, false); else DRAW[current]();
     drawYears();
     drawRecords();
     drawCommunity();
-    drawNext();
     drawLast();
     drawMonthCompare();
-    drawYouTube();
     drawMilestones();
     drawFind();
     drawTeam();
+    drawHero();
     fillMarks();
+    if (first) { countUp(document.getElementById('top')); const page = document.getElementById(current); replay(page); countUp(page); first = false; }
   });
 })();
 </script>
-
 </body>
 </html>
