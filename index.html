@@ -1556,7 +1556,7 @@ body{padding:0 0 40px;font:400 15px/1.55 Inter,ui-sans-serif,system-ui,-apple-sy
     head.appendChild(sm);
     const st = el('div', 'ah-stats');
     st.append(stat('Avg viewers', nf.format(Number(r.avg)), C.purple), stat('Peak', nf.format(Number(r.peak)), C.gold),
-      stat('New followers', FMT.signed(r.followers), C.pink), stat('Hours watched', nf.format(Number(r.hours_watched)), C.cyan));
+      Number(r.followers) > 0 || r.chatters == null ? stat('Followers', FMT.signed(r.followers), C.pink) : stat('Chatters', nf.format(Number(r.chatters)), C.pink), stat('Watched', nf.format(Number(r.hours_watched)) + ' h', C.cyan));
     const chips = el('div', 'ah-chips');
     String(r.games || '').split(' / ').filter(Boolean).forEach((g) => { const c = el('span', 'ah-gchip', g); c.style.setProperty('--gc', gameColor(g)); chips.appendChild(c); });
     const ch = dash.data('channel');
@@ -1614,13 +1614,13 @@ body{padding:0 0 40px;font:400 15px/1.55 Inter,ui-sans-serif,system-ui,-apple-sy
       ['Hours live', a.hours, b.hours, 'clock', C.cyan],
       ['Average viewers', a.avg, b.avg, 'users', C.green],
       ['Peak viewers', a.peak, b.peak, 'flame', C.amber],
-      ['New followers', a.followers, b.followers, 'heart', C.pink],
+      ['Followers', a.followers, b.followers, 'heart', C.pink],
     ];
     const fresh = !box.dataset.counted;
     box.replaceChildren(...items.map(([label, v, pv, ic, color]) => {
       const t = el('div', 'ah-tile'); t.style.setProperty('--tc', color);
       const i = el('div', 'ico'); i.appendChild(icon(ic));
-      const big = el('div', 'ah-big', v == null ? '—' : nf.format(Number(v || 0)));
+      const big = el('div', 'ah-big', v == null ? '—' : label === 'Followers' ? FMT.signed(v) : nf.format(Number(v || 0)));
       const sub = el('div', 'ah-sub');
       if (v != null && Number(pv) > 0) sub.appendChild(deltaChip((Number(v || 0) - Number(pv)) / Number(pv) * 100, ''));
       sub.appendChild(document.createTextNode(monthShort.format(asMonth(prev)) + ': ' + (pv == null ? '—' : nf.format(Number(pv || 0)))));
@@ -1628,7 +1628,7 @@ body{padding:0 0 40px;font:400 15px/1.55 Inter,ui-sans-serif,system-ui,-apple-sy
       const mx = Math.max(Number(v || 0), Number(pv || 0), 0) || 1;
       [['now', v], ['then', pv]].forEach(([k, n]) => { const b = el('i', k); b.dataset.w = (Math.max(0, Number(n || 0)) / mx * 100).toFixed(1) + '%'; b.style.width = b.dataset.w; cmp.appendChild(b); });
       t.append(i, el('div', 'ah-lab', label), big, sub, cmp);
-      if (v != null && !box.dataset.counted) animateNum(big, Number(v || 0), 'n');
+      if (v != null && !box.dataset.counted) animateNum(big, Number(v || 0), label === 'Followers' ? 'signed' : 'n');
       return t;
     }));
     if (fresh && !box.closest('[hidden]')) box.dataset.counted = '1';
