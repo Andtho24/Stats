@@ -556,7 +556,31 @@ body{padding:0 0 40px;font:400 15px/1.55 Inter,ui-sans-serif,system-ui,-apple-sy
 .btn.hb{gap:0;white-space:pre}
 .ah-team{grid-template-columns:repeat(2,minmax(0,1fr))}.ah-member{padding:9px 10px;gap:1px 10px}.ah-member b{font-size:14px}.ah-member span{font-size:12px;overflow:hidden;white-space:nowrap}#last-stream .ah-stat span{font-size:12px;letter-spacing:-.01em}@media (max-width:420px){.ah-team{grid-template-columns:minmax(0,1fr)}}
   .vipb { display: inline-block; flex: none; width: 17px; height: 17px; border-radius: 26%; background: linear-gradient(155deg, #FF3DB4, #E4008C); } .vipb svg { display: block; width: 100%; height: 100%; margin: 0; }
-[data-up][hidden]{display:none}</style>
+[data-up][hidden]{display:none}
+/* a page for every stream */
+#stream[hidden]{display:none}#stream{display:block;padding-top:28px}
+.sp-bar{margin-top:26px;display:flex;justify-content:space-between;align-items:center;gap:12px}.sp-bar>div{display:flex;gap:8px}
+.sp-b{display:inline-flex;align-items:center;gap:8px;height:38px;padding:0 14px;border-radius:10px;border:1px solid var(--border);background:var(--surface);color:var(--text);font:600 14px/1 inherit;font-family:inherit;cursor:pointer}.sp-b:hover{border-color:var(--border-2)}.sp-b:disabled{opacity:.4;cursor:default}.sp-b svg{width:16px;height:16px;color:var(--muted)}.sp-b.l svg{transform:rotate(180deg)}
+.sp-h{padding:38px 0 30px;display:grid;gap:14px}.sp-h .d{margin:0;color:var(--accent);font-weight:600;font-size:15px}.sp-h h2{margin:0;font-size:clamp(34px,5vw,52px);line-height:1.02;letter-spacing:-.045em;font-weight:750}.sp-h .t{margin:0;color:var(--muted);font-size:17px;line-height:1.5;max-width:44rem}.sp-chips{display:flex;flex-wrap:wrap;gap:8px}
+.sp-rec{display:inline-flex;align-items:center;gap:7px;padding:6px 12px;border-radius:9px;font-size:13px;font-weight:600;color:var(--gold-text);background:var(--gold-soft);border:1px solid color-mix(in srgb,var(--gold) 34%,transparent)}.sp-rec svg{width:15px;height:15px}
+.sp-tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));border-block:1px solid var(--border)}.sp-tiles>div{padding:20px 20px 18px;border-left:1px solid var(--border)}.sp-tiles>div:first-child{border-left:0;padding-left:0}.sp-tiles b{display:block;font-size:30px;letter-spacing:-.035em;font-weight:700;line-height:1.1}.sp-tiles span{color:var(--muted);font-size:13.5px;margin-top:4px;display:block}
+.sp-grid{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:20px;margin-top:20px}.sp-grid>*{grid-column:span 12}.sp-grid>.w7{grid-column:span 7}.sp-grid>.w5{grid-column:span 5}.sp-grid h3{margin:0;font-size:16px;font-weight:650;letter-spacing:-.015em}.sp-grid .n{margin:4px 0 16px;color:var(--muted);font-size:13.5px}
+.sp-strip{display:flex;align-items:flex-end;gap:3px;height:120px}.sp-strip button{flex:1 1 0;min-width:0;height:100%;padding:0;border:0;background:none;cursor:pointer;display:flex;align-items:flex-end}.sp-strip i{display:block;width:100%;border-radius:4px 4px 2px 2px;background:var(--h1,var(--border-2));transition:background .2s}.sp-strip button:hover i{background:var(--accent)}.sp-strip .on i{background:var(--accent)}.sp-strip .no{cursor:default}.sp-strip .no i{background:none}
+.sp-say{display:flex;justify-content:space-between;gap:12px;margin-top:10px;color:var(--faint);font-size:12.5px}.sp-say b{color:var(--text);font-weight:600}
+.sp-curve svg{display:block;width:100%;height:auto;overflow:visible}.sp-games{display:flex;gap:3px;margin-top:8px}.sp-games div{min-width:0;border-top:3px solid var(--h2,var(--accent));padding-top:7px}.sp-games div:nth-child(even){border-color:var(--h0,var(--border-2))}.sp-games b{display:block;font-size:12.5px;font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.sp-games span{font-size:12px;color:var(--faint)}
+.sp-clips{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:14px}.sp-clip{text-decoration:none;color:inherit;display:block}.sp-clip .p{aspect-ratio:16/9;border-radius:11px;background:var(--subtle) center/cover;border:1px solid var(--border);display:grid;place-items:center;color:var(--muted);transition:border-color .2s}.sp-clip:hover .p{border-color:var(--accent)}.sp-clip .p svg{width:26px;height:26px}.sp-clip b{display:block;margin-top:9px;font-size:14px;font-weight:600;line-height:1.3}.sp-clip span{color:var(--muted);font-size:12.5px}
+.sp-em{display:flex;flex-wrap:wrap;gap:8px}.sp-em span{display:inline-flex;align-items:center;gap:7px;height:38px;padding:0 11px;border-radius:10px;background:var(--subtle);border:1px solid var(--border);font-size:13px;color:var(--muted)}.sp-em img{height:24px;width:auto;max-width:60px;object-fit:contain}.sp-em i{font-style:normal;font-size:20px}
+.sp-xp{display:grid;gap:9px}.sp-xp div{display:grid;grid-template-columns:20px minmax(0,1fr) auto;gap:10px;align-items:baseline;font-size:14.5px}.sp-xp i{font-style:normal;color:var(--faint);font-size:13px}.sp-xp b{font-weight:600;overflow:hidden;text-overflow:ellipsis}.sp-xp span{color:var(--muted);font-variant-numeric:tabular-nums}
+.sp-old{color:var(--muted);font-size:14px;margin:22px 0 0}
+/* the list of all streams */
+.sl-top{display:flex;flex-wrap:wrap;gap:10px;margin:14px 0 6px}.sl-top .ah-search{flex:1 1 240px;margin:0}.sl-top select{height:44px;border-radius:10px;border:1px solid var(--border);background:var(--subtle);color:var(--text);padding:0 12px;font:500 14px/1 inherit;font-family:inherit}
+.sl-row{display:grid;grid-template-columns:150px minmax(0,1fr) 84px 84px 84px 18px;gap:14px;align-items:center;width:100%;padding:13px 6px;border:0;border-top:1px solid var(--border);background:none;color:var(--text);font:inherit;font-size:14px;text-align:left;cursor:pointer}.sl-row:hover{background:var(--subtle)}.sl-row.h{border:0;color:var(--faint);font-size:12.5px;cursor:default;background:none;padding-block:8px}.sl-row b{font-weight:600}.sl-row .g{color:var(--muted);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.sl-row .r{text-align:right;font-variant-numeric:tabular-nums}.sl-row svg{width:16px;height:16px;color:var(--faint)}
+.sl-more{margin-top:14px;justify-self:start}.sl-none{color:var(--muted);padding:22px 6px;border-top:1px solid var(--border)}
+tr.go{cursor:pointer}.ah-hl.go{cursor:pointer}.ah-hl.go:hover{border-color:var(--accent-line)}.sp-open{margin-top:16px;justify-self:start}
+@media (max-width:900px){.sp-grid>.w7,.sp-grid>.w5{grid-column:span 12}}
+@media (max-width:760px){.sp-grid{gap:14px;margin-top:14px}.sp-tiles{grid-template-columns:repeat(2,minmax(0,1fr))}.sp-tiles>div,.sp-tiles>div:first-child{padding:16px 0 14px 16px}.sp-tiles>div:nth-child(odd){border-left:0;padding-left:0}.sp-tiles>div:nth-child(n+3){border-top:1px solid var(--border)}.sp-strip{gap:2px;height:100px}.sp-say{justify-content:center}.sp-say span{display:none}.sp-b .w{display:none}.sp-h{padding:28px 0 22px}
+  .sl-row{grid-template-columns:minmax(0,1fr) auto 16px;gap:2px 12px}.sl-row.h{display:none}.sl-row .g{grid-column:1;grid-row:2}.sl-row .len,.sl-row .pk{display:none}.sl-row .av{grid-row:1/3;grid-column:2}.sl-row svg{grid-row:1/3;grid-column:3}.sl-row .av::after{content:" avg";color:var(--faint);font-size:12px}}
+</style>
 <script src="d3.min.js"></script>
 <script>
 (function () {
@@ -588,6 +612,7 @@ body{padding:0 0 40px;font:400 15px/1.55 Inter,ui-sans-serif,system-ui,-apple-sy
 </script>
 </head>
 <body>
+<script src="/hub/bar.js"></script>
 <header class="nav" id="nav"><div class="nav-in">
   <a class="brand" href="./" aria-label="Stats"><span class="mark" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6 18v-6M12 18V6M18 18v-8"/></svg></span><span class="word">STATS</span></a>
   <nav class="ah-tabs" role="tablist" aria-label="Sections" id="ah-tabs">
@@ -681,6 +706,14 @@ body{padding:0 0 40px;font:400 15px/1.55 Inter,ui-sans-serif,system-ui,-apple-sy
       <div class="ah-wrap"><div class="ah-chart is-heat dash-skeleton" id="heat-chart" data-source="daily"></div><div class="ah-tip" id="heat-tip" hidden></div></div>
       <div class="ah-legend" id="heat-legend" aria-hidden="true"><span>Less</span><i style="--l:0"></i><i style="--l:1"></i><i style="--l:2"></i><i style="--l:3"></i><i style="--l:4"></i><span>More</span></div>
     </div>
+    <div class="ah-card s-12" id="all-streams">
+      <h3><span class="bub" style="--bc:var(--c-purple)"><svg class="ic" data-icon="play"></svg></span>Every stream</h3>
+      <p class="ah-note" id="sl-n">Open one to see what happened.</p>
+      <div class="sl-top"><label class="ah-search"><svg class="ic" data-icon="search"></svg><input id="sl-q" type="search" placeholder="A game, a month or a date" autocomplete="off" spellcheck="false" aria-label="Find a stream"></label>
+        <select id="sl-by" aria-label="Sort by"><option value="new">Newest first</option><option value="old">Oldest first</option><option value="avg">Best average</option><option value="peak">Biggest peak</option><option value="m">Longest</option><option value="fol">Most new followers</option></select></div>
+      <div id="sl-rows"></div>
+      <button class="sp-b sl-more" id="sl-more" type="button" hidden>Show more</button>
+    </div>
     <div class="ah-sec s-12" id="years">
       <h2 class="ah-h2"><span class="bub" style="--bc:var(--c-violet)"><svg class="ic" data-icon="calendar-days"></svg></span>Year by year</h2>
       <div class="ah-card">
@@ -698,6 +731,8 @@ body{padding:0 0 40px;font:400 15px/1.55 Inter,ui-sans-serif,system-ui,-apple-sy
       <ol class="ah-tl dash-skeleton" id="ms-list" data-source="milestones" style="min-height:8rem"></ol>
     </div>
   </section>
+
+  <section class="ah-page" id="stream" hidden aria-live="polite"></section>
 
   <!-- ===================================================== RECORDS -->
   <section class="ah-page bento" id="records" role="tabpanel" aria-labelledby="tab-records" hidden>
@@ -1304,8 +1339,9 @@ body{padding:0 0 40px;font:400 15px/1.55 Inter,ui-sans-serif,system-ui,-apple-sy
         const key = days[i].toISOString().slice(0, 10);
         const h = hours.get(key);
         const scale = box.clientWidth / W;
-        tipAt(tip, box.parentElement, (left + c * cell + cell / 2) * scale, (top + r * cell) * scale, FMT.date(key), h != null ? nf1.format(h) + ' hours live' : 'No stream');
+        tipAt(tip, box.parentElement, (left + c * cell + cell / 2) * scale, (top + r * cell) * scale, FMT.date(key), h != null ? nf1.format(h) + ' hours live, click to open' : 'No stream'); ev.currentTarget.style.cursor = h != null ? 'pointer' : 'default';
       })
+      .on('click', (ev) => { const [px, py] = d3.pointer(ev), i = Math.floor((px - left) / cell) * 7 + Math.floor((py - top) / cell) - offset; if (days[i] && hours.get(days[i].toISOString().slice(0, 10)) != null) openStream(days[i].toISOString().slice(0, 10), true, false, null, true); })
       .on('mouseleave', () => { tip.hidden = true; hl.style('opacity', 0); });
   }
 
@@ -1779,12 +1815,98 @@ body{padding:0 0 40px;font:400 15px/1.55 Inter,ui-sans-serif,system-ui,-apple-sy
     }
   }
 
+  // ---------------------------------------------------------------- a page for every stream (streams.json: all of them in short, nights.json: what is known about the newer ones)
+  const SP = { rows: null, nights: {}, busy: null, key: null, n: 25 };
+  const osloDay = new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Oslo' }), osloTime = new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/Oslo', hour: '2-digit', minute: '2-digit' });
+  const longDate = new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/Oslo', day: 'numeric', month: 'long', year: 'numeric' }), weekDay = new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/Oslo', weekday: 'long' }), midDate = new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/Oslo', day: 'numeric', month: 'short', year: 'numeric' });
+  function spLoad() {
+    if (SP.busy) return SP.busy;
+    const get = (f) => fetch(f + '?t=' + Date.now(), { cache: 'no-store' }).then((r) => { if (!r.ok) throw new Error(f + ' ' + r.status); return r.json(); });
+    return SP.busy = Promise.all([get('streams.json'), get('nights.json').catch(() => ({}))]).then(([s, n]) => {
+      const seen = {}; SP.nights = n;
+      SP.rows = s.rows.map((r) => {
+        const at = new Date(r[0] * 6e4), day = osloDay.format(at), k = seen[day] = (seen[day] || 0) + 1;
+        return { id: r[0], at, day, key: day + (k > 1 ? '-' + k : ''), m: r[1], avg: r[2], peak: r[3], fol: r[4], hw: r[5], games: r[6].map((i) => s.games[i]), msgs: r[7], people: r[8], top: r[9] };
+      });
+      SP.by = new Map(SP.rows.map((r, i) => { r.i = i; return [r.key, r]; })); return SP;
+    }).catch((e) => { SP.busy = null; throw e; });
+  }
+  const hrs = (m) => m < 60 ? m + ' min' : nf1.format(m / 60) + ' h', whole = (v) => v >= 10 || v === Math.round(v) ? nf.format(Math.round(v)) : nf1.format(v);
+  const go = (n, key, time) => { if (!key) return n; n.classList.add('go'); n.tabIndex = 0; n.title = 'Open this stream'; n.setAttribute('role', 'link'); n.addEventListener('click', (e) => { if (!e.target.closest('a')) openStream(key, true, false, time, true); }); n.addEventListener('keydown', (e) => { if (e.key === 'Enter') openStream(key, true, false, time, true); }); return n; };
+  /* where it stands among all of them: only said when it's in the top ten */
+  function standing(r) {
+    const nth = (n) => n + (n % 100 > 10 && n % 100 < 14 ? 'th' : ['th', 'st', 'nd', 'rd'][n % 10] || 'th'), out = [];
+    [['peak', 'biggest peak', () => true], ['avg', 'best average', (x) => x.m >= 60], ['m', 'longest stream', () => true], ['fol', 'most new followers', () => true], ['hw', 'most watched stream', () => true]].forEach(([k, name, ok]) => {
+      if (!ok(r) || !(r[k] > 0)) return; const p = SP.rows.filter((x) => ok(x) && x[k] > r[k]).length + 1; if (p <= 10) out.push([p, p === 1 ? name[0].toUpperCase() + name.slice(1) + ' ever' : nth(p) + ' ' + name]);
+    });
+    return out.sort((a, b) => a[0] - b[0]).slice(0, 3).map((x) => x[1]);
+  }
+  function aboutIt(r) {
+    if (r.m < 5) return 'Only a moment long.'; if (!r.avg && !r.peak) return 'Nobody was watching yet. Everyone starts somewhere.';
+    const near = SP.rows.slice(Math.max(0, r.i - 10), r.i + 11).filter((x) => x !== r && x.m >= 30).map((x) => x.avg).sort((a, b) => a - b), mid = near.length >= 6 ? near[Math.floor(near.length / 2)] : 0, v = whole(r.avg) + (Math.round(r.avg) === 1 ? ' viewer' : ' viewers') + ' on average';
+    const how = mid < 1 ? v + '.' : r.avg >= mid * 1.3 && r.avg - mid >= 2 ? 'A busy one: ' + v + ', when ' + whole(mid) + ' was normal around then.' : r.avg <= mid * .7 && mid - r.avg >= 2 ? 'A quiet one: ' + v + ', when ' + whole(mid) + ' was normal around then.' : v + ', about the same as the streams around it.';
+    return how + (r.top ? ' ' + r.top + ' wrote the most.' : '');
+  }
+  function curve(box, c, r) {
+    const W = innerWidth < 760 ? 330 : 1100, H = 190, mx = Math.max(...c, 1), x = (i) => i / (c.length - 1) * W, y = (v) => H - 6 - v / mx * (H - 40), svg = d3.select(box).append('svg').attr('viewBox', `0 0 ${W} ${H}`).attr('role', 'img').attr('aria-label', 'Messages in chat for every ten minutes'), fill = vGrad(svg, 'color-mix(in srgb,var(--accent) 38%,transparent)', 'color-mix(in srgb,var(--accent) 2%,transparent)');
+    svg.append('path').attr('d', d3.area().x((v, i) => x(i)).y0(H - 6).y1((v) => y(v)).curve(d3.curveMonotoneX)(c)).style('fill', fill); svg.append('path').attr('d', d3.line().x((v, i) => x(i)).y((v) => y(v)).curve(d3.curveMonotoneX)(c)).style('fill', 'none').style('stroke', 'var(--accent)').attr('stroke-width', 2.5);
+    const p = c.indexOf(mx), at = new Date(r.at.getTime() + (p * 10 + 5) * 6e4), px = x(p); svg.append('circle').attr('cx', px).attr('cy', y(mx)).attr('r', 5).style('fill', 'var(--surface)').style('stroke', 'var(--accent)').attr('stroke-width', 2.5);
+    svg.append('text').attr('class', 'ah-ann').attr('x', Math.max(78, Math.min(W - 78, px))).attr('y', y(mx) - 13).attr('text-anchor', 'middle').text('Busiest around ' + osloTime.format(at));
+  }
+  function drawStream(r) {
+    const box = document.getElementById('stream'), N = SP.nights[String(r.id)] || {}, R = SP.rows, end = new Date(r.at.getTime() + r.m * 6e4), parts = [];
+    const nav = (txt, t, cls) => { const b = el('button', 'sp-b' + cls); b.type = 'button'; b.disabled = !t; const a = icon('arrow-right'), w = el('span', 'w', txt); cls ? b.append(a, w) : b.append(w, a); b.setAttribute('aria-label', txt); if (t) b.onclick = () => openStream(t.key, true); return b; };
+    const bar = el('div', 'sp-bar'), back = el('button', 'sp-b l'), pn = el('div'); back.type = 'button'; back.append(icon('arrow-right'), document.createTextNode('All streams')); back.onclick = () => { show('history', true); requestAnimationFrame(() => document.getElementById('all-streams').scrollIntoView({ block: 'start' })); }; pn.append(nav('Earlier', R[r.i - 1], ' l'), nav('Later', R[r.i + 1], '')); bar.append(back, pn);
+    const h = el('div', 'sp-h'), chips = el('div', 'sp-chips'); h.append(el('p', 'd', weekDay.format(r.at)), el('h2', null, longDate.format(r.at)), el('p', 't', aboutIt(r)));
+    standing(r).forEach((t) => { const s = el('span', 'sp-rec'); s.append(icon('trophy'), document.createTextNode(t)); chips.append(s); }); r.games.forEach((g) => chips.append(el('span', 'ah-gchip', g))); if (chips.children.length) h.append(chips);
+    const tiles = el('div', 'sp-tiles'), tile = (v, t) => { const d = el('div'); d.append(el('b', null, v), el('span', null, t)); tiles.append(d); };
+    tile(r.m ? hrs(r.m) : '0 min', osloTime.format(r.at) + (r.m ? ' to ' + osloTime.format(end) : '')); tile(whole(r.avg), 'viewers on average'); tile(nf.format(r.peak), 'at the most'); if (r.hw) tile(nf.format(r.hw) + ' h', 'watched together'); if (r.msgs != null) { tile(nf.format(r.msgs), 'messages'); tile(nf.format(N.n || r.people || 0), 'people in chat'); } if (r.fol > 0) tile('+' + nf.format(r.fol), r.fol === 1 ? 'new follower' : 'new followers');
+    const g = el('div', 'sp-grid'), card = (cls, title, note, ...kids) => { const c = el('div', 'ah-card ' + cls); if (title) c.append(el('h3', null, title)); if (note) c.append(el('p', 'n', note)); c.append(...kids); g.append(c); return c; };
+    if (N.c && N.c.length > 3 && Math.max(...N.c) > 0) {
+      const cb = el('div', 'sp-curve'), gm = el('div', 'sp-games'); curve(cb, N.c, r); (N.gt || []).forEach((x, i, a) => { const d = el('div'), len = Math.max(1, (i + 1 < a.length ? a[i + 1][0] : r.m) - (i ? x[0] : 0)); d.style.flex = len + ' 1 0'; d.title = x[1]; d.append(el('b', null, x[1]), el('span', null, osloTime.format(new Date(r.at.getTime() + x[0] * 6e4)))); gm.append(d); });
+      card('', 'How busy the chat was', 'Messages for every ten minutes, and what was on.', cb, gm);
+    }
+    if (N.cl && N.cl.length) { const cg = el('div', 'sp-clips'); N.cl.forEach(([id, title, views, by, pic]) => { const a = el('a', 'sp-clip'), p = el('div', 'p'); a.href = TWITCH + '/clip/' + encodeURIComponent(id); a.target = '_blank'; a.rel = 'noopener'; if (/^https:\/\/[\w.-]+\.(twitch\.tv|jtvnw\.net|twitchcdn\.net)\//.test(pic || '')) p.style.backgroundImage = 'url("' + pic.replace(/["\\]/g, '') + '")'; else p.append(icon('play')); a.append(p, el('b', null, title || 'Clip'), el('span', null, nf.format(views) + (views === 1 ? ' view' : ' views') + (by ? ', clipped by ' + by : ''))); cg.append(a); }); card('', N.cl.length === 1 ? 'The clip' : 'Clips', 'Made during this stream.', cg); }
+    if (N.who && N.who.length) { const b = el('div', 'ah-rows'); const c = card('w7', 'Who wrote the most', 'Messages from each person.', b); setTimeout(() => barRows(b, N.who.map(([label, value], i) => ({ label, value, rank: i + 1 })), { rank: true })); }
+    if (N.xt && N.xt.length) { const l = el('div', 'sp-xp'); N.xt.forEach(([n, x], i) => { const d = el('div'); d.append(el('i', null, String(i + 1)), el('b', null, n), el('span', null, nf.format(x) + ' XP')); l.append(d); }); const a = el('a', 'sp-b sp-open', 'Open the HUB'); a.href = 'https://andtho24.github.io/hub/'; a.style.textDecoration = 'none'; card(N.who && N.who.length ? 'w5' : 'w7', nf.format(N.xp) + ' XP earned together', 'The five who earned the most.', l, a); }
+    if (N.em && N.em.length) { const e = el('div', 'sp-em'); N.em.forEach(([n, u, c]) => { const s = el('span'); s.title = n; if (/^https:\/\/(static-cdn\.jtvnw\.net|cdn\.7tv\.app|cdn\.betterttv\.net|cdn\.frankerfacez\.com)\//.test(u || '')) { const im = el('img'); im.src = u; im.alt = n; im.loading = 'lazy'; s.append(im); } else s.append(el('i', null, n)); s.append(document.createTextNode(nf.format(c))); e.append(s); }); card('', 'Emotes of the stream', '', e); g.lastChild.querySelector('h3').style.marginBottom = '14px'; }
+    const a0 = Math.max(0, Math.min(R.length - 41, r.i - 20)), near = R.slice(a0, a0 + 41), mx = Math.max(...near.map((x) => x.avg), 1), st = el('div', 'sp-strip'), say = el('div', 'sp-say'), mid = el('b', null, midDate.format(r.at) + ', ' + whole(r.avg) + ' on average');
+    near.forEach((x) => { const b = el('button', x === r ? 'on' : ''), i = el('i'); b.type = 'button'; i.style.height = Math.max(3, x.avg / mx * 100) + '%'; b.append(i); b.setAttribute('aria-label', midDate.format(x.at) + ', ' + whole(x.avg) + ' viewers on average'); b.onmouseenter = b.onfocus = () => { mid.textContent = midDate.format(x.at) + ', ' + whole(x.avg) + ' on average' + (x.games[0] ? ', ' + x.games[0] : ''); }; b.onclick = () => { if (x !== r) openStream(x.key, true, true); }; st.append(b); });
+    st.onmouseleave = () => { mid.textContent = midDate.format(r.at) + ', ' + whole(r.avg) + ' on average'; }; say.append(el('span', null, midDate.format(near[0].at)), mid, el('span', null, midDate.format(near[near.length - 1].at))); card('', 'The streams around it', 'Average viewers. Click one to open it.', st, say);
+    parts.push(bar, h, tiles, g); if (r.msgs == null) parts.push(el('p', 'sp-old', 'Chat and XP weren\u2019t counted yet back then, so this is what Twitch knew about it.'));
+    box.replaceChildren(...parts); document.title = longDate.format(r.at) + ' - Andtho Stats';
+  }
+  const best = (key) => SP.rows.filter((x) => x.day === key.slice(0, 10)).sort((a, b) => b.m - a.m)[0];
+  function openStream(key, push, stay, time, day) {
+    const box = document.getElementById('stream'), y = scrollY; current = 'history'; document.getElementById('top').hidden = true; PAGES.forEach((p) => { document.getElementById(p).hidden = true; const t = document.getElementById('tab-' + p); t.setAttribute('aria-selected', p === 'history'); }); box.hidden = false; moveInd(); SP.key = key;
+    if (push) history.pushState(null, '', '#stream-' + key); if (!SP.rows) box.replaceChildren(el('p', 'sp-old', 'Loading\u2026'));
+    spLoad().then(() => { if (SP.key !== key) return; const r = (time && SP.rows.find((x) => x.day === key.slice(0, 10) && osloTime.format(x.at) === time)) || (day && best(key)) || SP.by.get(key) || best(key); if (!r) { box.replaceChildren(el('p', 'sp-old', 'There was no stream on that day.')); return; } if (r.key !== key) { SP.key = r.key; history.replaceState(null, '', '#stream-' + r.key); } drawStream(r); scrollTo(0, stay ? Math.min(y, box.offsetHeight) : 0); }).catch(() => box.replaceChildren(el('p', 'sp-old', 'Couldn\u2019t load this stream. Try again in a moment.')));
+  }
+  /* every stream in one list, in History */
+  function drawList() {
+    const out = document.getElementById('sl-rows'), q = document.getElementById('sl-q').value.trim().toLowerCase(), by = document.getElementById('sl-by').value, more = document.getElementById('sl-more');
+    if (!SP.rows) return; const words = q.split(/\s+/).filter(Boolean); let L = SP.rows.filter((r) => { if (!words.length) return true; r.txt = r.txt || (r.games.join(' ') + ' ' + longDate.format(r.at) + ' ' + weekDay.format(r.at) + ' ' + r.day).toLowerCase(); return words.every((w) => r.txt.includes(w)); }).reverse();
+    if (by !== 'new') L = by === 'old' ? L.reverse() : L.slice().sort((a, b) => b[by] - a[by]);
+    const row = (r) => { const b = el('button', 'sl-row'); b.type = 'button'; b.append(el('b', null, midDate.format(r.at)), el('span', 'g', r.games.join(', ') || 'No category'), el('span', 'r len', hrs(r.m)), el('span', 'r av', whole(r.avg)), el('span', 'r pk', nf.format(r.peak)), icon('arrow-right')); b.onclick = () => openStream(r.key, true); return b; };
+    const head = el('div', 'sl-row h'); [['', 'Date'], ['g', 'Games'], ['r len', 'Length'], ['r av', 'Average'], ['r pk', 'Peak'], ['', '']].forEach(([c, t]) => head.append(el('span', c, t)));
+    out.replaceChildren(...(L.length ? [head, ...L.slice(0, SP.n).map(row)] : [el('p', 'sl-none', 'No stream matches that.')])); document.getElementById('sl-n').textContent = words.length ? nf.format(L.length) + (L.length === 1 ? ' stream' : ' streams') + ' found' : nf.format(L.length) + ' since ' + midDate.format(SP.rows[0].at) + '. Streams with a short break count as one.'; more.hidden = L.length <= SP.n;
+  }
+  ['sl-q', 'sl-by'].forEach((i) => document.getElementById(i).addEventListener('input', () => { SP.n = 25; drawList(); })); document.getElementById('sl-more').onclick = () => { SP.n += 50; drawList(); };
+  /* days and records lead to their stream */
+  function linkUp() {
+    document.querySelectorAll('#peak-table tbody tr, #long-table tbody tr').forEach((tr) => { const d = dash.data('records'), r = d.status === 'ok' && d.data.find((x) => x.id === tr.dataset.key); if (r && !tr.classList.contains('go')) go(tr, r.date, r.start); });
+    document.querySelectorAll('.ah-hl').forEach((n) => { const m = n.querySelector('[data-source="records"][data-where^="id="]'), d = dash.data('records'), r = m && d.status === 'ok' && d.data.find((x) => 'id=' + x.id === m.dataset.where); if (r && !n.classList.contains('go')) go(n, r.date, r.start); });
+    const b = document.getElementById('last-body'), l = dash.data('last_stream'); if (b && l.status === 'ok' && l.data[0] && !b.querySelector('.sp-open')) { const o = el('button', 'sp-b sp-open', 'See the whole stream'); o.type = 'button'; o.append(icon('arrow-right')); o.onclick = () => openStream(l.data[0].date, true, false, l.data[0].start, true); b.append(o); }
+  }
+  const fromHash = () => (location.hash.match(/^#stream-(\d{4}-\d\d-\d\d(?:-\d)?)$/) || [])[1];
+  addEventListener('popstate', () => { const k = fromHash(), p = location.hash.slice(1); if (k) openStream(k, false); else show(PAGES.includes(p) ? p : 'overview', false); });
+
   // ---------------------------------------------------------------- tabs
   const PAGES = ['overview', 'history', 'records', 'community', 'habits'];
   let current = PAGES.includes(location.hash.slice(1)) ? location.hash.slice(1) : 'overview';
   const DRAW = {
     overview: () => drawCareer(),
-    history: () => { drawMonthly(); drawFollowers(); drawHeat(); },
+    history: () => { drawMonthly(); drawFollowers(); drawHeat(); spLoad().then(drawList).catch(() => {}); },
     records: () => {},
     community: () => {},
     habits: () => drawHabits(),
@@ -1799,7 +1921,7 @@ body{padding:0 0 40px;font:400 15px/1.55 Inter,ui-sans-serif,system-ui,-apple-sy
   window.addEventListener('resize', moveInd);
   if (document.fonts && document.fonts.ready) document.fonts.ready.then(moveInd);
   function show(name, link, animate) {
-    current = name; document.getElementById('top').hidden = name !== 'overview';
+    current = name; SP.key = null; document.getElementById('stream').hidden = true; document.title = 'Andtho Stats'; document.getElementById('top').hidden = name !== 'overview';
     PAGES.forEach((p) => {
       document.getElementById(p).hidden = p !== name;
       const t = document.getElementById('tab-' + p);
@@ -1809,11 +1931,11 @@ body{padding:0 0 40px;font:400 15px/1.55 Inter,ui-sans-serif,system-ui,-apple-sy
     DRAW[name]();
     moveInd();
     if (animate !== false) { const page = document.getElementById(name); replay(page); countUp(page); }
-    if (link) dash.setLink(name);
+    if (link) { if (/^#stream-/.test(location.hash)) history.pushState(null, '', '#' + name); else dash.setLink(name); }
   }
   document.getElementById('ah-tabs').addEventListener('click', (ev) => {
     const b = ev.target.closest('[data-tab]');
-    if (b && b.dataset.tab !== current) { show(b.dataset.tab, true); scrollTo(0, 0); b.scrollIntoView({ block: 'nearest', inline: 'center' }); }
+    if (b && (b.dataset.tab !== current || SP.key)) { show(b.dataset.tab, true); scrollTo(0, 0); b.scrollIntoView({ block: 'nearest', inline: 'center' }); }
   });
   document.getElementById('ah-tabs').addEventListener('keydown', (ev) => {
     if (ev.key !== 'ArrowRight' && ev.key !== 'ArrowLeft') return;
@@ -1826,7 +1948,7 @@ body{padding:0 0 40px;font:400 15px/1.55 Inter,ui-sans-serif,system-ui,-apple-sy
 
   let first = true;
   dash.onData(() => {
-    if (first) show(current, false, false); else DRAW[current]();
+    const at = fromHash(); if (first && at) openStream(at, false); else if (first) show(current, false, false); else if (!SP.key) DRAW[current]();
     drawYears();
     drawRecords();
     drawCommunity();
@@ -1837,7 +1959,8 @@ body{padding:0 0 40px;font:400 15px/1.55 Inter,ui-sans-serif,system-ui,-apple-sy
     drawTeam();
     drawHero();
     fillMarks();
-    if (first) { countUp(document.getElementById('top')); const page = document.getElementById(current); replay(page); countUp(page); first = false; }
+    linkUp();
+    if (first && at) first = false; if (first) { countUp(document.getElementById('top')); const page = document.getElementById(current); replay(page); countUp(page); first = false; }
   });
 })();
 </script>
